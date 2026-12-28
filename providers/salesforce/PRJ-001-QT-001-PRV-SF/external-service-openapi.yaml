@@ -1,0 +1,103 @@
+openapi: 3.0.3
+info:
+  title: PRJ-001-QT-001-PRV-SF — Adapter REST do status de apólice (ERP legado SOAP)
+  description: >-
+    Contrato REST/JSON exposto pelo Adapter Go (PRJ-001-QT-001) dentro da VPC do
+    cliente. Registrado como External Service no Salesforce e consumido por uma
+    Agentforce Action via Named Credential. Dados sintéticos.
+  version: 1.0.0
+servers:
+  - url: https://adapter.interno.example
+    description: Endpoint privado do adapter (PrivateLink / Private Connect)
+paths:
+  /v1/policies/{policy_id}:
+    get:
+      operationId: getPolicyStatus
+      summary: Consulta o status vivo de uma apólice no ERP legado
+      parameters:
+        - name: policy_id
+          in: path
+          required: true
+          description: Identificador da apólice (ex. POL-SP-2026-001)
+          schema:
+            type: string
+            pattern: '^POL-[A-Z]{2}-[0-9]{4}-[0-9]{3}$'
+        - name: X-Idempotency-Key
+          in: header
+          required: false
+          description: Chave de idempotência para evitar chamadas duplicadas ao ERP
+          schema:
+            type: string
+            maxLength: 64
+      responses:
+        '200':
+          description: Status da apólice traduzido de SOAP/XML para JSON
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PolicyStatus'
+        '404':
+          description: Apólice não encontrada no ERP legado
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+        '503':
+          description: ERP indisponível, timeout ou circuit breaker aberto (fallback gracioso)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/FallbackResponse'
+components:
+  securitySchemes:
+    mutualTLS:
+      type: http
+      scheme: mutual
+      description: mTLS + credencial gerenciada pela Named Credential
+  schemas:
+    PolicyStatus:
+      type: object
+      required: [policy_id, status, plan, state, active]
+      properties:
+        policy_id:
+          type: string
+        status:
+          type: string
+          enum: [ATIVA, SUSPENSA_INADIMPLENCIA, CANCELADA]
+        plan:
+          type: string
+        state:
+          type: string
+          description: UF da apólice
+        active:
+          type: boolean
+        idempotency_key:
+          type: string
+        source:
+          type: string
+          description: Sistema de origem (ex. legacy-soap-erp)
+        attempts:
+          type: integer
+          description: Número de tentativas feitas até obter a resposta
+    FallbackResponse:
+      type: object
+      required: [fallback, policy_id, breaker_state, message]
+      properties:
+        fallback:
+          type: boolean
+        policy_id:
+          type: string
+        breaker_state:
+          type: string
+          enum: [CLOSED, OPEN, HALF_OPEN]
+        message:
+          type: string
+    ErrorResponse:
+      type: object
+      properties:
+        error:
+          type: string
+        policy_id:
+          type: string
+security:
+  - mutualTLS: []

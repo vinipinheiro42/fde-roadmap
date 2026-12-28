@@ -1,0 +1,80 @@
+# FDE Roadmap
+
+Repositório vivo de estudo e prática para a trilha de **Forward Deployed Engineer (FDE)**, organizado como um kit de **Productized Consulting**: peças pequenas, testadas e reutilizáveis (*quick-tools*) que são combinadas por projeto de cliente e adaptadas para cada provedor de nuvem ou plataforma, sem recomeçar do zero.
+
+Todo cenário aqui é **sintético** (seguradora fictícia, dados fictícios) e serve para treinar o raciocínio de FDE: diagnosticar o **Delta**, fechar a **Last-Mile Integration** e conduzir o **UAT** até o sign-off.
+
+## Estrutura
+
+```text
+fde-roadmap/
+├── README.md
+├── CATALOG.md                  # Índice único: ID · Tipo · Nome · Stack · Tópico do Roadmap · Projeto · Providers
+├── maps/                       # Mapas .excalidraw do roadmap e da arquitetura AS-IS → TO-BE
+├── quick-tools/                # Fonte única da verdade de cada micro-ferramenta
+│   ├── PRJ-001-QT-001-go-soap-rest-adapter/
+│   ├── PRJ-001-QT-002-py-sql-rls-connector/
+│   ├── PRJ-001-QT-003-py-pdf-rag-retriever/
+│   └── PRJ-001-QT-004-rust-pii-gateway/
+├── providers/                  # Receitas de infra/deploy/rede por provedor
+│   ├── aws/PRJ-001-QT-001-PRV-AWS/
+│   ├── gcp/PRJ-001-QT-001-PRV-GCP/
+│   ├── azure/PRJ-001-QT-001-PRV-AZR/
+│   └── salesforce/PRJ-001-QT-001-PRV-SF/
+└── projects/                   # Cenários ponta a ponta que compõem os QTs (agnósticos de provedor)
+    └── PRJ-001-seguradora-lastmile/
+        ├── manifest.yaml
+        └── README.md
+```
+
+## Convenção de IDs
+
+| Onde | Formato | Exemplo |
+| --- | --- | --- |
+| Projeto | `PRJ-<nnn>-<nome>` | `PRJ-001-seguradora-lastmile` |
+| Quick-tool (pasta e referência dentro do projeto) | `PRJ-<nnn>-QT-<nnn>-<nome>` | `PRJ-001-QT-001-go-soap-rest-adapter` |
+| Receita por provedor | `PRJ-<nnn>-QT-<nnn>-PRV-<CLOUD>` | `providers/aws/PRJ-001-QT-001-PRV-AWS/` |
+
+Regras:
+
+- A numeração dos QTs **reinicia em `001` dentro de cada projeto**, por isso o prefixo `PRJ-<nnn>` faz parte do ID da quick-tool e garante unicidade no repositório inteiro.
+- O projeto é **independente de provedor**: dentro de `projects/` e do `manifest.yaml` as referências usam só `PRJ-001-QT-001`, sem `PRV`.
+- O provedor é um nome fixo (`PRV-AWS`, `PRV-GCP`, `PRV-AZR`, `PRV-SF`), sem numeração.
+- O mesmo projeto pode ser adaptado para vários provedores; cada adaptação vive em `providers/<cloud>/`.
+
+## Como rodar os testes
+
+Pré-requisitos: Go 1.23+, Python 3.10+ com `pytest`, Rust estável com `cargo`.
+
+```bash
+# PRJ-001-QT-001 — Adapter Go REST→SOAP (retry/backoff, circuit breaker, idempotência)
+cd quick-tools/PRJ-001-QT-001-go-soap-rest-adapter && go test -v ./...
+
+# PRJ-001-QT-002 — Conector Python SQL parametrizado + RLS
+cd quick-tools/PRJ-001-QT-002-py-sql-rls-connector && pytest -v
+
+# PRJ-001-QT-003 — Retriever Python RAG de regras estaduais (citação + abstenção)
+cd quick-tools/PRJ-001-QT-003-py-pdf-rag-retriever && pytest -v
+
+# PRJ-001-QT-004 — Gateway Rust de redação de PII
+cd quick-tools/PRJ-001-QT-004-rust-pii-gateway && cargo test
+```
+
+Tudo de uma vez:
+
+```bash
+(cd quick-tools/PRJ-001-QT-001-go-soap-rest-adapter && go test ./...) && \
+(cd quick-tools/PRJ-001-QT-002-py-sql-rls-connector && pytest -q) && \
+(cd quick-tools/PRJ-001-QT-003-py-pdf-rag-retriever && pytest -q) && \
+(cd quick-tools/PRJ-001-QT-004-rust-pii-gateway && cargo test)
+```
+
+## Mapas
+
+- [`maps/fde-roadmap-visual.excalidraw`](maps/fde-roadmap-visual.excalidraw): mapa visual do roadmap FDE.
+- [`maps/fde-audit-map.excalidraw`](maps/fde-audit-map.excalidraw): mapa de auditoria do roadmap.
+- [`maps/fde-asis-tobe-lastmile.excalidraw`](maps/fde-asis-tobe-lastmile.excalidraw): AS-IS (ERP legado + Postgres + PDFs), camada Last-Mile, fronteira de deploy e TO-BE.
+
+Abra os arquivos em [excalidraw.com](https://excalidraw.com).
+
+Veja o índice completo em [`CATALOG.md`](CATALOG.md) e o projeto em [`projects/PRJ-001-seguradora-lastmile/`](projects/PRJ-001-seguradora-lastmile/README.md).

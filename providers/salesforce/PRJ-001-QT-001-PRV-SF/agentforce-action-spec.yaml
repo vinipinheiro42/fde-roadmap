@@ -1,0 +1,88 @@
+# PRJ-001-QT-001-PRV-SF — Especificação da integração Salesforce → Adapter Go
+# Dados sintéticos. Referência de configuração, não um pacote de deploy.
+
+named_credential:
+  name: PRJ_001_QT_001_Adapter
+  label: Adapter de Apólices (PRJ-001-QT-001)
+  url: https://adapter.interno.example
+  external_credential:
+    name: PRJ_001_QT_001_Adapter_Auth
+    authentication_protocol: MutualAuthentication
+    principal: PlatformIntegration
+  generate_authorization_header: true
+  allow_merge_fields_in_header: false
+  allow_merge_fields_in_body: false
+  callout_options:
+    private_connectivity: true   # Private Connect / PrivateLink até a VPC do cliente
+
+external_service:
+  name: PRJ_001_QT_001_PolicyAdapter
+  named_credential: PRJ_001_QT_001_Adapter
+  schema: external-service-openapi.yaml
+  operations:
+    - getPolicyStatus
+
+agentforce_action:
+  name: Consultar_Status_Apolice
+  label: Consultar status da apólice
+  description: >-
+    Consulta o status vivo da apólice no ERP legado por meio do adapter REST→SOAP.
+    Use quando o atendente perguntar se a apólice está ativa, suspensa ou cancelada.
+  type: external_service
+  external_service: PRJ_001_QT_001_PolicyAdapter
+  operation: getPolicyStatus
+  inputs:
+    - name: policy_id
+      type: string
+      required: true
+      description: Número da apólice informado pelo atendente (formato POL-UF-AAAA-NNN)
+      instructions: >-
+        Peça o número da apólice se não estiver no contexto. Nunca peça CPF,
+        e-mail ou dados de cartão para esta consulta.
+  outputs:
+    - name: status
+      type: string
+      description: Status da apólice (ATIVA, SUSPENSA_INADIMPLENCIA, CANCELADA)
+    - name: plan
+      type: string
+      description: Plano contratado
+    - name: state
+      type: string
+      description: UF da apólice, usada para filtrar a regra estadual
+    - name: active
+      type: boolean
+      description: Indica se a apólice está ativa
+  error_handling:
+    on_503_fallback:
+      behavior: inform_attendant
+      message: >-
+        O sistema de apólices está temporariamente indisponível. Informe o
+        atendente e não invente o status.
+    on_404:
+      behavior: ask_confirmation
+      message: Apólice não encontrada. Confirme o número com o atendente.
+  guardrails:
+    deterministic_rules: true
+    pii_in_response: false
+    human_in_the_loop: true
+
+data_360:
+  related_quick_tools:
+    - id: PRJ-001-QT-002
+      role: >-
+        Histórico de sinistros do Postgres interno via consulta determinística
+        com RLS (Zero Copy quando disponível), sem RAG.
+    - id: PRJ-001-QT-003
+      role: >-
+        Regras estaduais indexadas como Search Index com Retriever, citação
+        obrigatória e abstenção.
+    - id: PRJ-001-QT-004
+      role: >-
+        Redação de PII na borda da VPC do cliente antes de qualquer payload
+        chegar à plataforma.
+  testing_center:
+    dataset: projects/PRJ-001-seguradora-lastmile/uat/
+    checks:
+      - status da apólice correto para POL-SP-2026-001, POL-RJ-2026-002 e POL-MG-2026-003
+      - fallback informado ao atendente quando o ERP SOAP dá timeout
+      - nenhuma PII na resposta ou nos logs

@@ -1,0 +1,98 @@
+# PRJ-001 — Seguradora: Last-Mile Integration
+# Manifesto 100% agnóstico de provedor: referencia apenas PRJ-001-QT-xxx.
+# As adaptações por nuvem/plataforma ficam em providers/<cloud>/PRJ-001-QT-xxx-PRV-<CLOUD>/.
+
+project:
+  id: PRJ-001
+  name: seguradora-lastmile
+  title: Seguradora — agente de atendimento com Last-Mile Integration
+  scenario: synthetic
+  duration_weeks: 3
+  roadmap_topics:
+    - FDE Glossary > Delta
+    - FDE Glossary > Last-Mile Integration
+    - FDE Glossary > UAT
+
+as_is:
+  sources:
+    - id: erp-legado-soap
+      type: ERP legado SOAP/XML
+      data: status vivo da apólice
+    - id: postgres-interno
+      type: banco relacional
+      data: histórico de sinistros com acesso por perfil/estado
+    - id: pdfs-regras-estaduais
+      type: documentos não estruturados
+      data: regras regulatórias por estado (SP, RJ, MG)
+  problem: atendentes abrem 3 telas para responder uma única pergunta
+
+quick_tools:
+  - id: PRJ-001-QT-001
+    path: quick-tools/PRJ-001-QT-001-go-soap-rest-adapter
+    name: Adapter Go REST→SOAP
+    language: Go
+    role: traduz REST/JSON do agente para SOAP/XML do ERP, com retry/backoff, circuit breaker, timeout e idempotência
+    connects: erp-legado-soap
+    week: 1
+    tests: go test -v ./...
+  - id: PRJ-001-QT-002
+    path: quick-tools/PRJ-001-QT-002-py-sql-rls-connector
+    name: Conector Python SQL parametrizado + RLS
+    language: Python
+    role: lê o histórico de sinistros com SQL parametrizado e Row-Level Security, sem RAG
+    connects: postgres-interno
+    week: 1
+    tests: pytest -v
+  - id: PRJ-001-QT-003
+    path: quick-tools/PRJ-001-QT-003-py-pdf-rag-retriever
+    name: Retriever Python RAG de regras estaduais
+    language: Python
+    role: ingere e divide por artigo os PDFs de regras, com filtro por estado, citação e abstenção
+    connects: pdfs-regras-estaduais
+    week: 1
+    tests: pytest -v
+  - id: PRJ-001-QT-004
+    path: quick-tools/PRJ-001-QT-004-rust-pii-gateway
+    name: Gateway Rust de redação de PII
+    language: Rust
+    role: redige CPF, e-mail, telefone e cartão antes de o payload sair da VPC do cliente, com trace_id de auditoria
+    connects: borda-vpc-cliente
+    week: 1
+    tests: cargo test
+
+provider_adaptations:
+  # Índice informativo: o projeto continua agnóstico; cada receita vive em providers/.
+  - quick_tool: PRJ-001-QT-001
+    recipes:
+      - id: PRJ-001-QT-001-PRV-AWS
+        path: providers/aws/PRJ-001-QT-001-PRV-AWS
+      - id: PRJ-001-QT-001-PRV-GCP
+        path: providers/gcp/PRJ-001-QT-001-PRV-GCP
+      - id: PRJ-001-QT-001-PRV-AZR
+        path: providers/azure/PRJ-001-QT-001-PRV-AZR
+      - id: PRJ-001-QT-001-PRV-SF
+        path: providers/salesforce/PRJ-001-QT-001-PRV-SF
+
+plan:
+  week_1:
+    name: Conectar sem migrar
+    status: implemented
+    quick_tools: [PRJ-001-QT-001, PRJ-001-QT-002, PRJ-001-QT-003, PRJ-001-QT-004]
+  week_2:
+    name: Orquestrar, blindar e medir
+    status: planned
+    goals:
+      - expor as pontes como Actions e Retriever do agente
+      - regras obrigatórias determinísticas
+      - blindagem de PII e timeouts ponta a ponta
+      - evals de acerto e latência
+  week_3:
+    name: UAT e Go-Live
+    status: planned
+    goals:
+      - UAT com massa sintética em staging
+      - critérios de Go/No-Go e tratamento de scope creep
+      - sign-off e rollout com humano no loop
+
+maps:
+  - maps/fde-asis-tobe-lastmile.excalidraw
