@@ -59,6 +59,30 @@ quick_tools:
     connects: borda-vpc-cliente
     week: 1
     tests: cargo test
+  - id: PRJ-001-QT-005
+    path: quick-tools/PRJ-001-QT-005-py-orchestrator-router
+    name: Orquestrador & Tool Router Python + Rust PII
+    language: Python
+    role: roteia chamadas entre ERP SOAP, SQL+RLS e RAG passando toda fronteira externa pelo Gateway Rust de PII com Audit Trace
+    connects: orquestracao-vpc-cliente
+    week: 2
+    tests: pytest -v
+  - id: PRJ-001-QT-006
+    path: quick-tools/PRJ-001-QT-006-py-evals-harness
+    name: Harness Automatizado de Evals + Golden Dataset
+    language: Python
+    role: executa 15 casos do golden dataset e valida 6 gates objetivos de Go/No-Go (roteamento, citacao, PII, RLS, modo degradado e P95)
+    connects: evals-golden-dataset
+    week: 2
+    tests: pytest -v
+  - id: PRJ-001-QT-007
+    path: quick-tools/PRJ-001-QT-007-py-uat-runner
+    name: Runner Formal de UAT & Sign-off Report
+    language: Python
+    role: valida 9 criterios de aceite ponta a ponta mapeados para os 3 stakeholders (Sinistros, Juridico/LGPD e TI/CISO)
+    connects: uat-signoff
+    week: 2
+    tests: pytest -v
 
 provider_adaptations:
   # Índice informativo: o projeto continua agnóstico; cada receita vive em providers/.
@@ -79,8 +103,9 @@ plan:
     status: implemented
     quick_tools: [PRJ-001-QT-001, PRJ-001-QT-002, PRJ-001-QT-003, PRJ-001-QT-004]
   week_2:
-    name: Orquestrar, blindar e medir
-    status: planned
+    name: Orquestração, Evals e UAT
+    status: implemented
+    quick_tools: [PRJ-001-QT-005, PRJ-001-QT-006, PRJ-001-QT-007]
     goals:
       - expor as pontes como Actions e Retriever do agente
       - regras obrigatórias determinísticas

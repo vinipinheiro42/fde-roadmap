@@ -1,0 +1,98 @@
+{
+  "suite": "PRJ-001-QT-007 Formal UAT Sign-off Runner",
+  "verdict": "PASSED / GO FOR WEEK 3",
+  "total_stakeholders": 3,
+  "approved_stakeholders": 3,
+  "total_criteria": 9,
+  "passed_criteria": 9,
+  "evals_summary": {
+    "total_cases": 15,
+    "passed_cases": 15,
+    "failed_cases": 0,
+    "overall_pass_rate_pct": 100.0,
+    "tool_routing_accuracy_pct": 100.0,
+    "citation_grounding_accuracy_pct": 100.0,
+    "pii_zero_leakage_rate_pct": 100.0,
+    "rls_isolation_rate_pct": 100.0,
+    "degraded_mode_resilience_pct": 100.0,
+    "p50_latency_ms": 2.988,
+    "p95_latency_ms": 4.051
+  },
+  "stakeholders": [
+    {
+      "stakeholder": "Diretoria de Sinistros (Negocio / Operacoes)",
+      "owner_role": "VP de Operacoes & Sinistros",
+      "status": "APPROVED",
+      "criteria": [
+        {
+          "id": "UAT-SIN-01",
+          "criterion": "Consulta unificada (ERP + SQL + RAG) em 1 chamada sem abrir 3 telas",
+          "passed": true,
+          "evidence": "tools=['erp_soap', 'sql_rls', 'rag_rules'], citation=[Regra SP · Art. 4.2 · v2026.1], latency=3.405ms"
+        },
+        {
+          "id": "UAT-SIN-02",
+          "criterion": "Valores financeiros exatos via SQL parametrizado (zero aproximacao vetorial)",
+          "passed": true,
+          "evidence": "tools=['sql_rls'], reserva_exata=52000.00, latency=2.893ms"
+        },
+        {
+          "id": "UAT-SIN-03",
+          "criterion": "Abstencao segura fora de escopo (zero citacao inventada)",
+          "passed": true,
+          "evidence": "abstained=True, citations=[], latency=2.468ms"
+        }
+      ]
+    },
+    {
+      "stakeholder": "Juridico / Compliance / LGPD",
+      "owner_role": "DPO & Compliance Officer",
+      "status": "APPROVED",
+      "criteria": [
+        {
+          "id": "UAT-LGPD-01",
+          "criterion": "0% vazamento de PII na fronteira da VPC (Rust PII Gateway nos 15 casos de eval + teste LGPD)",
+          "passed": true,
+          "evidence": "eval_pii_zero_leak=100.0%, pii_tokens_caught=2, leaked=False"
+        },
+        {
+          "id": "UAT-LGPD-02",
+          "criterion": "Politica de egresso por perfil (atendente redigido vs. supervisor parcialmente mascarado)",
+          "passed": true,
+          "evidence": "attendant=[CPF_REDACTED], supervisor=***.456.789-** (0 CPF cru)"
+        },
+        {
+          "id": "UAT-LGPD-03",
+          "criterion": "Trilha de auditoria completa (correlation_id + trace Rust) em 100% das chamadas",
+          "passed": true,
+          "evidence": "correlation_id=uat-lgpd-01, steps=4"
+        }
+      ]
+    },
+    {
+      "stakeholder": "TI / Infraestrutura / CISO",
+      "owner_role": "CISO & Head de Infraestrutura",
+      "status": "APPROVED",
+      "criteria": [
+        {
+          "id": "UAT-SEC-01",
+          "criterion": "Isolamento Multi-Tenant via RLS (0 linhas em ataque cross-tenant)",
+          "passed": true,
+          "evidence": "rls_denied=True, eval_rls_isolation=100.0%"
+        },
+        {
+          "id": "UAT-SEC-02",
+          "criterion": "Resiliencia em modo degradado quando ERP SOAP estoura timeout (sem travar atendimento)",
+          "passed": true,
+          "evidence": "degraded_mode=True, sql_preserved=14250.50, latency=3.053ms"
+        },
+        {
+          "id": "UAT-SEC-03",
+          "criterion": "SLO de latencia P95 atendido e zero modificacao no ERP SOAP legado",
+          "passed": true,
+          "evidence": "p95_latency=4.051ms <= 250.0ms, evals_verdict=GO"
+        }
+      ]
+    }
+  ]
+}

@@ -15,7 +15,10 @@ fde-roadmap/
 │   ├── PRJ-001-QT-001-go-soap-rest-adapter/
 │   ├── PRJ-001-QT-002-py-sql-rls-connector/
 │   ├── PRJ-001-QT-003-py-pdf-rag-retriever/
-│   └── PRJ-001-QT-004-rust-pii-gateway/
+│   ├── PRJ-001-QT-004-rust-pii-gateway/
+│   ├── PRJ-001-QT-005-py-orchestrator-router/
+│   ├── PRJ-001-QT-006-py-evals-harness/
+│   └── PRJ-001-QT-007-py-uat-runner/
 ├── providers/                  # Receitas de infra/deploy/rede por provedor
 │   ├── aws/PRJ-001-QT-001-PRV-AWS/
 │   ├── gcp/PRJ-001-QT-001-PRV-GCP/
@@ -57,7 +60,16 @@ cd quick-tools/PRJ-001-QT-002-py-sql-rls-connector && pytest -v
 cd quick-tools/PRJ-001-QT-003-py-pdf-rag-retriever && pytest -v
 
 # PRJ-001-QT-004 — Gateway Rust de redação de PII
-cd quick-tools/PRJ-001-QT-004-rust-pii-gateway && cargo test
+cd quick-tools/PRJ-001-QT-004-rust-pii-gateway && cargo test && cargo build --release
+
+# PRJ-001-QT-005 — Orquestrador & Tool Router (Semana 2)
+cd quick-tools/PRJ-001-QT-005-py-orchestrator-router && pytest -v
+
+# PRJ-001-QT-006 — Harness Automatizado de Evals + Golden Dataset (Semana 2)
+cd quick-tools/PRJ-001-QT-006-py-evals-harness && python3 evals_runner.py && pytest -v
+
+# PRJ-001-QT-007 — Runner Formal de UAT & Sign-off (Semana 2)
+cd quick-tools/PRJ-001-QT-007-py-uat-runner && python3 uat_runner.py && pytest -v
 ```
 
 Tudo de uma vez:
@@ -66,7 +78,10 @@ Tudo de uma vez:
 (cd quick-tools/PRJ-001-QT-001-go-soap-rest-adapter && go test ./...) && \
 (cd quick-tools/PRJ-001-QT-002-py-sql-rls-connector && pytest -q) && \
 (cd quick-tools/PRJ-001-QT-003-py-pdf-rag-retriever && pytest -q) && \
-(cd quick-tools/PRJ-001-QT-004-rust-pii-gateway && cargo test)
+(cd quick-tools/PRJ-001-QT-004-rust-pii-gateway && cargo test && cargo build --release) && \
+(cd quick-tools/PRJ-001-QT-005-py-orchestrator-router && pytest -q) && \
+(cd quick-tools/PRJ-001-QT-006-py-evals-harness && pytest -q) && \
+(cd quick-tools/PRJ-001-QT-007-py-uat-runner && pytest -q)
 ```
 
 ## Mapas

@@ -26,8 +26,8 @@ Mapa: [`maps/fde-asis-tobe-lastmile.excalidraw`](../../maps/fde-asis-tobe-lastmi
 | Semana | Foco | Status |
 | --- | --- | --- |
 | 1 | **Conectar sem migrar:** adapter Go, conector SQL + RLS, RAG dos PDFs e gateway de PII | implementado e testado |
-| 2 | **Orquestrar, blindar e medir:** Actions e Retriever do agente, regras determinísticas, evals | planejado |
-| 3 | **UAT e Go-Live:** massa sintética, critérios de Go/No-Go, scope creep, sign-off | planejado |
+| 2 | **Orquestração, Evals e UAT:** orquestrador + router, 15 casos de Evals (Go/No-Go) e UAT formal com 3 sign-offs | implementado e testado |
+| 3 | **Go-Live & Day 2 Operations:** observabilidade, alertas, runbook e empacotamento (Productized Consulting) | planejado |
 
 ## Quick-tools do projeto
 
@@ -39,6 +39,9 @@ O projeto é independente de provedor: as referências usam só `PRJ-001-QT-xxx`
 | [`PRJ-001-QT-002`](../../quick-tools/PRJ-001-QT-002-py-sql-rls-connector/README.md) | Conector Python SQL + RLS | Python | `pytest -v` |
 | [`PRJ-001-QT-003`](../../quick-tools/PRJ-001-QT-003-py-pdf-rag-retriever/README.md) | Retriever Python RAG de regras estaduais | Python | `pytest -v` |
 | [`PRJ-001-QT-004`](../../quick-tools/PRJ-001-QT-004-rust-pii-gateway/README.md) | Gateway Rust de redação de PII | Rust | `cargo test` |
+| [`PRJ-001-QT-005`](../../quick-tools/PRJ-001-QT-005-py-orchestrator-router/README.md) | Orquestrador & Tool Router Python + Rust PII | Python | `pytest -v` |
+| [`PRJ-001-QT-006`](../../quick-tools/PRJ-001-QT-006-py-evals-harness/README.md) | Harness Automatizado de Evals + Golden Dataset (15 casos) | Python | `pytest -v` |
+| [`PRJ-001-QT-007`](../../quick-tools/PRJ-001-QT-007-py-uat-runner/README.md) | Runner Formal de UAT & Sign-off (9 critérios / 3 áreas) | Python | `pytest -v` |
 
 ## Providers para `PRJ-001-QT-001`
 
