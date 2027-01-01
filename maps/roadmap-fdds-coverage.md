@@ -4,7 +4,9 @@ Lista dos 96 itens. `coberto` significa que o repositorio tem artefato e teste o
 
 Os status `coberto` do levantamento foram conferidos contra os arquivos do repositorio em 2027-01-01. Nenhum precisou ser rebaixado.
 
-Contagem atual: 91 cobertos, 4 parciais, 1 abertos.
+Contagem atual: 91 cobertos, 4 parciais, 1 aberto.
+
+Ficaram de fora porque exigem conta ou servico que este laboratorio nao tem: Databricks (28), warehouse de nuvem (30), Snowflake (31), Kafka gerenciado (32) e conta AWS (34). DuckDB, Redpanda e LocalStack continuam como substitutos declarados.
 
 O item 4 passou a coberto porque `projects/PRJ-072-engajamento-fdds/docs/roles.md` reformula a pergunta recebida. A contagem anterior desta pilha era 83, 9 e 4.
 
