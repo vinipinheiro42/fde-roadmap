@@ -12,3 +12,13 @@ def test_quota_and_unknown_tenant():
         raise AssertionError("tenant desconhecido deveria falhar")
     except KeyError:
         pass
+
+
+def test_tenant_cannot_see_another_tenant_case():
+    platform = Platform()
+    platform.open_case("banco-lab", "b1")
+    platform.open_case("seguradora-lab", "s1")
+    assert platform.list_cases("banco-lab") == ["b1"]
+    assert platform.list_cases("seguradora-lab") == ["s1"]
+    assert platform.health()["regions"]["banco-lab"] == "onprem"
+    assert platform.health()["regions"]["seguradora-lab"] == "vpc"
