@@ -100,6 +100,7 @@
 | `PRJ-018-QT-001` | Quick-tool | [Fila offline](quick-tools/PRJ-018-QT-001-offline-queue/README.md) | Python | Edge | PRJ-018 | — |
 | `PRJ-026` | Projeto | [SQS no LocalStack](projects/PRJ-026-sqs-lab/README.md) | Python + LocalStack | Filas | PRJ-026 | emulador AWS |
 | `PRJ-027` | Projeto | [DynamoDB no LocalStack](projects/PRJ-027-dynamodb-lab/README.md) | Python + LocalStack | AWS emulado | PRJ-027 | emulador AWS |
+| `PRJ-015-QT-002` | Quick-tool | [Intencao de voz poliglota](quick-tools/PRJ-015-QT-002-voice-intent-polyglot/README.md) | Node + Go | Voz | PRJ-015 | — |
 
 ## Mapas
 
