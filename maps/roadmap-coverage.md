@@ -136,3 +136,6 @@ Checks novos, fora da conta dos 94. `coberto` aqui significa que o laboratorio e
 | L2-18 | Go com RLS e SSE | coberto | `banco-lab` recebeu so `DSP-B1` no evento SSE |
 | L2-19 | React TS | coberto | o componente renderizou o caso do tenant |
 | L2-20 | Helm, kind e Terraform local | coberto | release `prj044` deployed; Terraform gravou `applied.txt` |
+| L2-21 | T-Learner de uplift | coberto | uplift medio 0.213 em 600 linhas sinteticas |
+| L2-22 | Calibracao | coberto | tabela previsto versus observado no grupo de controle |
+| L2-23 | Monitoramento de drift | coberto | shift 0.024 sem alerta; shift 0.805 com alerta |

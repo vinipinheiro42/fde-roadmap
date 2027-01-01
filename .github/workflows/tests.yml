@@ -38,7 +38,7 @@ jobs:
         with:
           dotnet-version: "8.0"
       - name: Install pytest
-        run: python3 -m pip install pytest fastmcp fastapi pyjwt 'psycopg[binary]' httpx duckdb pyspark apache-airflow strawberry-graphql torch transformers numpyro opentelemetry-sdk
+        run: python3 -m pip install pytest fastmcp fastapi pyjwt 'psycopg[binary]' httpx duckdb pyspark apache-airflow strawberry-graphql torch transformers numpyro opentelemetry-sdk scikit-learn
       - name: PRJ-001
         run: |
           (cd quick-tools/PRJ-001-QT-001-go-soap-rest-adapter && go test ./...)
@@ -264,6 +264,11 @@ jobs:
           (cd projects/PRJ-044-go-react-rls/terraform && terraform init -input=false && terraform apply -auto-approve)
           curl -fsSL https://raw.githubusercontent.com/helm/helm/main/scripts/get-helm-3 | bash
           helm lint projects/PRJ-044-go-react-rls/helm
+      - name: PRJ-045
+        run: |
+          cd projects/PRJ-045-churn-uplift
+          PYTHONPATH=. python3 -m pytest -q
+          PYTHONPATH=src python3 src/run_report.py | grep '"uplift_mean": 0.213'
       - name: PRJ-027
         run: python3 projects/PRJ-027-dynamodb-lab/run_lab.py | grep dynamodb_lab_ok
       - name: PRJ-015-QT-002

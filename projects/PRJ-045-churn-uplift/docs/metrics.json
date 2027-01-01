@@ -1,0 +1,60 @@
+{
+  "n": 600,
+  "uplift_mean": 0.213,
+  "uplift_positive_share": 1.0,
+  "calibration": [
+    {
+      "bin": [
+        0.0,
+        0.2
+      ],
+      "predicted": 0.147,
+      "observed": 0.118,
+      "n": 34
+    },
+    {
+      "bin": [
+        0.2,
+        0.4
+      ],
+      "predicted": 0.312,
+      "observed": 0.301,
+      "n": 113
+    },
+    {
+      "bin": [
+        0.4,
+        0.6
+      ],
+      "predicted": 0.495,
+      "observed": 0.539,
+      "n": 115
+    },
+    {
+      "bin": [
+        0.6,
+        0.8
+      ],
+      "predicted": 0.673,
+      "observed": 0.6,
+      "n": 35
+    },
+    {
+      "bin": [
+        0.8,
+        1.0
+      ],
+      "predicted": 0.827,
+      "observed": 0.75,
+      "n": 4
+    }
+  ],
+  "drift_same": {
+    "mean_shift": 0.024,
+    "drift": false
+  },
+  "drift_shifted": {
+    "mean_shift": 0.805,
+    "drift": true
+  }
+}

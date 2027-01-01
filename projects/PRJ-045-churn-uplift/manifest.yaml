@@ -1,0 +1,4 @@
+project:
+  id: PRJ-045
+  name: churn-uplift
+  scenario: synthetic
