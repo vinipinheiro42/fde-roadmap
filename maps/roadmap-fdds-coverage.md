@@ -52,18 +52,18 @@ Os status `coberto` do levantamento foram conferidos contra os arquivos do repos
 | 44 | Testes multivariados | aberto |  |
 | 45 | Maturação de safra e censura à direita | aberto |  |
 | 46 | Relatório de decisão do experimento | coberto | PRJ-038 `docs/decision.md`, com regra de decisão e decisão "seguir". |
-| 47 | Inferência causal observacional e confundimento | aberto |  |
-| 48 | Propensity score matching | aberto |  |
-| 49 | Diferenças em diferenças | aberto |  |
-| 50 | Controle sintético | aberto |  |
-| 51 | Antes e depois com holdout | aberto |  |
-| 52 | Amostra pequena ou comparação ruim | aberto |  |
+| 47 | Inferência causal observacional e confundimento | coberto |  PRJ-067: diferenca ingenua 3.042 contra efeito verdadeiro 2.0 |
+| 48 | Propensity score matching | coberto |  PRJ-067: pareamento por propensao, ATT 1.968 |
+| 49 | Diferenças em diferenças | coberto |  PRJ-067: diferencas em diferencas, efeito 1.923 |
+| 50 | Controle sintético | coberto |  PRJ-067: controle sintetico, efeito 1.550 |
+| 51 | Antes e depois com holdout | coberto |  PRJ-067: antes e depois 2.577; holdout 2.234 |
+| 52 | Amostra pequena ou comparação ruim | coberto |  PRJ-067: amostra de 24 linhas marcada como nao confiavel |
 | 53 | Uplift com T-Learner | coberto | PRJ-045: uplift médio 0.213 em 600 linhas sintéticas, branch `cursor/prj-045-churn-uplift-bfd8`. |
 | 54 | Uplift com S-Learner | coberto |  PRJ-066: S-Learner, uplift medio 0.091 |
 | 55 | Uplift com X-Learner | coberto |  PRJ-066: X-Learner, AUUC 169.160 |
 | 56 | Causal forest | coberto |  PRJ-066: floresta com um modelo por braco, AUUC 99.407 |
 | 57 | Avaliação de uplift: curva Qini, AUUC e ganho por decis | coberto |  PRJ-066: Qini, AUUC e lift por decil |
-| 58 | Incrementalidade, contrafactuais e análise de coortes | aberto |  |
+| 58 | Incrementalidade, contrafactuais e análise de coortes | coberto |  PRJ-067: coortes high_x 2.257 e low_x 2.426 |
 | 59 | Política de decisão por uplift | coberto |  PRJ-066: trata quando uplift * 10 > 1.2 |
 | 60 | Análise exploratória | aberto | Não há notebook ou relatório de EDA no repositório. |
 | 61 | Engenharia de features | aberto | PRJ-045 usa uma feature sintética; PRJ-063 usa defasagens. |

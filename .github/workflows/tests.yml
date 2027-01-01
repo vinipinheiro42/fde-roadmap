@@ -350,6 +350,11 @@ jobs:
           cd projects/PRJ-066-uplift-comparavel
           python3 -m pytest -q
           PYTHONPATH=src python3 src/uplift.py | grep causal_forest
+      - name: PRJ-067
+        run: |
+          cd projects/PRJ-067-causal-observacional
+          python3 -m pytest -q
+          PYTHONPATH=src python3 src/causal.py | grep '"naive": 3.042'
       - name: PRJ-027
         run: python3 projects/PRJ-027-dynamodb-lab/run_lab.py | grep dynamodb_lab_ok
       - name: PRJ-015-QT-002

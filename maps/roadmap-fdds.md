@@ -33,9 +33,9 @@ Baseline:
 
 Cobertura no `fde-roadmap`:
 
-- coberto: 46
+- coberto: 53
 - parcial: 22
-- aberto: 28
+- aberto: 21
 
 A contagem acima inclui o PRJ-065. O levantamento inicial era 33, 25 e 38.
 
@@ -141,12 +141,12 @@ A base de ciência de dados é forte; o que falta é o formato embarcado com cli
 
 ### Efeito sem experimento: baseline: **Revisar**
 
-- **47. Inferência causal observacional e confundimento**: baseline: **Revisar** (Uplift e causal forest usados; desenho observacional formal a revisar.): cobertura: **aberto**
-- **48. Propensity score matching**: baseline: **Aprender do zero** (Não aparece no histórico; pedido pela OpenAI.): cobertura: **aberto**
-- **49. Diferenças em diferenças**: baseline: **Aprender do zero** | cobertura: **aberto**
-- **50. Controle sintético**: baseline: **Aprender do zero** | cobertura: **aberto**
-- **51. Antes e depois com holdout**: baseline: **Revisar** (6sense pede análises antes e depois e com holdout.): cobertura: **aberto**
-- **52. Amostra pequena ou comparação ruim**: baseline: **Revisar** (OpenAI pede saber quando a estimativa não é confiável.): cobertura: **aberto**
+- **47. Inferência causal observacional e confundimento**: baseline: **Revisar** (Uplift e causal forest usados; desenho observacional formal a revisar.): cobertura: **coberto** (PRJ-067: diferenca ingenua 3.042 contra efeito verdadeiro 2.0)
+- **48. Propensity score matching**: baseline: **Aprender do zero** (Não aparece no histórico; pedido pela OpenAI.): cobertura: **coberto** (PRJ-067: pareamento por propensao, ATT 1.968)
+- **49. Diferenças em diferenças**: baseline: **Aprender do zero** | cobertura: **coberto** (PRJ-067: diferencas em diferencas, efeito 1.923)
+- **50. Controle sintético**: baseline: **Aprender do zero** | cobertura: **coberto** (PRJ-067: controle sintetico, efeito 1.550)
+- **51. Antes e depois com holdout**: baseline: **Revisar** (6sense pede análises antes e depois e com holdout.): cobertura: **coberto** (PRJ-067: antes e depois 2.577; holdout 2.234)
+- **52. Amostra pequena ou comparação ruim**: baseline: **Revisar** (OpenAI pede saber quando a estimativa não é confiável.): cobertura: **coberto** (PRJ-067: amostra de 24 linhas marcada como nao confiavel)
 
 ### Uplift e heterogeneidade: baseline: **Domina**
 
@@ -155,7 +155,7 @@ A base de ciência de dados é forte; o que falta é o formato embarcado com cli
 - **55. Uplift com X-Learner**: baseline: **Domina** (T/X-Learner na campanha de IOF.): cobertura: **coberto** (PRJ-066: X-Learner, AUUC 169.160)
 - **56. Causal forest**: baseline: **Domina** (Causal forest na campanha de IOF.): cobertura: **coberto** (PRJ-066: floresta com um modelo por braco, AUUC 99.407)
 - **57. Avaliação de uplift: curva Qini, AUUC e ganho por decis**: baseline: **Revisar** | cobertura: **coberto** (PRJ-066: Qini, AUUC e lift por decil)
-- **58. Incrementalidade, contrafactuais e análise de coortes**: baseline: **Revisar** (Hightouch pede explicar lift com contrafactuais e coortes.): cobertura: **aberto**
+- **58. Incrementalidade, contrafactuais e análise de coortes**: baseline: **Revisar** (Hightouch pede explicar lift com contrafactuais e coortes.): cobertura: **coberto** (PRJ-067: coortes high_x 2.257 e low_x 2.426)
 - **59. Política de decisão por uplift**: baseline: **Domina** (Efeito da autenticação por cliente no 3DS.): cobertura: **coberto** (PRJ-066: trata quando uplift * 10 > 1.2)
 
 ## 6. Modelagem preditiva e decisão
