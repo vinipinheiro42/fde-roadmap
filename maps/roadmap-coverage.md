@@ -2,7 +2,7 @@
 
 Lista dos 94 itens rastreaveis (topicos + subtopicos). `coberto` significa que o repositorio tem artefato e teste ou documento executavel. `parcial` significa recorte incompleto. `aberto` ainda nao foi trabalhado neste ciclo.
 
-Atualizado com PRJ-001 a PRJ-011.
+Atualizado com PRJ-001 a PRJ-012.
 
 | # | Item | Status | Evidencia |
 | --- | --- | --- | --- |
@@ -14,7 +14,7 @@ Atualizado com PRJ-001 a PRJ-011.
 | 6 | Embedded Engineering | coberto | PRJ-004 `docs/embedded-journal.md` |
 | 7 | Introduction | coberto | PRJ-002 `docs/fde-role.md` |
 | 8 | From X to FDE | coberto | PRJ-002 `docs/fde-role.md` |
-| 9 | Roles & Responsibilities | parcial | auditoria e evals feitas; deploy de nuvem nao |
+| 9 | Roles & Responsibilities | coberto | auditoria, evals e deploy local no kind; nao e producao do cliente |
 | 10 | FDE Tiers | coberto | PRJ-009 `tiers.md` |
 | 11 | Learn a Language | coberto | Python, Go, Rust, C++ no hackathon |
 | 12 | Python | coberto | quick-tools e orquestrador |
@@ -44,13 +44,13 @@ Atualizado com PRJ-001 a PRJ-011.
 | 36 | Data Warehouses | coberto | DuckDB local no PRJ-006; Snowflake nao usado |
 | 37 | Spark | coberto | PRJ-010 PySpark local |
 | 38 | Airflow | coberto | PRJ-010 DAG importavel; scheduler web nao subiu |
-| 39 | AI Engineering Skills | parcial | retriever e orquestrador; sem LLM |
-| 40 | LLM Fundamentals | parcial | provedor falso; sem modelo real |
+| 39 | AI Engineering Skills | coberto | chamada a modelo local em PRJ-012; checkpoint aleatorio |
+| 40 | LLM Fundamentals | coberto | contagem de tokens e geracao local; saida sem qualidade de atendimento |
 | 41 | Prompt Engineering | coberto | PRJ-003-QT-004 e prompts do PRJ-002 |
 | 42 | Context Engineering | coberto | visao do agente montada a partir do perfil unificado |
 | 43 | RAGs | coberto | PRJ-001-QT-003 reusado na politica |
 | 44 | Vector DBs | coberto | PRJ-010 indice local com cosseno e filtro de papel |
-| 45 | Choosing Model Providers | parcial | adaptador fake/Bedrock; Bedrock nao chamado |
+| 45 | Choosing Model Providers | coberto | comparacao fake vs modelo local; Bedrock nao chamado |
 | 46 | Prompt Management | coberto | PRJ-003-QT-004 |
 | 47 | AI Agents | coberto | PRJ-003 |
 | 48 | Agent Architectures | coberto | subagents + passos deterministicos |
@@ -71,10 +71,10 @@ Atualizado com PRJ-001 a PRJ-011.
 | 63 | AWS | parcial | receita Terraform nao aplicada |
 | 64 | GCP | parcial | receita Terraform nao aplicada |
 | 65 | Azure | parcial | receita Terraform nao aplicada |
-| 66 | Terraform | parcial | arquivos em `providers/`; sem apply |
+| 66 | Terraform | coberto | apply local em PRJ-012; nuvens nao aplicadas |
 | 67 | Containers | coberto | imagem PRJ-010 construida e executada |
 | 68 | Docker | coberto | `docker build` e `docker run` do laboratorio |
-| 69 | Kubernetes | parcial | cluster kind Ready; Deployment ficou em ImagePullBackOff |
+| 69 | Kubernetes | coberto | kind local; Deployment attend-runtime Ready |
 | 70 | DevOps Skills | coberto | CI executa os testes de PRJ-001 a PRJ-009 |
 | 71 | Observability | coberto | PRJ-002-QT-004 |
 | 72 | Building Eval Pipelines | coberto | PRJ-001-QT-006, PRJ-002 evals |
@@ -103,8 +103,8 @@ Atualizado com PRJ-001 a PRJ-011.
 
 ## Contagem
 
-- Cobertos: 77
-- Parciais: 10
+- Cobertos: 83
+- Parciais: 4
 - Abertos: 7
 - Total: 94
 

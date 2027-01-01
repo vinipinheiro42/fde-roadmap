@@ -82,6 +82,9 @@
 | `PRJ-011` | Projeto | [Poliglota e portal React](projects/PRJ-011-polyglot-portal/README.md) | Python, TS, Go, Java, Rust, .NET, React | TypeScript · React | PRJ-011 | — |
 | `PRJ-011-QT-001` | Quick-tool | [Idempotencia poliglota](quick-tools/PRJ-011-QT-001-polyglot-idempotency/README.md) | 7 linguagens | TypeScript | PRJ-011 | — |
 | `PRJ-011-QT-002` | Quick-tool | [Portal React](quick-tools/PRJ-011-QT-002-react-portal/README.md) | React | React | PRJ-011 | — |
+| `PRJ-012` | Projeto | [Runtime de laboratorio](projects/PRJ-012-lab-runtime/README.md) | kind + Terraform + transformers | Kubernetes · Terraform · LLM | PRJ-012 | — |
+| `PRJ-012-QT-001` | Quick-tool | [Modelo local](quick-tools/PRJ-012-QT-001-local-model/README.md) | transformers | LLM Fundamentals | PRJ-012 | — |
+| `PRJ-012-QT-002` | Quick-tool | [Comparacao de provedores](quick-tools/PRJ-012-QT-002-provider-compare/README.md) | Python 3 | Choosing Model Providers | PRJ-012 | — |
 
 ## Mapas
 

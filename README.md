@@ -80,7 +80,8 @@ fde-roadmap/
     ├── PRJ-008-plataforma-multitenant/
     ├── PRJ-009-empresa-agentica/
     ├── PRJ-010-runtime-gaps/
-    └── PRJ-011-polyglot-portal/
+    ├── PRJ-011-polyglot-portal/
+    └── PRJ-012-lab-runtime/
 ```
 
 ## Convenção de IDs
@@ -158,6 +159,7 @@ Abra os arquivos em [excalidraw.com](https://excalidraw.com).
 - [`PRJ-009`](projects/PRJ-009-empresa-agentica/README.md): capstone com A2A local e segundo cliente por configuracao.
 - [`PRJ-010`](projects/PRJ-010-runtime-gaps/README.md): Spark local, Airflow, GraphQL, Java, vetor, replay, cache e Docker.
 - [`PRJ-011`](projects/PRJ-011-polyglot-portal/README.md): idempotencia em sete linguagens e portal React.
+- [`PRJ-012`](projects/PRJ-012-lab-runtime/README.md): kind, Terraform local e modelo local pequeno.
 
 Cobertura dos 94 itens: [`maps/roadmap-coverage.md`](maps/roadmap-coverage.md).
 
