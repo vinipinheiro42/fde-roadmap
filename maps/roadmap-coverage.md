@@ -148,5 +148,6 @@ Checks novos, fora da conta dos 94. `coberto` aqui significa que o laboratorio e
 | L2-30 | Redator de cartao em Rust | coberto | teste unitario e 20 mil linhas redigidas |
 | L2-31 | Benchmark do redator | coberto | Rust 3.787 ms; Python 20.702 ms nesta maquina |
 | L2-32 | dbt com DuckDB | coberto | seed, staging e mart rodaram; Snowflake nao foi usado |
-| L2-33 | Testes de dados dbt | coberto | 5 testes passaram |
+| L2-33 | Testes de dados dbt | coberto | 6 testes passaram depois do status aceito |
 | L2-34 | Redator Rust por HTTP | coberto | POST /redact devolveu `[cartao] pedido 42` |
+| L2-35 | Status aceitos no dbt | coberto | `aberta` e `em_analise` passaram no teste accepted_values |

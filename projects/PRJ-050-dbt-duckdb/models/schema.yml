@@ -6,6 +6,11 @@ models:
         tests: [unique, not_null]
       - name: amount
         tests: [not_null]
+      - name: status
+        tests:
+          - accepted_values:
+              arguments:
+                values: ["aberta", "em_analise"]
   - name: mart_disputes
     columns:
       - name: status
