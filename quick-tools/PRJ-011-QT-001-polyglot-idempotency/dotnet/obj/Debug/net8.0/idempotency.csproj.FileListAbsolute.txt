@@ -1,0 +1,15 @@
+/workspace/quick-tools/PRJ-011-QT-001-polyglot-idempotency/dotnet/bin/Debug/net8.0/idempotency
+/workspace/quick-tools/PRJ-011-QT-001-polyglot-idempotency/dotnet/bin/Debug/net8.0/idempotency.deps.json
+/workspace/quick-tools/PRJ-011-QT-001-polyglot-idempotency/dotnet/bin/Debug/net8.0/idempotency.runtimeconfig.json
+/workspace/quick-tools/PRJ-011-QT-001-polyglot-idempotency/dotnet/bin/Debug/net8.0/idempotency.dll
+/workspace/quick-tools/PRJ-011-QT-001-polyglot-idempotency/dotnet/bin/Debug/net8.0/idempotency.pdb
+/workspace/quick-tools/PRJ-011-QT-001-polyglot-idempotency/dotnet/obj/Debug/net8.0/idempotency.GeneratedMSBuildEditorConfig.editorconfig
+/workspace/quick-tools/PRJ-011-QT-001-polyglot-idempotency/dotnet/obj/Debug/net8.0/idempotency.AssemblyInfoInputs.cache
+/workspace/quick-tools/PRJ-011-QT-001-polyglot-idempotency/dotnet/obj/Debug/net8.0/idempotency.AssemblyInfo.cs
+/workspace/quick-tools/PRJ-011-QT-001-polyglot-idempotency/dotnet/obj/Debug/net8.0/idempotency.csproj.CoreCompileInputs.cache
+/workspace/quick-tools/PRJ-011-QT-001-polyglot-idempotency/dotnet/obj/Debug/net8.0/idempotency.sourcelink.json
+/workspace/quick-tools/PRJ-011-QT-001-polyglot-idempotency/dotnet/obj/Debug/net8.0/idempotency.dll
+/workspace/quick-tools/PRJ-011-QT-001-polyglot-idempotency/dotnet/obj/Debug/net8.0/refint/idempotency.dll
+/workspace/quick-tools/PRJ-011-QT-001-polyglot-idempotency/dotnet/obj/Debug/net8.0/idempotency.pdb
+/workspace/quick-tools/PRJ-011-QT-001-polyglot-idempotency/dotnet/obj/Debug/net8.0/idempotency.genruntimeconfig.cache
+/workspace/quick-tools/PRJ-011-QT-001-polyglot-idempotency/dotnet/obj/Debug/net8.0/ref/idempotency.dll

@@ -2,7 +2,7 @@
 
 Lista dos 94 itens rastreaveis (topicos + subtopicos). `coberto` significa que o repositorio tem artefato e teste ou documento executavel. `parcial` significa recorte incompleto. `aberto` ainda nao foi trabalhado neste ciclo.
 
-Atualizado com PRJ-001 a PRJ-010.
+Atualizado com PRJ-001 a PRJ-011.
 
 | # | Item | Status | Evidencia |
 | --- | --- | --- | --- |
@@ -18,7 +18,7 @@ Atualizado com PRJ-001 a PRJ-010.
 | 10 | FDE Tiers | coberto | PRJ-009 `tiers.md` |
 | 11 | Learn a Language | coberto | Python, Go, Rust, C++ no hackathon |
 | 12 | Python | coberto | quick-tools e orquestrador |
-| 13 | JavaScript / TypeScript | aberto | P6/P8 |
+| 13 | JavaScript / TypeScript | coberto | PRJ-011 idempotencia em TypeScript compilado |
 | 14 | Java / Scala | coberto | PRJ-010 consumidor Java; Scala nao usado |
 | 15 | Go | coberto | PRJ-001-QT-001 |
 | 16 | Rust | coberto | PRJ-001-QT-004 |
@@ -30,7 +30,7 @@ Atualizado com PRJ-001 a PRJ-010.
 | 22 | CSS | coberto | `PRJ-007-QT-004-agent-dashboard/styles.css` |
 | 23 | HTML | coberto | `PRJ-007-QT-004-agent-dashboard/index.html` |
 | 24 | JavaScript | coberto | `app.js` e BFF Node |
-| 25 | React | aberto | P6/P8 |
+| 25 | React | coberto | PRJ-011 render com react-dom/server; browser nao aberto |
 | 26 | Backend Skills | coberto | PRJ-004 FastAPI em camadas |
 | 27 | SQL | coberto | RLS, schema, `hackathon/sql_dates.sql` |
 | 28 | Node.js | coberto | BFF `bff.js` do painel |
@@ -103,9 +103,9 @@ Atualizado com PRJ-001 a PRJ-010.
 
 ## Contagem
 
-- Cobertos: 75
+- Cobertos: 77
 - Parciais: 10
-- Abertos: 9
+- Abertos: 7
 - Total: 94
 
 Itens `parcial` nao entram na conta de cobertura completa. A sequencia P1-P8 do plano esta no repositorio como PRJ-002 a PRJ-009. Itens abertos ou parciais pedem execucao real (cluster, Spark, Airflow, modelo, org Salesforce) ou ferramenta ainda nao usada.

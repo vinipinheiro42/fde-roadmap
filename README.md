@@ -79,7 +79,8 @@ fde-roadmap/
     ├── PRJ-007-llmops-rollout/
     ├── PRJ-008-plataforma-multitenant/
     ├── PRJ-009-empresa-agentica/
-    └── PRJ-010-runtime-gaps/
+    ├── PRJ-010-runtime-gaps/
+    └── PRJ-011-polyglot-portal/
 ```
 
 ## Convenção de IDs
@@ -156,6 +157,7 @@ Abra os arquivos em [excalidraw.com](https://excalidraw.com).
 - [`PRJ-008`](projects/PRJ-008-plataforma-multitenant/README.md): isolamento por tenant, cota, failover e varredura de segredo.
 - [`PRJ-009`](projects/PRJ-009-empresa-agentica/README.md): capstone com A2A local e segundo cliente por configuracao.
 - [`PRJ-010`](projects/PRJ-010-runtime-gaps/README.md): Spark local, Airflow, GraphQL, Java, vetor, replay, cache e Docker.
+- [`PRJ-011`](projects/PRJ-011-polyglot-portal/README.md): idempotencia em sete linguagens e portal React.
 
 Cobertura dos 94 itens: [`maps/roadmap-coverage.md`](maps/roadmap-coverage.md).
 
