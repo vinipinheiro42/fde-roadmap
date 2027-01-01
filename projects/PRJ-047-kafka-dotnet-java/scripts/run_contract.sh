@@ -7,6 +7,7 @@ printf '%s\n' \
   '{"event_id":"c1","amount":10}' \
   '{"event_id":"c1","amount":10}' \
   '{"amount":3}' \
+  '{"event_id":"c3"}' \
   '{"event_id":"c2","amount":20}' \
   | sudo docker exec -i redpanda rpk topic produce dispute-contract >/dev/null
 dotnet run --project "$root/dotnet/Consumer.csproj" -- --consume

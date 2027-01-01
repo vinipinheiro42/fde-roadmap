@@ -27,7 +27,7 @@ public class Consumer {
                 records.forEach(record -> {
                     String value = record.value();
                     String id = extract(value, "event_id");
-                    if (id != null && value.contains("\"amount\"") && !accepted.contains(id)) accepted.add(id);
+                    if (id != null && extractNumber(value, "amount") && !accepted.contains(id)) accepted.add(id);
                 });
             }
         }
@@ -52,5 +52,9 @@ public class Consumer {
         int from = start + needle.length();
         int end = json.indexOf("\"", from);
         return end < 0 ? null : json.substring(from, end);
+    }
+
+    static boolean extractNumber(String json, String key) {
+        return json.contains("\"" + key + "\":");
     }
 }
