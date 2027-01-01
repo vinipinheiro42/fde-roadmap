@@ -33,9 +33,9 @@ Baseline:
 
 Cobertura no `fde-roadmap`:
 
-- coberto: 75
-- parcial: 13
-- aberto: 8
+- coberto: 83
+- parcial: 9
+- aberto: 4
 
 A contagem acima inclui o PRJ-065. O levantamento inicial era 33, 25 e 38.
 
@@ -60,7 +60,7 @@ A base de ciência de dados é forte; o que falta é o formato embarcado com cli
 
 - **1. Definição do papel FDDS**: baseline: **Revisar** (Ciência de dados aplicada a negócio no Santander; o papel FDDS em si é novo.): cobertura: **parcial** (PRJ-002 `docs/fde-role.md` descreve o papel FDE, não o FDDS.)
   - Cientista de dados que trabalha dentro do cliente, do discovery à entrega e à medição de impacto, e leva o que aprendeu de volta ao produto.
-- **2. Diferença entre FDDS, FDE e DS de produto**: baseline: **Revisar** (Mapear a própria narrativa para cada tipo de vaga.): cobertura: **aberto**
+- **2. Diferença entre FDDS, FDE e DS de produto**: baseline: **Revisar** (Mapear a própria narrativa para cada tipo de vaga.): cobertura: **coberto** (PRJ-072: docs/roles.md)
   - FDDS pesa em SQL, estatística, experimentos, métricas e comunicação de impacto; FDE pesa em integração, deploy e operação.
 - **3. Trabalho embarcado no cliente**: baseline: **Revisar** (Stakeholders internos no Santander; cliente externo pouco comprovado.): cobertura: **coberto** (PRJ-004 `docs/embedded-journal.md`.)
   - Participar da rotina do cliente, dos dados e das reuniões onde a decisão acontece.
@@ -72,9 +72,9 @@ A base de ciência de dados é forte; o que falta é o formato embarcado com cli
 - **5. Discovery de fluxos, dados e dores do cliente**: baseline: **Revisar** (Discovery de negócio feito internamente; formato de entrevista com cliente a praticar.): cobertura: **coberto** (PRJ-002 `discovery/` e quick-tool PRJ-002-QT-003 discovery-delta-kit.)
 - **6. Levantamento e priorização das fontes de dados do cliente**: baseline: **Domina** (Migração de ETL financeiro legado e integrações de dados no Santander e na Asset.): cobertura: **parcial** (PRJ-006 harmoniza quatro fontes de um varejo fictício; não há priorização por viabilidade, valor e esforço.)
 - **7. Critérios de sucesso e métrica combinados antes de começar**: baseline: **Domina** (Teste A/B do 3DS com métrica de sucesso e fraude como métrica de segurança.): cobertura: **coberto** (PRJ-002 `discovery/success-criteria.md`, com critério e forma de medir.)
-- **8. Baseline antes da intervenção**: baseline: **Revisar** (6sense pede baseline documentado por engajamento.): cobertura: **parcial** (PRJ-010-QT-008 calcula baseline de atendimento com premissa declarada, sem série histórica.)
+- **8. Baseline antes da intervenção**: baseline: **Revisar** (6sense pede baseline documentado por engajamento.): cobertura: **coberto** (PRJ-072: baseline de seis meses igual a 0.180)
 - **9. Escopo, sequência e trade-off entre escopo, velocidade e qualidade**: baseline: **Revisar** | cobertura: **coberto** (PRJ-002 `docs/scope-tradeoffs.md` e manifesto de escopo.)
-- **10. Proof of Value com prazo curto**: baseline: **Revisar** (Prova de valor rascunhada no projeto de crédito fora deste repositório.): cobertura: **aberto** (Não há documento de Proof of Value no `fde-roadmap`.)
+- **10. Proof of Value com prazo curto**: baseline: **Revisar** (Prova de valor rascunhada no projeto de crédito fora deste repositório.): cobertura: **coberto** (PRJ-072: docs/pov.md)
   - Uma página: resultado principal honesto, evidências, pedido de decisão e risco.
 
 ## 2. Fundamentos de análise
@@ -94,7 +94,7 @@ A base de ciência de dados é forte; o que falta é o formato embarcado com cli
 - **18. Intervalos de confiança e bootstrap**: baseline: **Domina** (Bootstrap com IC 95% no teste A/B do 3DS.): cobertura: **coberto** (PRJ-065: bootstrap IC 95% de -0.0075 a 0.0746)
 - **19. Tamanho de amostra, poder e efeito mínimo detectável**: baseline: **Revisar** (Desenho do 3DS feito; cálculo de poder a revisar como tema próprio.): cobertura: **coberto** (PRJ-065: 670 por braco para detectar 0.16 contra 0.22)
 - **20. Métodos bayesianos**: baseline: **Aprender do zero** (Lacuna declarada: sem uso em produção.): cobertura: **coberto** (PRJ-038 estima a posterior do lift com NumPyro NUTS; PRJ-005-QT-003 usa escore Beta-Binomial; PRJ-007-QT-006 compara leitura Beta simples.)
-- **21. Visualização de resultados**: baseline: **Revisar** (Dashboards entregues; visualização estatística para decisão a praticar.): cobertura: **aberto** (Não há gráficos nos projetos FDDS; as saídas são tabelas Markdown e JSON.)
+- **21. Visualização de resultados**: baseline: **Revisar** (Dashboards entregues; visualização estatística para decisão a praticar.): cobertura: **coberto** (PRJ-072: docs/baseline.svg)
 
 ## 3. Dados do cliente e plataformas
 
@@ -212,14 +212,14 @@ A base de ciência de dados é forte; o que falta é o formato embarcado com cli
 
 - **87. Comunicação técnica e não técnica**: baseline: **Revisar** (Instrutor de Data Science na Coderhouse, turmas de 20 a 40 alunos.): cobertura: **coberto** (PRJ-009 `docs/communication.md`.)
 - **88. Relatório executivo**: baseline: **Revisar** | cobertura: **coberto** (PRJ-007-QT-007 `executive-report.md`, com valor, risco e decisão pedida.)
-- **89. Explicar o que os números significam e o que não significam**: baseline: **Revisar** (6sense pede isso explicitamente.): cobertura: **parcial** (PRJ-038 `docs/decision.md` avisa que o resultado sintético não prova efeito em cliente real.)
-- **90. Medição de impacto, ROI e análise de valor**: baseline: **Domina** (Campanha de IOF com retorno projetado de R$ 500 milhões em 10 anos, sempre apresentado como projeção.): cobertura: **parcial** (PRJ-007 `docs/roi.md` com premissas de laboratório.)
-- **91. Dashboards de resultado para liderança e Customer Success**: baseline: **Revisar** | cobertura: **parcial** (Painel HTML do PRJ-007-QT-004 para agente; sem painel de resultado de engajamento.)
-- **92. Apresentar resultados a executivos**: baseline: **Revisar** | cobertura: **parcial** (PRJ-007-QT-007 `vp-roleplay.md`, roleplay escrito.)
+- **89. Explicar o que os números significam e o que não significam**: baseline: **Revisar** (6sense pede isso explicitamente.): cobertura: **coberto** (PRJ-072: docs/meaning.md)
+- **90. Medição de impacto, ROI e análise de valor**: baseline: **Domina** (Campanha de IOF com retorno projetado de R$ 500 milhões em 10 anos, sempre apresentado como projeção.): cobertura: **parcial** (PRJ-072 pede piloto; ainda nao ha impacto medido depois da intervencao)
+- **91. Dashboards de resultado para liderança e Customer Success**: baseline: **Revisar** | cobertura: **coberto** (PRJ-072: docs/dashboard.html)
+- **92. Apresentar resultados a executivos**: baseline: **Revisar** | cobertura: **coberto** (PRJ-072: docs/executive.md)
 - **93. Escrita técnica**: baseline: **Domina** (Documentação e padrões de CI/CD.): cobertura: **coberto** (READMEs, runbook e postmortem do PRJ-002.)
 - **94. Produtizar análise reutilizável entre clientes**: baseline: **Revisar** | cobertura: **coberto** (Catálogo, PRJ-002-QT-005 e segundo cliente só com outra configuração.)
 - **95. Levar aprendizados do campo de volta ao produto**: baseline: **Revisar** | cobertura: **coberto** (PRJ-007 `docs/feedback.md`.)
-- **96. Workshop e treinamento do time do cliente**: baseline: **Revisar** (Experiência de ensino na Coderhouse; workshop com cliente a praticar.): cobertura: **aberto**
+- **96. Workshop e treinamento do time do cliente**: baseline: **Revisar** (Experiência de ensino na Coderhouse; workshop com cliente a praticar.): cobertura: **coberto** (PRJ-072: docs/workshop.md)
 
 ## Contagem por seção
 
