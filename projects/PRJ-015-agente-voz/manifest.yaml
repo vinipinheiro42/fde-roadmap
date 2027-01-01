@@ -1,0 +1,4 @@
+project:
+  id: PRJ-015
+  name: agente-voz
+  scenario: synthetic

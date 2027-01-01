@@ -164,3 +164,7 @@ jobs:
           test -f projects/PRJ-014-local-labs/docs/labs.md
           grep -q 'OpenCode' projects/PRJ-014-local-labs/docs/labs.md
           grep -q 'LocalStack' projects/PRJ-014-local-labs/docs/labs.md
+      - name: PRJ-015
+        run: |
+          cd projects/PRJ-015-agente-voz
+          PYTHONPATH=. python3 -m pytest -q
