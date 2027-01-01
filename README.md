@@ -106,7 +106,8 @@ fde-roadmap/
     ├── PRJ-044-go-react-rls/
     ├── PRJ-045-churn-uplift/
     ├── PRJ-047-kafka-dotnet-java/
-    └── PRJ-048-serverless-localstack/
+    ├── PRJ-048-serverless-localstack/
+    └── PRJ-049-rust-pii/
 ```
 
 ## Convenção de IDs
@@ -211,6 +212,7 @@ Abra os arquivos em [excalidraw.com](https://excalidraw.com).
 - [`PRJ-045`](projects/PRJ-045-churn-uplift/README.md): T-Learner, calibracao e drift em dados sinteticos.
 - [`PRJ-047`](projects/PRJ-047-kafka-dotnet-java/README.md): ASP.NET e Spring Boot no mesmo topico Redpanda.
 - [`PRJ-048`](projects/PRJ-048-serverless-localstack/README.md): Lambda, API Gateway, SQS e DLQ no LocalStack.
+- [`PRJ-049`](projects/PRJ-049-rust-pii/README.md): redator de cartao em Rust com benchmark.
 
 Cobertura dos 94 itens: [`maps/roadmap-coverage.md`](maps/roadmap-coverage.md).
 

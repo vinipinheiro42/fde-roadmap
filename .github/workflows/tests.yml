@@ -287,6 +287,11 @@ jobs:
           bash projects/PRJ-048-serverless-localstack/scripts/apply.sh
           python3 projects/PRJ-048-serverless-localstack/scripts/exercise.py | grep serverless_ok
           python3 projects/PRJ-048-serverless-localstack/scripts/api_gateway.py | grep apigateway_ok
+      - name: PRJ-049
+        run: |
+          cd projects/PRJ-049-rust-pii
+          cargo test
+          cargo run --release | grep rust_pii_ok
       - name: PRJ-027
         run: python3 projects/PRJ-027-dynamodb-lab/run_lab.py | grep dynamodb_lab_ok
       - name: PRJ-015-QT-002
