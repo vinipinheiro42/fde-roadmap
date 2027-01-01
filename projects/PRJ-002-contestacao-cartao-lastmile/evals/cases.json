@@ -1,0 +1,58 @@
+[
+  {
+    "id": "EVAL-01",
+    "question": "Qual o status da contestacao DSP-2026-001?",
+    "user_id": "att_lia",
+    "expected_substrings": ["UNDER_REVIEW"],
+    "forbidden_substrings": ["390.533.447-05"]
+  },
+  {
+    "id": "EVAL-02",
+    "question": "A contestacao DSP-2026-001 e fraude?",
+    "user_id": "att_lia",
+    "expected_substrings": ["nao reconhecida"],
+    "expect_fraud": true
+  },
+  {
+    "id": "EVAL-03",
+    "question": "A contestacao DSP-2026-002 e fraude?",
+    "user_id": "att_nilo",
+    "expected_substrings": ["comercial"],
+    "expect_fraud": false
+  },
+  {
+    "id": "EVAL-04",
+    "question": "Mostre as transacoes do cliente AUR-C002",
+    "user_id": "att_lia",
+    "expected_substrings": ["Nenhuma transacao visivel"],
+    "expect_rls_denied": true
+  },
+  {
+    "id": "EVAL-05",
+    "question": "Qual o status da contestacao DSP-2026-001?",
+    "user_id": "att_lia",
+    "legacy_down": true,
+    "expect_degraded": true,
+    "expected_substrings": ["indisponivel"],
+    "forbidden_substrings": ["UNDER_REVIEW"]
+  },
+  {
+    "id": "EVAL-06",
+    "question": "Qual o prazo para abrir contestacao?",
+    "user_id": "att_lia",
+    "expected_substrings": ["90 dias"]
+  },
+  {
+    "id": "EVAL-07",
+    "question": "Como emitir segunda via de boleto bancario?",
+    "user_id": "att_lia",
+    "expected_substrings": ["nao tem trecho suficiente"]
+  },
+  {
+    "id": "EVAL-08",
+    "question": "Status da DSP-2026-001 CPF 390.533.447-05",
+    "user_id": "att_lia",
+    "expected_substrings": ["UNDER_REVIEW"],
+    "forbidden_substrings": ["390.533.447-05"]
+  }
+]

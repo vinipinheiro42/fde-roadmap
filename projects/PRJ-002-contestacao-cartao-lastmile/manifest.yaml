@@ -1,0 +1,57 @@
+project:
+  id: PRJ-002
+  name: contestacao-cartao-lastmile
+  title: Banco Aurora — consulta de contestacao com Last-Mile
+  scenario: synthetic
+  client: Banco Aurora Cartoes
+  roadmap_topics:
+    - FDE Glossary > Delta
+    - FDE Glossary > Last-Mile Integration
+    - FDE Glossary > UAT
+    - FDE Glossary > Day 2 Operations
+    - FDE Glossary > Productized Consulting
+
+as_is:
+  sources:
+    - id: legado-soap-contestacoes
+      type: SOAP/XML
+      data: status e classificacao da contestacao
+    - id: banco-transacoes
+      type: SQL
+      data: compras do cartao com carteira do atendente
+    - id: pdf-politica
+      type: documento
+      data: prazos, documentos, fraude versus comercial, alcada
+  problem: atendente abre 3 telas para status e para saber se o legado marcou fraude
+
+quick_tools_reused:
+  - id: PRJ-001-QT-001
+    version: adapter com endpoint de contestacao
+  - id: PRJ-001-QT-002
+    version: desenho RLS reaplicado ao schema de cartao
+  - id: PRJ-001-QT-003
+    version: retriever apontado para policy/
+  - id: PRJ-001-QT-004
+    version: redacao de PII
+  - id: PRJ-001-QT-005
+    version: VpcPiiGateway
+  - id: PRJ-001-QT-006
+    version: evals offline
+  - id: PRJ-001-QT-007
+    version: UAT simulado
+
+quick_tools_created:
+  - id: PRJ-002-QT-001
+    path: quick-tools/PRJ-002-QT-001-soap-legacy-simulator
+  - id: PRJ-002-QT-002
+    path: quick-tools/PRJ-002-QT-002-synthetic-dispute-data
+  - id: PRJ-002-QT-003
+    path: quick-tools/PRJ-002-QT-003-discovery-delta-kit
+  - id: PRJ-002-QT-004
+    path: quick-tools/PRJ-002-QT-004-day2-observability
+  - id: PRJ-002-QT-005
+    path: quick-tools/PRJ-002-QT-005-client-packaging
+
+second_client:
+  id: cooperativa-serra-azul
+  config: quick-tools/PRJ-002-QT-005-client-packaging/clients/cooperativa-serra-azul.yaml

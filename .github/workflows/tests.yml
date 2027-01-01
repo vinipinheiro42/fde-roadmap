@@ -1,0 +1,42 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: "1.23"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Install pytest
+        run: python3 -m pip install pytest
+      - name: PRJ-001
+        run: |
+          (cd quick-tools/PRJ-001-QT-001-go-soap-rest-adapter && go test ./...)
+          (cd quick-tools/PRJ-001-QT-002-py-sql-rls-connector && python3 -m pytest -q)
+          (cd quick-tools/PRJ-001-QT-003-py-pdf-rag-retriever && python3 -m pytest -q)
+          (cd quick-tools/PRJ-001-QT-004-rust-pii-gateway && cargo test)
+          (cd quick-tools/PRJ-001-QT-005-py-orchestrator-router && python3 -m pytest -q)
+          (cd quick-tools/PRJ-001-QT-006-py-evals-harness && python3 -m pytest -q)
+          (cd quick-tools/PRJ-001-QT-007-py-uat-runner && python3 -m pytest -q)
+      - name: PRJ-002
+        run: |
+          (cd quick-tools/PRJ-002-QT-001-soap-legacy-simulator && python3 -m pytest -q)
+          (cd quick-tools/PRJ-002-QT-002-synthetic-dispute-data && python3 -m pytest -q)
+          (cd quick-tools/PRJ-002-QT-003-discovery-delta-kit && python3 -m pytest -q)
+          (cd quick-tools/PRJ-002-QT-004-day2-observability && python3 -m pytest -q)
+          (cd quick-tools/PRJ-002-QT-005-client-packaging && python3 -m pytest -q)
+          python3 quick-tools/PRJ-002-QT-002-synthetic-dispute-data/generate.py --out projects/PRJ-002-contestacao-cartao-lastmile/data
+          (cd projects/PRJ-002-contestacao-cartao-lastmile && python3 -m pytest -q)
+          python3 projects/PRJ-002-contestacao-cartao-lastmile/src/evals.py
+          python3 projects/PRJ-002-contestacao-cartao-lastmile/src/uat.py
+          g++ -std=c++17 projects/PRJ-002-contestacao-cartao-lastmile/hackathon/height_checker.cpp -o /tmp/height_checker
+          /tmp/height_checker

@@ -1,0 +1,10 @@
+Versao: 2026.1
+Uso: instrucao de referencia. O orquestrador deste projeto e deterministico e nao chama modelo.
+
+Responda ao atendente com:
+1. status da contestacao vindo do legado, ou aviso de indisponibilidade
+2. transacoes visiveis no escopo autenticado
+3. trecho da politica com citacao, ou abstencao
+4. classificacao de fraude somente se estiver gravada no legado
+
+Nao invente status. Nao reclassifique fraude. Nao exponha CPF, cartao, e-mail ou telefone em log.

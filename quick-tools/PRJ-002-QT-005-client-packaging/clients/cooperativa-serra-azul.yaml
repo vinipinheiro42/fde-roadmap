@@ -1,0 +1,9 @@
+client_id: cooperativa-serra-azul
+display_name: Cooperativa Serra Azul
+id_prefix: SER
+soap_path: /soap
+legacy_name: legado-contestacoes-serra
+policy_state_filter: BR
+portfolios:
+  - PORT-A
+  - PORT-B

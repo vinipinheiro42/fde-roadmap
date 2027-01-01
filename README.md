@@ -18,16 +18,20 @@ fde-roadmap/
 │   ├── PRJ-001-QT-004-rust-pii-gateway/
 │   ├── PRJ-001-QT-005-py-orchestrator-router/
 │   ├── PRJ-001-QT-006-py-evals-harness/
-│   └── PRJ-001-QT-007-py-uat-runner/
+│   ├── PRJ-001-QT-007-py-uat-runner/
+│   ├── PRJ-002-QT-001-soap-legacy-simulator/
+│   ├── PRJ-002-QT-002-synthetic-dispute-data/
+│   ├── PRJ-002-QT-003-discovery-delta-kit/
+│   ├── PRJ-002-QT-004-day2-observability/
+│   └── PRJ-002-QT-005-client-packaging/
 ├── providers/                  # Receitas de infra/deploy/rede por provedor
 │   ├── aws/PRJ-001-QT-001-PRV-AWS/
 │   ├── gcp/PRJ-001-QT-001-PRV-GCP/
 │   ├── azure/PRJ-001-QT-001-PRV-AZR/
 │   └── salesforce/PRJ-001-QT-001-PRV-SF/
 └── projects/                   # Cenários ponta a ponta que compõem os QTs (agnósticos de provedor)
-    └── PRJ-001-seguradora-lastmile/
-        ├── manifest.yaml
-        └── README.md
+    ├── PRJ-001-seguradora-lastmile/
+    └── PRJ-002-contestacao-cartao-lastmile/
 ```
 
 ## Convenção de IDs
@@ -92,4 +96,11 @@ Tudo de uma vez:
 
 Abra os arquivos em [excalidraw.com](https://excalidraw.com).
 
-Veja o índice completo em [`CATALOG.md`](CATALOG.md) e o projeto em [`projects/PRJ-001-seguradora-lastmile/`](projects/PRJ-001-seguradora-lastmile/README.md).
+## Projetos
+
+- [`PRJ-001`](projects/PRJ-001-seguradora-lastmile/README.md): seguradora ficticia, last-mile, evals e UAT.
+- [`PRJ-002`](projects/PRJ-002-contestacao-cartao-lastmile/README.md): banco ficticio, contestacao de cartao, Day 2 e segundo cliente.
+
+Cobertura dos 94 itens: [`maps/roadmap-coverage.md`](maps/roadmap-coverage.md).
+
+Veja o índice completo em [`CATALOG.md`](CATALOG.md).
