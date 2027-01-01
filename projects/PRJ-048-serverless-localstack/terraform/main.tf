@@ -7,6 +7,11 @@ terraform {
   }
 }
 
+variable "lambda_endpoint" {
+  type    = string
+  default = "http://172.17.0.1:4566"
+}
+
 provider "aws" {
   region                      = "us-east-1"
   access_key                  = "test"
@@ -72,7 +77,7 @@ resource "aws_lambda_function" "intake" {
       TABLE     = aws_dynamodb_table.keys.name
       QUEUE_URL = aws_sqs_queue.events.url
       DLQ_URL   = aws_sqs_queue.dlq.url
-      AWS_ENDPOINT = "http://172.17.0.1:4566"
+      AWS_ENDPOINT = var.lambda_endpoint
     }
   }
 }

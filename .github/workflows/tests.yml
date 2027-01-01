@@ -279,6 +279,7 @@ jobs:
       - name: PRJ-048
         run: |
           python3 -m pip install boto3
+          docker rm -f localstack
           docker run -d --name localstack -p 4566:4566 -v /var/run/docker.sock:/var/run/docker.sock -e SERVICES=lambda,sqs,dynamodb,apigateway,iam,sts localstack/localstack:4.3
           for i in $(seq 1 40); do curl -sf http://127.0.0.1:4566/_localstack/health && break; sleep 2; done
           curl -fsSL https://releases.hashicorp.com/terraform/1.9.8/terraform_1.9.8_linux_amd64.zip -o /tmp/tf.zip
