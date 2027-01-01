@@ -218,3 +218,5 @@ jobs:
         run: |
           node quick-tools/PRJ-015-QT-002-voice-intent-polyglot/node/intent.test.js
           (cd quick-tools/PRJ-015-QT-002-voice-intent-polyglot/go && go run .)
+          (cd quick-tools/PRJ-015-QT-002-voice-intent-polyglot/java && javac Intent.java && java Intent)
+          dotnet run --project quick-tools/PRJ-015-QT-002-voice-intent-polyglot/dotnet/intent.csproj
