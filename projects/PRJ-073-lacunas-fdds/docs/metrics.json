@@ -1,0 +1,70 @@
+{
+  "frames": {
+    "pandas_mean": 87.85,
+    "polars_mean": 87.85,
+    "match": true
+  },
+  "sources": [
+    {
+      "source": "core",
+      "value": 5,
+      "effort": 2,
+      "viability": 5,
+      "score": 8
+    },
+    {
+      "source": "crm",
+      "value": 4,
+      "effort": 3,
+      "viability": 4,
+      "score": 5
+    },
+    {
+      "source": "app",
+      "value": 3,
+      "effort": 4,
+      "viability": 2,
+      "score": 1
+    }
+  ],
+  "stats": {
+    "mean": 0.014,
+    "variance": 1.029,
+    "n": 500
+  },
+  "interference": {
+    "unit": "cluster",
+    "clusters": 20,
+    "effect": 0.991
+  },
+  "multivariate": {
+    "cells": [
+      {
+        "a": 0,
+        "b": 0,
+        "mean": 9.982
+      },
+      {
+        "a": 0,
+        "b": 1,
+        "mean": 10.752
+      },
+      {
+        "a": 1,
+        "b": 0,
+        "mean": 11.252
+      },
+      {
+        "a": 1,
+        "b": 1,
+        "mean": 12.321
+      }
+    ]
+  },
+  "impact": {
+    "lift": 7.517,
+    "value": 1503.375,
+    "cost": 400,
+    "roi": 2.758
+  }
+}

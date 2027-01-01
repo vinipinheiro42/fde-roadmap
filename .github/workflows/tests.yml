@@ -379,6 +379,12 @@ jobs:
         run: python3 projects/PRJ-071-warehouse-cliente/src/run.py | grep streamed_rows
       - name: PRJ-072
         run: python3 projects/PRJ-072-engajamento-fdds/src/engagement.py | grep baseline
+      - name: PRJ-073
+        run: |
+          python3 -m pip install pandas polars
+          cd projects/PRJ-073-lacunas-fdds
+          python3 -m pytest -q
+          PYTHONPATH=src python3 src/gaps.py | grep pandas_mean
       - name: PRJ-027
         run: python3 projects/PRJ-027-dynamodb-lab/run_lab.py | grep dynamodb_lab_ok
       - name: PRJ-015-QT-002
