@@ -17,7 +17,7 @@ jobs:
           python-version: "3.12"
       - uses: dtolnay/rust-toolchain@stable
       - name: Install pytest
-        run: python3 -m pip install pytest
+        run: python3 -m pip install pytest fastmcp
       - name: PRJ-001
         run: |
           (cd quick-tools/PRJ-001-QT-001-go-soap-rest-adapter && go test ./...)
@@ -40,3 +40,14 @@ jobs:
           python3 projects/PRJ-002-contestacao-cartao-lastmile/src/uat.py
           g++ -std=c++17 projects/PRJ-002-contestacao-cartao-lastmile/hackathon/height_checker.cpp -o /tmp/height_checker
           /tmp/height_checker
+      - name: PRJ-003
+        run: |
+          (cd quick-tools/PRJ-003-QT-001-fastmcp-attend-server && python3 -m pytest -q)
+          (cd quick-tools/PRJ-003-QT-002-subagent-router && python3 -m pytest -q)
+          (cd quick-tools/PRJ-003-QT-003-model-provider-adapter && python3 -m pytest -q)
+          (cd quick-tools/PRJ-003-QT-004-prompt-registry && python3 -m pytest -q)
+          (cd quick-tools/PRJ-003-QT-005-testing-center-cases && python3 -m pytest -q)
+          (cd quick-tools/PRJ-003-QT-006-prompt-injection-guard && python3 -m pytest -q)
+          (cd quick-tools/PRJ-003-QT-007-human-approval-audit && python3 -m pytest -q)
+          (cd projects/PRJ-003-agente-atendimento-subagents && python3 -m pytest -q)
+          python3 projects/PRJ-003-agente-atendimento-subagents/src/run_cases.py

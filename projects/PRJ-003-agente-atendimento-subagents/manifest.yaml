@@ -1,0 +1,16 @@
+project:
+  id: PRJ-003
+  name: agente-atendimento-subagents
+  client: Banco Aurora Cartoes
+  scenario: synthetic
+quick_tools_created:
+  - PRJ-003-QT-001
+  - PRJ-003-QT-002
+  - PRJ-003-QT-003
+  - PRJ-003-QT-004
+  - PRJ-003-QT-005
+  - PRJ-003-QT-006
+  - PRJ-003-QT-007
+quick_tools_reused:
+  - PRJ-001-QT-003
+  - PRJ-002-QT-002
