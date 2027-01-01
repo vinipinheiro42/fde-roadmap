@@ -33,9 +33,9 @@ Baseline:
 
 Cobertura no `fde-roadmap`:
 
-- coberto: 67
-- parcial: 17
-- aberto: 12
+- coberto: 72
+- parcial: 14
+- aberto: 10
 
 A contagem acima inclui o PRJ-065. O levantamento inicial era 33, 25 e 38.
 
@@ -177,7 +177,7 @@ A base de ciência de dados é forte; o que falta é o formato embarcado com cli
 - **69. Explicabilidade com SHAP e reason codes**: baseline: **Domina** (SHAP TreeExplainer no programa de recompensas.): cobertura: **coberto** (PRJ-068: SHAP medio absoluto; atrasos 0.0753)
 - **70. Sobrevivência, churn e NPV**: baseline: **Domina** (Simulações de sobrevivência e churn com NPV P10/P50/P90 na campanha de IOF.): cobertura: **coberto** (PRJ-069: Kaplan-Meier no mes 6 igual a 0.797 e NPV 80.64)
 - **71. Regressão quantílica**: baseline: **Domina** (QuantileRegressor P50/P75 no programa de recompensas.): cobertura: **coberto** (PRJ-069: QuantileRegressor P50 46.848 e P90 49.089)
-- **72. Modelo ajustado por cliente**: baseline: **Revisar** (Modelos por cliente aparecem em Empirical Security e 6sense.): cobertura: **aberto**
+- **72. Modelo ajustado por cliente**: baseline: **Revisar** (Modelos por cliente aparecem em Empirical Security e 6sense.): cobertura: **coberto** (PRJ-070: AUC banco-lab 0.697 e credor-lab 0.742)
 
 ## 7. Previsão e séries temporais
 
@@ -193,11 +193,11 @@ A base de ciência de dados é forte; o que falta é o formato embarcado com cli
 
 ### Operação de modelos: baseline: **Domina**
 
-- **78. Registro e versionamento de modelos**: baseline: **Domina** (MLflow no Santander.): cobertura: **aberto** (MLflow não aparece nos projetos.)
-- **79. Champion e challenger, promoção e rollback**: baseline: **Domina** (MLflow com Champion/Challenger.): cobertura: **parcial** (PRJ-007-QT-001 regressão de evals e gate de expansão; sem promoção de modelo.)
-- **80. Monitoramento de drift**: baseline: **Domina** (Lakehouse Monitoring no 3DS.): cobertura: **parcial** (PRJ-045 alerta quando a média da feature muda mais de 0.3; sem PSI nem drift de conceito.)
+- **78. Registro e versionamento de modelos**: baseline: **Domina** (MLflow no Santander.): cobertura: **coberto** (PRJ-070: modelos registrados no MLflow local com SQLite)
+- **79. Champion e challenger, promoção e rollback**: baseline: **Domina** (MLflow com Champion/Challenger.): cobertura: **coberto** (PRJ-070: champion e challenger empataram em 0.697; rollback para champion)
+- **80. Monitoramento de drift**: baseline: **Domina** (Lakehouse Monitoring no 3DS.): cobertura: **coberto** (PRJ-070: PSI 2.109 e AUC 0.279 depois de inverter o efeito)
 - **81. Modo sombra e rollout gradual**: baseline: **Revisar** | cobertura: **coberto** (PRJ-007-QT-003 modo sombra, `acted` sempre falso.)
-- **82. Servir modelo por API ou no ambiente do cliente**: baseline: **Revisar** (Deploy com DABs; ambiente do cliente a praticar.): cobertura: **parcial** (Deploy local em kind no PRJ-039 e PRJ-044, de serviços, não de modelo de ciência de dados.)
+- **82. Servir modelo por API ou no ambiente do cliente**: baseline: **Revisar** (Deploy com DABs; ambiente do cliente a praticar.): cobertura: **coberto** (PRJ-070: POST local devolveu probabilidade 0.493)
 
 ### IA generativa: baseline: **Revisar**
 

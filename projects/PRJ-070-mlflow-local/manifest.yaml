@@ -1,0 +1,4 @@
+project:
+  id: PRJ-070
+  name: mlflow-local
+  scenario: synthetic

@@ -366,6 +366,15 @@ jobs:
           cd projects/PRJ-069-previsao-sobrevivencia
           python3 -m pytest -q
           PYTHONPATH=src python3 src/forecast.py | grep calibrated_p90_coverage
+      - name: PRJ-070
+        run: |
+          python3 -m pip install mlflow
+          cd projects/PRJ-070-mlflow-local
+          python3 -m pytest -q
+          MLFLOW_DISABLE_AGENT_HINT=1 PYTHONPATH=src python3 src/ops.py | grep champion_auc
+          PYTHONPATH=src python3 src/serve.py &
+          sleep 3
+          curl -sf -X POST http://127.0.0.1:8100/ -H 'Content-Type: application/json' -d '{"x":0.2}' | grep probability
       - name: PRJ-027
         run: python3 projects/PRJ-027-dynamodb-lab/run_lab.py | grep dynamodb_lab_ok
       - name: PRJ-015-QT-002
