@@ -299,6 +299,12 @@ jobs:
           dbt seed --profiles-dir .
           dbt run --profiles-dir .
           dbt test --profiles-dir .
+      - name: PRJ-051
+        run: |
+          cd projects/PRJ-049-rust-pii && cargo build --release && cd ../..
+          python3 projects/PRJ-051-rust-http/server.py &
+          sleep 1
+          curl -sf -X POST http://127.0.0.1:8099/redact -H 'Content-Type: application/json' -d '{"text":"cartao 4111 1111 1111 1111 pedido 42"}' | grep '\[cartao\] pedido'
       - name: PRJ-027
         run: python3 projects/PRJ-027-dynamodb-lab/run_lab.py | grep dynamodb_lab_ok
       - name: PRJ-015-QT-002
