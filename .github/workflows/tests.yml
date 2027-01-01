@@ -153,3 +153,9 @@ jobs:
         run: |
           (cd quick-tools/PRJ-012-QT-001-local-model && python3 -m pytest -q)
           (cd quick-tools/PRJ-012-QT-002-provider-compare && python3 -m pytest -q)
+      - name: PRJ-013
+        run: |
+          cd projects/PRJ-013-portal-fullstack
+          npm install react@18.3.1 react-dom@18.3.1 vue@3.5.13 typescript@5.6.3 @types/node@22 --no-fund --no-audit
+          npx tsc --module commonjs --target es2020 --lib es2020,dom --types node server.ts
+          node portal.test.js

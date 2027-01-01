@@ -85,6 +85,7 @@
 | `PRJ-012` | Projeto | [Runtime de laboratorio](projects/PRJ-012-lab-runtime/README.md) | kind + Terraform + transformers | Kubernetes · Terraform · LLM | PRJ-012 | — |
 | `PRJ-012-QT-001` | Quick-tool | [Modelo local](quick-tools/PRJ-012-QT-001-local-model/README.md) | transformers | LLM Fundamentals | PRJ-012 | — |
 | `PRJ-012-QT-002` | Quick-tool | [Comparacao de provedores](quick-tools/PRJ-012-QT-002-provider-compare/README.md) | Python 3 | Choosing Model Providers | PRJ-012 | — |
+| `PRJ-013` | Projeto | [Portal full stack N1](projects/PRJ-013-portal-fullstack/README.md) | TypeScript + React + Vue + Node | Frontend | PRJ-013 | — |
 
 ## Mapas
 

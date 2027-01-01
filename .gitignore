@@ -21,6 +21,10 @@ quick-tools/PRJ-011-QT-001-polyglot-idempotency/typescript/package.json
 quick-tools/PRJ-011-QT-001-polyglot-idempotency/typescript/package-lock.json
 quick-tools/PRJ-011-QT-002-react-portal/package.json
 quick-tools/PRJ-011-QT-002-react-portal/package-lock.json
+projects/PRJ-013-portal-fullstack/node_modules/
+projects/PRJ-013-portal-fullstack/package.json
+projects/PRJ-013-portal-fullstack/package-lock.json
+projects/PRJ-013-portal-fullstack/server.js
 bin/
 obj/
 *.tfstate

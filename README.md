@@ -81,7 +81,8 @@ fde-roadmap/
     ├── PRJ-009-empresa-agentica/
     ├── PRJ-010-runtime-gaps/
     ├── PRJ-011-polyglot-portal/
-    └── PRJ-012-lab-runtime/
+    ├── PRJ-012-lab-runtime/
+    └── PRJ-013-portal-fullstack/
 ```
 
 ## Convenção de IDs
@@ -160,6 +161,7 @@ Abra os arquivos em [excalidraw.com](https://excalidraw.com).
 - [`PRJ-010`](projects/PRJ-010-runtime-gaps/README.md): Spark local, Airflow, GraphQL, Java, vetor, replay, cache e Docker.
 - [`PRJ-011`](projects/PRJ-011-polyglot-portal/README.md): idempotencia em sete linguagens e portal React.
 - [`PRJ-012`](projects/PRJ-012-lab-runtime/README.md): kind, Terraform local e modelo local pequeno.
+- [`PRJ-013`](projects/PRJ-013-portal-fullstack/README.md): portal N1 com Node, React e Vue.
 
 Cobertura dos 94 itens: [`maps/roadmap-coverage.md`](maps/roadmap-coverage.md).
 
