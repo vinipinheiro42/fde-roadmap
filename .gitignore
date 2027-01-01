@@ -13,3 +13,5 @@ projects/PRJ-003-agente-atendimento-subagents/data/
 *.tfstate.*
 .terraform/
 .terraform.lock.hcl
+
+*.class
