@@ -90,6 +90,7 @@
 | `PRJ-015` | Projeto | [Agente de voz N2](projects/PRJ-015-agente-voz/README.md) | Python + espeak + Whisper tiny | Voz · atendimento | PRJ-015 | — |
 | `PRJ-016` | Projeto | [Conectores N3](projects/PRJ-016-conectores/README.md) | Java 21 + .NET 8 + Postgres | Conectores · idempotencia | PRJ-016 | — |
 | `PRJ-017` | Projeto | [Streaming N4](projects/PRJ-017-streaming/README.md) | Redpanda + DuckDB | Kafka · warehouse | PRJ-017 | — |
+| `PRJ-018` | Projeto | [Edge offline N5](projects/PRJ-018-edge-offline/README.md) | Python | Edge · offline | PRJ-018 | — |
 
 ## Mapas
 
