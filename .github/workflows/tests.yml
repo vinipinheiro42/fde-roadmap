@@ -172,3 +172,7 @@ jobs:
         env:
           PGPASSWORD: fde
         run: bash projects/PRJ-016-conectores/scripts/run.sh
+      - name: PRJ-017
+        run: |
+          cd projects/PRJ-017-streaming
+          PYTHONPATH=. python3 -m pytest -q

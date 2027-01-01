@@ -85,7 +85,8 @@ fde-roadmap/
     ├── PRJ-013-portal-fullstack/
     ├── PRJ-014-local-labs/
     ├── PRJ-015-agente-voz/
-    └── PRJ-016-conectores/
+    ├── PRJ-016-conectores/
+    └── PRJ-017-streaming/
 ```
 
 ## Convenção de IDs
@@ -168,6 +169,7 @@ Abra os arquivos em [excalidraw.com](https://excalidraw.com).
 - [`PRJ-014`](projects/PRJ-014-local-labs/README.md): OpenCode e emuladores de AWS, GCP e Azure.
 - [`PRJ-015`](projects/PRJ-015-agente-voz/README.md): agente de voz N2 com STT local e transcricao imperfeita.
 - [`PRJ-016`](projects/PRJ-016-conectores/README.md): conectores Java e .NET no Postgres local.
+- [`PRJ-017`](projects/PRJ-017-streaming/README.md): streaming N4 com Redpanda e DuckDB no lugar de Snowflake.
 
 Cobertura dos 94 itens: [`maps/roadmap-coverage.md`](maps/roadmap-coverage.md).
 
