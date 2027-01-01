@@ -120,3 +120,9 @@ Checks novos, fora da conta dos 94. `coberto` aqui significa que o laboratorio e
 | L2-02 | CUPED | coberto | variancia caiu de 143.064 para 71.562 |
 | L2-03 | Analise bayesiana | coberto | NumPyro: P(lift>0)=1.0, IC 90% 3.331 a 5.345 |
 | L2-04 | Relatorio de decisao | coberto | PRJ-038 `docs/decision.md`, decisao seguir |
+| L2-05 | Conector legado no caso integrado | coberto | PRJ-039 consulta o simulador SOAP |
+| L2-06 | Streaming no caso integrado | coberto | PRJ-039 grava o evento pelo pipeline do PRJ-017 |
+| L2-07 | Tool calling MCP | coberto | tool FastMCP `lookup_case` |
+| L2-08 | Evals do caso integrado | coberto | dois casos, status esperado |
+| L2-09 | Deploy local em kind | coberto | deployment `prj039-case` Ready; resposta `prj-039` |
+| L2-10 | OpenTelemetry | coberto | spans `legacy.soap` e `case.lookup` em memoria |

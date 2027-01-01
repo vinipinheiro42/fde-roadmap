@@ -97,7 +97,8 @@ fde-roadmap/
     ├── PRJ-027-dynamodb-lab/
     ├── PRJ-036-a2a-http/
     ├── PRJ-037-bind-local/
-    └── PRJ-038-experimento-ab/
+    ├── PRJ-038-experimento-ab/
+    └── PRJ-039-caso-fde-integrado/
 ```
 
 ## Convenção de IDs
@@ -193,6 +194,7 @@ Abra os arquivos em [excalidraw.com](https://excalidraw.com).
 - [`PRJ-036`](projects/PRJ-036-a2a-http/README.md): dois agentes A2A por HTTP local.
 - [`PRJ-037`](projects/PRJ-037-bind-local/README.md): processo de laboratorio escutando so em localhost.
 - [`PRJ-038`](projects/PRJ-038-experimento-ab/README.md): experimento A/B sintetico com CUPED e NumPyro.
+- [`PRJ-039`](projects/PRJ-039-caso-fde-integrado/README.md): caso FDE com SOAP, streaming, MCP, evals, kind e OpenTelemetry.
 
 Cobertura dos 94 itens: [`maps/roadmap-coverage.md`](maps/roadmap-coverage.md).
 
