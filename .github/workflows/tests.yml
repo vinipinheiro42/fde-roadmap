@@ -249,6 +249,21 @@ jobs:
         run: |
           cd projects/PRJ-043-rag-hibrido
           python3 -m pytest -q
+      - name: PRJ-044
+        run: |
+          python3 - <<'PY'
+          import psycopg
+          sql = open("projects/PRJ-044-go-react-rls/sql/schema.sql").read()
+          with psycopg.connect("postgresql://fde:fde@127.0.0.1:5432/sharing", autocommit=True) as conn:
+              conn.execute(sql)
+          PY
+          (cd projects/PRJ-044-go-react-rls/go && go test ./...)
+          (cd projects/PRJ-044-go-react-rls/web && npm install react@18.3.1 react-dom@18.3.1 --no-fund --no-audit && node portal.test.js)
+          curl -fsSL https://releases.hashicorp.com/terraform/1.9.8/terraform_1.9.8_linux_amd64.zip -o /tmp/tf.zip
+          sudo unzip -o /tmp/tf.zip -d /usr/local/bin
+          (cd projects/PRJ-044-go-react-rls/terraform && terraform init -input=false && terraform apply -auto-approve)
+          curl -fsSL https://raw.githubusercontent.com/helm/helm/main/scripts/get-helm-3 | bash
+          helm lint projects/PRJ-044-go-react-rls/helm
       - name: PRJ-027
         run: python3 projects/PRJ-027-dynamodb-lab/run_lab.py | grep dynamodb_lab_ok
       - name: PRJ-015-QT-002
