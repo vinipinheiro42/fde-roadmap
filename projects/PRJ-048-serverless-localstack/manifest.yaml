@@ -1,0 +1,4 @@
+project:
+  id: PRJ-048
+  name: serverless-localstack
+  scenario: synthetic

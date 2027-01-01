@@ -142,3 +142,6 @@ Checks novos, fora da conta dos 94. `coberto` aqui significa que o laboratorio e
 | L2-24 | Embeddings neurais locais | coberto | MiniLM no RAG; Recall@1 1.0, igual ao bag-of-words neste conjunto |
 | L2-25 | Consumidores .NET e Java | coberto | os dois aceitaram `c1` e `c2` no topico `dispute-contract` |
 | L2-26 | Teste de contrato Kafka | coberto | mensagem sem `event_id` ignorada; id repetido entra uma vez |
+| L2-27 | Serverless no LocalStack | coberto | Terraform criou Lambda, SQS, DLQ e DynamoDB |
+| L2-28 | Idempotencia e DLQ | coberto | segunda chave repetiu; pedido sem chave foi para a DLQ |
+| L2-29 | API Gateway local | coberto | POST /events devolveu 200 |

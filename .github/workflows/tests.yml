@@ -276,6 +276,16 @@ jobs:
           docker run -d --name redpanda -p 9092:9092 redpandadata/redpanda:v24.2.7 redpanda start --overprovisioned --smp 1 --memory 512M --reserve-memory 0M --node-id 0 --check=false --kafka-addr PLAINTEXT://0.0.0.0:9092 --advertise-kafka-addr PLAINTEXT://127.0.0.1:9092
           for i in $(seq 1 30); do docker exec redpanda rpk cluster health | grep -q true && break; sleep 2; done
           bash projects/PRJ-047-kafka-dotnet-java/scripts/run_contract.sh | grep contract_ok
+      - name: PRJ-048
+        run: |
+          python3 -m pip install boto3
+          docker run -d --name localstack -p 4566:4566 -v /var/run/docker.sock:/var/run/docker.sock -e SERVICES=lambda,sqs,dynamodb,apigateway,iam,sts localstack/localstack:4.3
+          for i in $(seq 1 40); do curl -sf http://127.0.0.1:4566/_localstack/health && break; sleep 2; done
+          curl -fsSL https://releases.hashicorp.com/terraform/1.9.8/terraform_1.9.8_linux_amd64.zip -o /tmp/tf.zip
+          sudo unzip -o /tmp/tf.zip -d /usr/local/bin
+          bash projects/PRJ-048-serverless-localstack/scripts/apply.sh
+          python3 projects/PRJ-048-serverless-localstack/scripts/exercise.py | grep serverless_ok
+          python3 projects/PRJ-048-serverless-localstack/scripts/api_gateway.py | grep apigateway_ok
       - name: PRJ-027
         run: python3 projects/PRJ-027-dynamodb-lab/run_lab.py | grep dynamodb_lab_ok
       - name: PRJ-015-QT-002

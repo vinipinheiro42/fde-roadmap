@@ -105,7 +105,8 @@ fde-roadmap/
     ├── PRJ-043-rag-hibrido/
     ├── PRJ-044-go-react-rls/
     ├── PRJ-045-churn-uplift/
-    └── PRJ-047-kafka-dotnet-java/
+    ├── PRJ-047-kafka-dotnet-java/
+    └── PRJ-048-serverless-localstack/
 ```
 
 ## Convenção de IDs
@@ -209,6 +210,7 @@ Abra os arquivos em [excalidraw.com](https://excalidraw.com).
 - [`PRJ-044`](projects/PRJ-044-go-react-rls/README.md): Go com RLS e SSE, React, Helm no kind e Terraform local.
 - [`PRJ-045`](projects/PRJ-045-churn-uplift/README.md): T-Learner, calibracao e drift em dados sinteticos.
 - [`PRJ-047`](projects/PRJ-047-kafka-dotnet-java/README.md): ASP.NET e Spring Boot no mesmo topico Redpanda.
+- [`PRJ-048`](projects/PRJ-048-serverless-localstack/README.md): Lambda, API Gateway, SQS e DLQ no LocalStack.
 
 Cobertura dos 94 itens: [`maps/roadmap-coverage.md`](maps/roadmap-coverage.md).
 
