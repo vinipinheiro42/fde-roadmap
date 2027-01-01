@@ -91,7 +91,8 @@ fde-roadmap/
     ├── PRJ-019-plataforma-empresarial/
     ├── PRJ-020-vue-angular/
     ├── PRJ-021-openclaw-lab/
-    └── PRJ-023-microsservicos/
+    ├── PRJ-023-microsservicos/
+    └── PRJ-024-serverless-local/
 ```
 
 ## Convenção de IDs
@@ -180,6 +181,7 @@ Abra os arquivos em [excalidraw.com](https://excalidraw.com).
 - [`PRJ-020`](projects/PRJ-020-vue-angular/README.md): Vue e Angular renderizando a mesma lista.
 - [`PRJ-021`](projects/PRJ-021-openclaw-lab/README.md): OpenClaw com modelo local Qwen.
 - [`PRJ-023`](projects/PRJ-023-microsservicos/README.md): gateway local entre atendimento e cobranca.
+- [`PRJ-024`](projects/PRJ-024-serverless-local/README.md): funcao local no formato serverless.
 
 Cobertura dos 94 itens: [`maps/roadmap-coverage.md`](maps/roadmap-coverage.md).
 
