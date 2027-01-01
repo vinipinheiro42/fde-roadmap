@@ -39,7 +39,14 @@ fde-roadmap/
 │   ├── PRJ-005-QT-001-idempotent-event-log/
 │   ├── PRJ-005-QT-002-async-worker/
 │   ├── PRJ-005-QT-003-bayes-priority/
-│   └── PRJ-005-QT-004-local-case-store/
+│   ├── PRJ-005-QT-004-local-case-store/
+│   ├── PRJ-006-QT-001-ingest-harmonize/
+│   ├── PRJ-006-QT-002-identity-resolution/
+│   ├── PRJ-006-QT-003-unified-profile/
+│   ├── PRJ-006-QT-004-access-filtered-retriever/
+│   ├── PRJ-006-QT-005-pipeline-orchestrator/
+│   ├── PRJ-006-QT-006-warehouse-adapter/
+│   └── PRJ-006-QT-007-graphql-profile/
 ├── providers/                  # Receitas de infra/deploy/rede por provedor
 │   ├── aws/PRJ-001-QT-001-PRV-AWS/
 │   ├── gcp/PRJ-001-QT-001-PRV-GCP/
@@ -51,7 +58,8 @@ fde-roadmap/
     ├── PRJ-002-contestacao-cartao-lastmile/
     ├── PRJ-003-agente-atendimento-subagents/
     ├── PRJ-004-sharing-visibility-crm/
-    └── PRJ-005-fraude-eventos-assincronos/
+    ├── PRJ-005-fraude-eventos-assincronos/
+    └── PRJ-006-perfil-unificado/
 ```
 
 ## Convenção de IDs
@@ -123,6 +131,7 @@ Abra os arquivos em [excalidraw.com](https://excalidraw.com).
 - [`PRJ-003`](projects/PRJ-003-agente-atendimento-subagents/README.md): agente com subagents, FastMCP e aprovacao humana.
 - [`PRJ-004`](projects/PRJ-004-sharing-visibility-crm/README.md): sharing, JWT e APIs em camadas. Salesforce so como receita.
 - [`PRJ-005`](projects/PRJ-005-fraude-eventos-assincronos/README.md): eventos duplicados, escore bayesiano e dossie com aprovacao.
+- [`PRJ-006`](projects/PRJ-006-perfil-unificado/README.md): perfil unificado simulado, DuckDB e filtro de acesso.
 
 Cobertura dos 94 itens: [`maps/roadmap-coverage.md`](maps/roadmap-coverage.md).
 

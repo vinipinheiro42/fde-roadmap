@@ -2,7 +2,7 @@
 
 Lista dos 94 itens rastreaveis (topicos + subtopicos). `coberto` significa que o repositorio tem artefato e teste ou documento executavel. `parcial` significa recorte incompleto. `aberto` ainda nao foi trabalhado neste ciclo.
 
-Atualizado com PRJ-001 a PRJ-005.
+Atualizado com PRJ-001 a PRJ-006.
 
 | # | Item | Status | Evidencia |
 | --- | --- | --- | --- |
@@ -37,17 +37,17 @@ Atualizado com PRJ-001 a PRJ-005.
 | 29 | PostgreSQL | coberto | PRJ-004 Postgres local com `CREATE POLICY` |
 | 30 | NoSQL DBs | coberto | PRJ-005 armazenamento local de casos com esquema flexivel |
 | 31 | APIs Design | coberto | OpenAPI do FastAPI e contrato Salesforce |
-| 32 | GraphQL | aberto | P5 |
-| 33 | Data Engineering Skills | aberto | P5 |
-| 34 | Data Modeling | parcial | tabelas de contestacao; sem modelo unificado |
+| 32 | GraphQL | parcial | seletor de campos no PRJ-006; sem servidor GraphQL |
+| 33 | Data Engineering Skills | coberto | PRJ-006 ingestao, harmonizacao e perfil |
+| 34 | Data Modeling | coberto | perfil unificado e visao do agente |
 | 35 | Data Pipelines | coberto | PRJ-005 log de eventos, consumidor idempotente e DLQ |
-| 36 | Data Warehouses | aberto | P5 |
+| 36 | Data Warehouses | coberto | DuckDB local no PRJ-006; Snowflake nao usado |
 | 37 | Spark | aberto | P5 |
-| 38 | Airflow | aberto | P5 |
+| 38 | Airflow | parcial | orquestrador local em sequencia; Airflow nao instalado |
 | 39 | AI Engineering Skills | parcial | retriever e orquestrador; sem LLM |
 | 40 | LLM Fundamentals | parcial | provedor falso; sem modelo real |
 | 41 | Prompt Engineering | coberto | PRJ-003-QT-004 e prompts do PRJ-002 |
-| 42 | Context Engineering | parcial | historico de sessao; sem montagem rica de contexto |
+| 42 | Context Engineering | coberto | visao do agente montada a partir do perfil unificado |
 | 43 | RAGs | coberto | PRJ-001-QT-003 reusado na politica |
 | 44 | Vector DBs | aberto | P5 |
 | 45 | Choosing Model Providers | parcial | adaptador fake/Bedrock; Bedrock nao chamado |
@@ -103,9 +103,9 @@ Atualizado com PRJ-001 a PRJ-005.
 
 ## Contagem
 
-- Cobertos: 44
+- Cobertos: 48
 - Parciais: 20
-- Abertos: 30
+- Abertos: 26
 - Total: 94
 
-Itens `parcial` nao entram na conta de cobertura completa. O ciclo seguinte e o P5 (`data360-perfil-unificado`).
+Itens `parcial` nao entram na conta de cobertura completa. O ciclo seguinte e o P6 (`llmops-rollout-suporte`).

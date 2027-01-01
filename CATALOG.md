@@ -43,6 +43,14 @@
 | `PRJ-005-QT-003` | Quick-tool | [Escore bayesiano](quick-tools/PRJ-005-QT-003-bayes-priority/README.md) | Python 3 | MLOps parcial | PRJ-005 | — |
 | `PRJ-005-QT-004` | Quick-tool | [Armazenamento local de casos](quick-tools/PRJ-005-QT-004-local-case-store/README.md) | Python 3 | NoSQL | PRJ-005 | — |
 | `PRJ-005-QT-005-PRV-AWS` | Provider | [SQS, DLQ e DynamoDB](providers/aws/PRJ-005-QT-005-PRV-AWS/README.md) | Terraform | AWS | PRJ-005 | AWS |
+| `PRJ-006` | Projeto | [Perfil unificado](projects/PRJ-006-perfil-unificado/README.md) | Python + DuckDB | Data Modeling · Pipelines | PRJ-006 | — |
+| `PRJ-006-QT-001` | Quick-tool | [Ingestao e harmonizacao](quick-tools/PRJ-006-QT-001-ingest-harmonize/README.md) | Python 3 | Data Pipelines | PRJ-006 | — |
+| `PRJ-006-QT-002` | Quick-tool | [Resolucao de identidade](quick-tools/PRJ-006-QT-002-identity-resolution/README.md) | Python 3 | Data Modeling | PRJ-006 | — |
+| `PRJ-006-QT-003` | Quick-tool | [Perfil unificado](quick-tools/PRJ-006-QT-003-unified-profile/README.md) | Python 3 | Context Engineering | PRJ-006 | — |
+| `PRJ-006-QT-004` | Quick-tool | [Retriever com filtro de acesso](quick-tools/PRJ-006-QT-004-access-filtered-retriever/README.md) | Python 3 | RAGs | PRJ-006 | — |
+| `PRJ-006-QT-005` | Quick-tool | [Orquestracao local](quick-tools/PRJ-006-QT-005-pipeline-orchestrator/README.md) | Python 3 | Data Pipelines | PRJ-006 | — |
+| `PRJ-006-QT-006` | Quick-tool | [Adaptador DuckDB](quick-tools/PRJ-006-QT-006-warehouse-adapter/README.md) | DuckDB | Data Warehouses | PRJ-006 | — |
+| `PRJ-006-QT-007` | Quick-tool | [Consulta de campos](quick-tools/PRJ-006-QT-007-graphql-profile/README.md) | Python 3 | GraphQL parcial | PRJ-006 | — |
 
 ## Mapas
 
