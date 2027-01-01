@@ -4,7 +4,7 @@ Pipeline local que simula um warehouse. Snowflake nao foi usado.
 
 - seed `dispute_events` com tres casos sinteticos
 - staging e mart por status
-- testes dbt de unicidade e nao nulo
+- testes dbt de unicidade, nao nulo e status aceito
 
 ## Como rodar
 

@@ -113,7 +113,7 @@
 | `PRJ-047` | Projeto | [Kafka .NET e Java](projects/PRJ-047-kafka-dotnet-java/README.md) | ASP.NET + Spring Boot | Kafka · contrato | PRJ-047 | — |
 | `PRJ-048` | Projeto | [Serverless LocalStack](projects/PRJ-048-serverless-localstack/README.md) | Terraform + Lambda | API Gateway · SQS · DLQ | PRJ-048 | emulador AWS |
 | `PRJ-049` | Projeto | [Redator Rust](projects/PRJ-049-rust-pii/README.md) | Rust | PII · benchmark | PRJ-049 | — |
-| `PRJ-050` | Projeto | [dbt DuckDB](projects/PRJ-050-dbt-duckdb/README.md) | dbt + DuckDB | Warehouse simulado | PRJ-050 | — |
+| `PRJ-050` | Projeto | [dbt DuckDB](projects/PRJ-050-dbt-duckdb/README.md) | dbt + DuckDB | Warehouse simulado · status | PRJ-050 | — |
 | `PRJ-051` | Projeto | [Redator HTTP](projects/PRJ-051-rust-http/README.md) | Python + Rust | HTTP local | PRJ-051 | — |
 | `PRJ-044` | Projeto | [Go React RLS](projects/PRJ-044-go-react-rls/README.md) | Go + React + Postgres | SSE · RLS · Helm · kind | PRJ-044 | — |
 | `PRJ-045` | Projeto | [Churn e uplift](projects/PRJ-045-churn-uplift/README.md) | Python + scikit-learn | FDDS · T-Learner · drift | PRJ-045 | — |
