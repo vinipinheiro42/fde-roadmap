@@ -13,12 +13,18 @@ class EdgeQueue:
         if not self.path.exists():
             self.path.write_text("[]")
 
-    def enqueue(self, event_id: str, payload: str) -> None:
+    def enqueue(self, event_id: str, payload: str) -> str:
         items = json.loads(self.path.read_text())
-        if any(item["event_id"] == event_id for item in items):
-            return
-        items.append({"event_id": event_id, "payload": payload, "synced": False})
+        for item in items:
+            if item["event_id"] == event_id:
+                if item["payload"] != payload:
+                    item["conflict"] = True
+                    self.path.write_text(json.dumps(items))
+                    return "conflict"
+                return "duplicate"
+        items.append({"event_id": event_id, "payload": payload, "synced": False, "attempts": 0})
         self.path.write_text(json.dumps(items))
+        return "queued"
 
     def sync(self, online: bool) -> list[str]:
         if not online:
@@ -26,7 +32,10 @@ class EdgeQueue:
         items = json.loads(self.path.read_text())
         sent = []
         for item in items:
+            if item.get("conflict"):
+                continue
             if not item["synced"]:
+                item["attempts"] = item.get("attempts", 0) + 1
                 item["synced"] = True
                 sent.append(item["event_id"])
         self.path.write_text(json.dumps(items))
