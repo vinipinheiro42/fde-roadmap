@@ -35,7 +35,11 @@ fde-roadmap/
 │   ├── PRJ-004-QT-002-access-test-matrix/
 │   ├── PRJ-004-QT-003-customer-identity/
 │   ├── PRJ-004-QT-004-idempotency-key/
-│   └── PRJ-004-QT-005-layered-integration/
+│   ├── PRJ-004-QT-005-layered-integration/
+│   ├── PRJ-005-QT-001-idempotent-event-log/
+│   ├── PRJ-005-QT-002-async-worker/
+│   ├── PRJ-005-QT-003-bayes-priority/
+│   └── PRJ-005-QT-004-local-case-store/
 ├── providers/                  # Receitas de infra/deploy/rede por provedor
 │   ├── aws/PRJ-001-QT-001-PRV-AWS/
 │   ├── gcp/PRJ-001-QT-001-PRV-GCP/
@@ -46,7 +50,8 @@ fde-roadmap/
     ├── PRJ-001-seguradora-lastmile/
     ├── PRJ-002-contestacao-cartao-lastmile/
     ├── PRJ-003-agente-atendimento-subagents/
-    └── PRJ-004-sharing-visibility-crm/
+    ├── PRJ-004-sharing-visibility-crm/
+    └── PRJ-005-fraude-eventos-assincronos/
 ```
 
 ## Convenção de IDs
@@ -117,6 +122,7 @@ Abra os arquivos em [excalidraw.com](https://excalidraw.com).
 - [`PRJ-002`](projects/PRJ-002-contestacao-cartao-lastmile/README.md): banco ficticio, contestacao de cartao, Day 2 e segundo cliente.
 - [`PRJ-003`](projects/PRJ-003-agente-atendimento-subagents/README.md): agente com subagents, FastMCP e aprovacao humana.
 - [`PRJ-004`](projects/PRJ-004-sharing-visibility-crm/README.md): sharing, JWT e APIs em camadas. Salesforce so como receita.
+- [`PRJ-005`](projects/PRJ-005-fraude-eventos-assincronos/README.md): eventos duplicados, escore bayesiano e dossie com aprovacao.
 
 Cobertura dos 94 itens: [`maps/roadmap-coverage.md`](maps/roadmap-coverage.md).
 
