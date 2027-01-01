@@ -130,6 +130,7 @@
 | `PRJ-070` | Projeto | [MLflow local](projects/PRJ-070-mlflow-local/README.md) | Python + MLflow | FDDS · PSI · champion | PRJ-070 | — |
 | `PRJ-071` | Projeto | [Warehouse do cliente](projects/PRJ-071-warehouse-cliente/README.md) | DuckDB + Redpanda | FDDS · qualidade · safras | PRJ-071 | — |
 | `PRJ-072` | Projeto | [Engajamento FDDS](projects/PRJ-072-engajamento-fdds/README.md) | Python | FDDS · baseline · POV | PRJ-072 | — |
+| `PRJ-073` | Projeto | [Lacunas FDDS](projects/PRJ-073-lacunas-fdds/README.md) | Pandas + Polars | FDDS · desenho · ROI | PRJ-073 | — |
 | `PRJ-044` | Projeto | [Go React RLS](projects/PRJ-044-go-react-rls/README.md) | Go + React + Postgres | SSE · RLS · Helm · kind | PRJ-044 | — |
 | `PRJ-045` | Projeto | [Churn e uplift](projects/PRJ-045-churn-uplift/README.md) | Python + scikit-learn | FDDS · T-Learner · drift | PRJ-045 | — |
 

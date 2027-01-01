@@ -4,28 +4,30 @@ Lista dos 96 itens. `coberto` significa que o repositorio tem artefato e teste o
 
 Os status `coberto` do levantamento foram conferidos contra os arquivos do repositorio em 2027-01-01. Nenhum precisou ser rebaixado.
 
-Contagem atual: 84 cobertos, 8 parciais, 4 abertos.
+Contagem atual: 91 cobertos, 4 parciais, 1 aberto.
+
+Ficaram de fora porque exigem conta ou servico que este laboratorio nao tem: Databricks (28), warehouse de nuvem (30), Snowflake (31), Kafka gerenciado (32) e conta AWS (34). DuckDB, Redpanda e LocalStack continuam como substitutos declarados.
 
 O item 4 passou a coberto porque `projects/PRJ-072-engajamento-fdds/docs/roles.md` reformula a pergunta recebida. A contagem anterior desta pilha era 83, 9 e 4.
 
 | # | Item | Status | Evidencia |
 | --- | --- | --- | --- |
-| 1 | Definição do papel FDDS | parcial | PRJ-002 `docs/fde-role.md` descreve o papel FDE, não o FDDS. |
+| 1 | Definição do papel FDDS | coberto |  PRJ-073: docs/fdds-role.md |
 | 2 | Diferença entre FDDS, FDE e DS de produto | coberto |  PRJ-072: docs/roles.md |
 | 3 | Trabalho embarcado no cliente | coberto | PRJ-004 `docs/embedded-journal.md`. |
 | 4 | Reformular o problema | coberto | PRJ-072 `docs/roles.md` troca "qual modelo usar" pela pergunta do default 0.180 |
 | 5 | Discovery de fluxos, dados e dores do cliente | coberto | PRJ-002 `discovery/` e quick-tool PRJ-002-QT-003 discovery-delta-kit. |
-| 6 | Levantamento e priorização das fontes de dados do cliente | parcial | PRJ-006 harmoniza quatro fontes de um varejo fictício; não há priorização por viabilidade, valor e esforço. |
+| 6 | Levantamento e priorização das fontes de dados do cliente | coberto |  PRJ-073: core ficou primeiro com score 8 |
 | 7 | Critérios de sucesso e métrica combinados antes de começar | coberto | PRJ-002 `discovery/success-criteria.md`, com critério e forma de medir. |
 | 8 | Baseline antes da intervenção | coberto |  PRJ-072: baseline de seis meses igual a 0.180 |
 | 9 | Escopo, sequência e trade-off entre escopo, velocidade e qualidade | coberto | PRJ-002 `docs/scope-tradeoffs.md` e manifesto de escopo. |
 | 10 | Proof of Value com prazo curto | coberto |  PRJ-072: docs/pov.md |
 | 11 | Python para ciência de dados | coberto | PRJ-038, PRJ-045 e PRJ-063 em Python com NumPy e scikit-learn. |
 | 12 | SQL analítico | coberto | SQL com RLS e `hackathon/sql_dates.sql`; modelos SQL do dbt no PRJ-050. |
-| 13 | Pandas e Polars | aberto | Os projetos FDDS do repositório usam NumPy puro. |
+| 13 | Pandas e Polars | coberto |  PRJ-073: Pandas e Polars deram a mesma media 87.85 |
 | 14 | Código que outras pessoas conseguem rodar | coberto | O CI do repositório executa os testes dos projetos. |
 | 15 | Git e versionamento de análise | coberto | Histórico do repositório. |
-| 16 | Estatística aplicada e distribuições | parcial | PRJ-038 estima o lift, mas não há material de fundamentos estatísticos. |
+| 16 | Estatística aplicada e distribuições | coberto |  PRJ-073: amostra normal com media 0.014 e variancia 1.029 |
 | 17 | Testes de hipótese | coberto |  PRJ-065: teste Z de duas proporcoes, p-valor 0.133 |
 | 18 | Intervalos de confiança e bootstrap | coberto |  PRJ-065: bootstrap IC 95% de -0.0075 a 0.0746 |
 | 19 | Tamanho de amostra, poder e efeito mínimo detectável | coberto |  PRJ-065: 670 por braco para detectar 0.16 contra 0.22 |
@@ -46,14 +48,14 @@ O item 4 passou a coberto porque `projects/PRJ-072-engajamento-fdds/docs/roles.m
 | 34 | AWS para dados e ML | parcial | LocalStack no PRJ-048 e PRJ-057; não é conta real. |
 | 35 | Desenho de teste A/B | coberto | PRJ-038 gera 800 usuários sintéticos com tratamento sorteado, branch `cursor/prj-038-experimento-ab-bfd8`. |
 | 36 | Amostragem e estratificação | coberto |  PRJ-065: tratamento sorteado dentro de dois estratos |
-| 37 | Unidade de randomização e interferência | aberto |  |
+| 37 | Unidade de randomização e interferência | coberto |  PRJ-073: randomizacao por cluster, efeito 0.991 |
 | 38 | Métrica principal, métricas secundárias e métricas de guarda | coberto |  PRJ-065: conversao como metrica principal e fraude como guarda |
 | 39 | Duração do teste, peeking e parada | coberto |  PRJ-065: duas leituras; decisao so na final com Bonferroni 0.025 |
 | 40 | Análise frequentista do experimento | coberto |  PRJ-065: diferenca 0.0328 com teste Z |
 | 41 | CUPED e redução de variância | coberto | PRJ-038: variância caiu de 143.064 para 71.562. |
 | 42 | Bootstrap no experimento | coberto |  PRJ-065: bootstrap com 2000 reamostragens |
 | 43 | Análise bayesiana do experimento | coberto | PRJ-038: P(lift > 0 |
-| 44 | Testes multivariados | aberto |  |
+| 44 | Testes multivariados | coberto |  PRJ-073: teste 2x2 com medias 9.982, 10.752, 11.252 e 12.321 |
 | 45 | Maturação de safra e censura à direita | coberto |  PRJ-071: safra 2026-06 com 3 contratos censurados antes de 6 meses |
 | 46 | Relatório de decisão do experimento | coberto | PRJ-038 `docs/decision.md`, com regra de decisão e decisão "seguir". |
 | 47 | Inferência causal observacional e confundimento | coberto |  PRJ-067: diferenca ingenua 3.042 contra efeito verdadeiro 2.0 |
@@ -99,7 +101,7 @@ O item 4 passou a coberto porque `projects/PRJ-072-engajamento-fdds/docs/roles.m
 | 87 | Comunicação técnica e não técnica | coberto | PRJ-009 `docs/communication.md`. |
 | 88 | Relatório executivo | coberto | PRJ-007-QT-007 `executive-report.md`, com valor, risco e decisão pedida. |
 | 89 | Explicar o que os números significam e o que não significam | coberto |  PRJ-072: docs/meaning.md |
-| 90 | Medição de impacto, ROI e análise de valor | parcial |  PRJ-072 pede piloto; ainda nao ha impacto medido depois da intervencao |
+| 90 | Medição de impacto, ROI e análise de valor | coberto |  PRJ-073: lift 7.517, valor 1503.375, custo 400, ROI 2.758 |
 | 91 | Dashboards de resultado para liderança e Customer Success | coberto |  PRJ-072: docs/dashboard.html |
 | 92 | Apresentar resultados a executivos | coberto |  PRJ-072: docs/executive.md |
 | 93 | Escrita técnica | coberto | READMEs, runbook e postmortem do PRJ-002. |
