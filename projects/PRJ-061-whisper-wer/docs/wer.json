@@ -1,0 +1,40 @@
+{
+  "phrases": [
+    {
+      "reference": "ola, quero contestar a compra",
+      "tiny": {
+        "hypothesis": "O que é do que um testar da compra?",
+        "wer": 1.6
+      },
+      "medium": {
+        "hypothesis": "Quero contestar a compra.",
+        "wer": 0.2
+      }
+    },
+    {
+      "reference": "quero saber o saldo",
+      "tiny": {
+        "hypothesis": "Quero saber do saldo.",
+        "wer": 0.25
+      },
+      "medium": {
+        "hypothesis": "Quero saber do saldo.",
+        "wer": 0.25
+      }
+    },
+    {
+      "reference": "preciso de um atendente",
+      "tiny": {
+        "hypothesis": "Preciso donar bem bem aqui.",
+        "wer": 1.0
+      },
+      "medium": {
+        "hypothesis": "Preciso de uma atendente.",
+        "wer": 0.25
+      }
+    }
+  ],
+  "tiny_wer_mean": 0.95,
+  "medium_wer_mean": 0.233,
+  "audio": "espeak-ng pt-br, velocidade 120, sintetico"
+}

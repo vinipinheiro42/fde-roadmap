@@ -320,6 +320,12 @@ jobs:
           dbt seed --profiles-dir .
           dbt run --profiles-dir .
           dbt test --profiles-dir .
+      - name: PRJ-061
+        run: |
+          python3 -m pip install faster-whisper
+          cd projects/PRJ-061-whisper-wer
+          python3 -m pytest -q
+          PYTHONPATH=src python3 src/run_eval.py | grep medium_wer_mean
       - name: PRJ-027
         run: python3 projects/PRJ-027-dynamodb-lab/run_lab.py | grep dynamodb_lab_ok
       - name: PRJ-015-QT-002

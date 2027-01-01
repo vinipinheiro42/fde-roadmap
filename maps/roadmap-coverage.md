@@ -159,3 +159,5 @@ Checks novos, fora da conta dos 94. `coberto` aqui significa que o laboratorio e
 | L2-41 | Nota redigida no DynamoDB | coberto | o item gravado trouxe `[cartao]` e nao trouxe `4111` |
 | L2-42 | Notas redigidas no dbt | coberto | o export local carregou no DuckDB e os 3 testes passaram |
 | L2-43 | dbt rejeita digitos de cartao | coberto | o teste `no_card_digits` passou nas notas exportadas |
+| L2-44 | Whisper medium local | coberto | tres frases sinteticas transcritas com faster-whisper medium |
+| L2-45 | Eval de WER | coberto | WER medio tiny 0.950; medium 0.233 nesta execucao |
