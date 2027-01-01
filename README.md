@@ -96,7 +96,8 @@ fde-roadmap/
     ├── PRJ-026-sqs-lab/
     ├── PRJ-027-dynamodb-lab/
     ├── PRJ-036-a2a-http/
-    └── PRJ-037-bind-local/
+    ├── PRJ-037-bind-local/
+    └── PRJ-038-experimento-ab/
 ```
 
 ## Convenção de IDs
@@ -191,6 +192,7 @@ Abra os arquivos em [excalidraw.com](https://excalidraw.com).
 - [`PRJ-027`](projects/PRJ-027-dynamodb-lab/README.md): tabela DynamoDB no LocalStack, com gravacao idempotente.
 - [`PRJ-036`](projects/PRJ-036-a2a-http/README.md): dois agentes A2A por HTTP local.
 - [`PRJ-037`](projects/PRJ-037-bind-local/README.md): processo de laboratorio escutando so em localhost.
+- [`PRJ-038`](projects/PRJ-038-experimento-ab/README.md): experimento A/B sintetico com CUPED e NumPyro.
 
 Cobertura dos 94 itens: [`maps/roadmap-coverage.md`](maps/roadmap-coverage.md).
 

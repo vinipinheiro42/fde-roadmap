@@ -38,7 +38,7 @@ jobs:
         with:
           dotnet-version: "8.0"
       - name: Install pytest
-        run: python3 -m pip install pytest fastmcp fastapi pyjwt 'psycopg[binary]' httpx duckdb pyspark apache-airflow strawberry-graphql torch transformers
+        run: python3 -m pip install pytest fastmcp fastapi pyjwt 'psycopg[binary]' httpx duckdb pyspark apache-airflow strawberry-graphql torch transformers numpyro
       - name: PRJ-001
         run: |
           (cd quick-tools/PRJ-001-QT-001-go-soap-rest-adapter && go test ./...)
@@ -211,6 +211,8 @@ jobs:
       - name: PRJ-026
         run: |
           python3 -m pip install boto3
+          for i in 1 2 3 4 5; do docker pull localstack/localstack:4.3 && break; sleep 8; done
+          for i in 1 2 3 4 5; do docker pull localstack/localstack:4.3 && break; sleep 8; done
           docker run -d --name localstack -p 4566:4566 -e SERVICES=sqs,dynamodb localstack/localstack:4.3
           for i in $(seq 1 30); do curl -sf http://127.0.0.1:4566/_localstack/health && break; sleep 2; done
           python3 projects/PRJ-026-sqs-lab/run_lab.py | grep sqs_lab_ok
@@ -222,6 +224,11 @@ jobs:
         run: |
           cd projects/PRJ-037-bind-local
           python3 -m pytest -q
+      - name: PRJ-038
+        run: |
+          cd projects/PRJ-038-experimento-ab
+          PYTHONPATH=src python3 -m pytest -q
+          PYTHONPATH=src python3 src/run_report.py | grep '"decision": "seguir"'
       - name: PRJ-027
         run: python3 projects/PRJ-027-dynamodb-lab/run_lab.py | grep dynamodb_lab_ok
       - name: PRJ-015-QT-002

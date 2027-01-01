@@ -109,3 +109,14 @@ Atualizado com PRJ-001 a PRJ-021.
 - Total: 94
 
 Itens `parcial` nao entram na conta de cobertura completa. A sequencia P1-P8 do plano esta no repositorio como PRJ-002 a PRJ-009. Itens abertos ou parciais pedem execucao real (cluster, Spark, Airflow, modelo, org Salesforce) ou ferramenta ainda nao usada.
+
+## Nivel 2
+
+Checks novos, fora da conta dos 94. `coberto` aqui significa que o laboratorio executou o check.
+
+| # | Item | Status | Evidencia |
+| --- | --- | --- | --- |
+| L2-01 | Desenho A/B sintetico | coberto | PRJ-038 gera 800 usuarios com semente 7 |
+| L2-02 | CUPED | coberto | variancia caiu de 143.064 para 71.562 |
+| L2-03 | Analise bayesiana | coberto | NumPyro: P(lift>0)=1.0, IC 90% 3.331 a 5.345 |
+| L2-04 | Relatorio de decisao | coberto | PRJ-038 `docs/decision.md`, decisao seguir |
