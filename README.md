@@ -115,7 +115,8 @@ fde-roadmap/
     ├── PRJ-057-redact-lambda/
     ├── PRJ-059-dbt-redacted/
     ├── PRJ-061-whisper-wer/
-    └── PRJ-062-next-keycloak/
+    ├── PRJ-062-next-keycloak/
+    └── PRJ-063-serie-temporal/
 ```
 
 ## Convenção de IDs
@@ -229,6 +230,7 @@ Abra os arquivos em [excalidraw.com](https://excalidraw.com).
 - [`PRJ-059`](projects/PRJ-059-dbt-redacted/README.md): notas redigidas do DynamoDB carregadas no dbt.
 - [`PRJ-061`](projects/PRJ-061-whisper-wer/README.md): faster-whisper medium com eval de WER.
 - [`PRJ-062`](projects/PRJ-062-next-keycloak/README.md): Next.js com Keycloak local e o servico Go.
+- [`PRJ-063`](projects/PRJ-063-serie-temporal/README.md): previsao de serie sintetica com backtest e intervalos.
 
 Cobertura dos 94 itens: [`maps/roadmap-coverage.md`](maps/roadmap-coverage.md).
 

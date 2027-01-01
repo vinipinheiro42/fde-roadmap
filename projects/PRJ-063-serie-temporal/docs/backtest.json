@@ -1,0 +1,11 @@
+{
+  "folds": 4,
+  "mae_mean": 1.066,
+  "p90_coverage": 0.765,
+  "last_point": {
+    "p50": 46.753,
+    "p90": 48.433,
+    "actual": 47.174
+  },
+  "series": "sintetica, 180 dias, sazonalidade semanal"
+}

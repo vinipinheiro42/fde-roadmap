@@ -162,3 +162,5 @@ Checks novos, fora da conta dos 94. `coberto` aqui significa que o laboratorio e
 | L2-44 | Whisper medium local | coberto | tres frases sinteticas transcritas com faster-whisper medium |
 | L2-45 | Eval de WER | coberto | WER medio tiny 0.950; medium 0.233 nesta execucao |
 | L2-46 | Next.js com Keycloak local | coberto | token de `banco` devolveu so `DSP-B1`; sem token a API respondeu 401 |
+| L2-47 | Backtest TimeSeriesSplit | coberto | MAE medio 1.066 em 4 folds |
+| L2-48 | Intervalos P50 e P90 | coberto | ultimo ponto P50 46.753 e P90 48.433; cobertura P90 0.765 |
