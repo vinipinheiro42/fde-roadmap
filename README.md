@@ -110,7 +110,8 @@ fde-roadmap/
     ├── PRJ-049-rust-pii/
     ├── PRJ-050-dbt-duckdb/
     ├── PRJ-051-rust-http/
-    └── PRJ-055-redact-kafka/
+    ├── PRJ-055-redact-kafka/
+    └── PRJ-056-consumers-redacted/
 ```
 
 ## Convenção de IDs
@@ -219,6 +220,7 @@ Abra os arquivos em [excalidraw.com](https://excalidraw.com).
 - [`PRJ-050`](projects/PRJ-050-dbt-duckdb/README.md): dbt com DuckDB no lugar de Snowflake.
 - [`PRJ-051`](projects/PRJ-051-rust-http/README.md): redator Rust exposto em HTTP local.
 - [`PRJ-055`](projects/PRJ-055-redact-kafka/README.md): evento com cartao redigido no Redpanda.
+- [`PRJ-056`](projects/PRJ-056-consumers-redacted/README.md): .NET e Java leem o evento redigido.
 
 Cobertura dos 94 itens: [`maps/roadmap-coverage.md`](maps/roadmap-coverage.md).
 

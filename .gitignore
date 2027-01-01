@@ -48,3 +48,6 @@ projects/PRJ-050-dbt-duckdb/target/
 projects/PRJ-050-dbt-duckdb/logs/
 projects/PRJ-050-dbt-duckdb/dbt_packages/
 projects/PRJ-050-dbt-duckdb/.user.yml
+projects/PRJ-056-consumers-redacted/java/*.class
+projects/PRJ-056-consumers-redacted/dotnet/bin/
+projects/PRJ-056-consumers-redacted/dotnet/obj/
