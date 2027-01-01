@@ -3,18 +3,16 @@
 from __future__ import annotations
 
 import json
+import os
 
 import boto3
 
 
 def client():
-    return boto3.client(
-        "sqs",
-        region_name="us-east-1",
-        endpoint_url="http://127.0.0.1:4566",
-        aws_access_key_id="test",
-        aws_secret_access_key="test",
-    )
+    os.environ.setdefault("AWS_ACCESS_KEY_ID", "test")
+    os.environ.setdefault("AWS_SECRET_ACCESS_KEY", "test")
+    os.environ.setdefault("AWS_DEFAULT_REGION", "us-east-1")
+    return boto3.client("sqs", region_name="us-east-1", endpoint_url="http://127.0.0.1:4566")
 
 
 def drain(queue_url: str) -> list[str]:
