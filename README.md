@@ -92,7 +92,8 @@ fde-roadmap/
     ├── PRJ-020-vue-angular/
     ├── PRJ-021-openclaw-lab/
     ├── PRJ-023-microsservicos/
-    └── PRJ-024-serverless-local/
+    ├── PRJ-024-serverless-local/
+    └── PRJ-026-sqs-lab/
 ```
 
 ## Convenção de IDs
@@ -182,6 +183,8 @@ Abra os arquivos em [excalidraw.com](https://excalidraw.com).
 - [`PRJ-021`](projects/PRJ-021-openclaw-lab/README.md): OpenClaw com modelo local Qwen.
 - [`PRJ-023`](projects/PRJ-023-microsservicos/README.md): gateway local entre atendimento e cobranca.
 - [`PRJ-024`](projects/PRJ-024-serverless-local/README.md): funcao local no formato serverless.
+- Quick-tools de voz e fila offline: [`PRJ-015-QT-001`](quick-tools/PRJ-015-QT-001-voice-intent/README.md) e [`PRJ-018-QT-001`](quick-tools/PRJ-018-QT-001-offline-queue/README.md).
+- [`PRJ-026`](projects/PRJ-026-sqs-lab/README.md): consumidor SQS no LocalStack.
 
 Cobertura dos 94 itens: [`maps/roadmap-coverage.md`](maps/roadmap-coverage.md).
 

@@ -98,6 +98,7 @@
 | `PRJ-024` | Projeto | [Funcao local](projects/PRJ-024-serverless-local/README.md) | Python | Serverless local | PRJ-024 | — |
 | `PRJ-015-QT-001` | Quick-tool | [Intencao de voz](quick-tools/PRJ-015-QT-001-voice-intent/README.md) | Python | Voz | PRJ-015 | — |
 | `PRJ-018-QT-001` | Quick-tool | [Fila offline](quick-tools/PRJ-018-QT-001-offline-queue/README.md) | Python | Edge | PRJ-018 | — |
+| `PRJ-026` | Projeto | [SQS no LocalStack](projects/PRJ-026-sqs-lab/README.md) | Python + LocalStack | Filas | PRJ-026 | emulador AWS |
 
 ## Mapas
 

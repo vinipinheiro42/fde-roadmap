@@ -1,0 +1,4 @@
+project:
+  id: PRJ-026
+  name: sqs-lab
+  scenario: synthetic
