@@ -1,0 +1,28 @@
+{
+  "eda": {
+    "n": 1200,
+    "default_rate": 0.111,
+    "utilization_mean": 0.453,
+    "late_mean": 0.561
+  },
+  "logit_pr_auc": 0.228,
+  "boost_pr_auc": 0.198,
+  "boost_brier": 0.109,
+  "shap_mean_abs": {
+    "income": 0.0378,
+    "utilization": 0.0408,
+    "late": 0.0753,
+    "month": 0.011
+  },
+  "threshold": {
+    "threshold": 0.05,
+    "cost": 248.0
+  },
+  "cluster_sizes": [
+    344,
+    302,
+    554
+  ],
+  "leak_accuracy": 1.0,
+  "time_pr_auc": 0.261
+}
