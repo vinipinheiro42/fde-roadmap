@@ -96,6 +96,8 @@
 | `PRJ-021` | Projeto | [OpenClaw local](projects/PRJ-021-openclaw-lab/README.md) | OpenClaw + Ollama | Coding tools | PRJ-021 | — |
 | `PRJ-023` | Projeto | [Microsservicos locais](projects/PRJ-023-microsservicos/README.md) | Python HTTP | Microsservicos | PRJ-023 | — |
 | `PRJ-024` | Projeto | [Funcao local](projects/PRJ-024-serverless-local/README.md) | Python | Serverless local | PRJ-024 | — |
+| `PRJ-015-QT-001` | Quick-tool | [Intencao de voz](quick-tools/PRJ-015-QT-001-voice-intent/README.md) | Python | Voz | PRJ-015 | — |
+| `PRJ-018-QT-001` | Quick-tool | [Fila offline](quick-tools/PRJ-018-QT-001-offline-queue/README.md) | Python | Edge | PRJ-018 | — |
 
 ## Mapas
 
