@@ -309,6 +309,8 @@ jobs:
         run: |
           docker exec redpanda rpk topic create dispute-redacted -p 1
           python3 projects/PRJ-055-redact-kafka/publish.py | grep redact_kafka_ok
+      - name: PRJ-056
+        run: bash projects/PRJ-056-consumers-redacted/scripts/run.sh
       - name: PRJ-027
         run: python3 projects/PRJ-027-dynamodb-lab/run_lab.py | grep dynamodb_lab_ok
       - name: PRJ-015-QT-002
