@@ -7,15 +7,15 @@ Os status `coberto` do levantamento foram conferidos contra os arquivos do repos
 | # | Item | Status | Evidencia |
 | --- | --- | --- | --- |
 | 1 | Definição do papel FDDS | parcial | PRJ-002 `docs/fde-role.md` descreve o papel FDE, não o FDDS. |
-| 2 | Diferença entre FDDS, FDE e DS de produto | aberto |  |
+| 2 | Diferença entre FDDS, FDE e DS de produto | coberto |  PRJ-072: docs/roles.md |
 | 3 | Trabalho embarcado no cliente | coberto | PRJ-004 `docs/embedded-journal.md`. |
 | 4 | Reformular o problema | parcial | PRJ-002 `discovery/delta.md` identifica a lacuna entre o produto e a necessidade do cliente. |
 | 5 | Discovery de fluxos, dados e dores do cliente | coberto | PRJ-002 `discovery/` e quick-tool PRJ-002-QT-003 discovery-delta-kit. |
 | 6 | Levantamento e priorização das fontes de dados do cliente | parcial | PRJ-006 harmoniza quatro fontes de um varejo fictício; não há priorização por viabilidade, valor e esforço. |
 | 7 | Critérios de sucesso e métrica combinados antes de começar | coberto | PRJ-002 `discovery/success-criteria.md`, com critério e forma de medir. |
-| 8 | Baseline antes da intervenção | parcial | PRJ-010-QT-008 calcula baseline de atendimento com premissa declarada, sem série histórica. |
+| 8 | Baseline antes da intervenção | coberto |  PRJ-072: baseline de seis meses igual a 0.180 |
 | 9 | Escopo, sequência e trade-off entre escopo, velocidade e qualidade | coberto | PRJ-002 `docs/scope-tradeoffs.md` e manifesto de escopo. |
-| 10 | Proof of Value com prazo curto | aberto | Não há documento de Proof of Value no `fde-roadmap`. |
+| 10 | Proof of Value com prazo curto | coberto |  PRJ-072: docs/pov.md |
 | 11 | Python para ciência de dados | coberto | PRJ-038, PRJ-045 e PRJ-063 em Python com NumPy e scikit-learn. |
 | 12 | SQL analítico | coberto | SQL com RLS e `hackathon/sql_dates.sql`; modelos SQL do dbt no PRJ-050. |
 | 13 | Pandas e Polars | aberto | Os projetos FDDS do repositório usam NumPy puro. |
@@ -26,7 +26,7 @@ Os status `coberto` do levantamento foram conferidos contra os arquivos do repos
 | 18 | Intervalos de confiança e bootstrap | coberto |  PRJ-065: bootstrap IC 95% de -0.0075 a 0.0746 |
 | 19 | Tamanho de amostra, poder e efeito mínimo detectável | coberto |  PRJ-065: 670 por braco para detectar 0.16 contra 0.22 |
 | 20 | Métodos bayesianos | coberto | PRJ-038 estima a posterior do lift com NumPyro NUTS; PRJ-005-QT-003 usa escore Beta-Binomial; PRJ-007-QT-006 compara leitura Beta simples. |
-| 21 | Visualização de resultados | aberto | Não há gráficos nos projetos FDDS; as saídas são tabelas Markdown e JSON. |
+| 21 | Visualização de resultados | coberto |  PRJ-072: docs/baseline.svg |
 | 22 | Diagnóstico de qualidade de dados | coberto |  PRJ-071: completude de amount 0.833 em 6 contratos |
 | 23 | Limpeza, normalização e harmonização | coberto | PRJ-006 ingestão e harmonização. |
 | 24 | Reconciliação e matching de registros entre sistemas | coberto | PRJ-006 resolução de identidade pelo telefone. |
@@ -94,11 +94,11 @@ Os status `coberto` do levantamento foram conferidos contra os arquivos do repos
 | 86 | Human-in-the-loop e governança | coberto | PRJ-042: cobrança só executa depois da aprovação; PRJ-005 aprovação humana. |
 | 87 | Comunicação técnica e não técnica | coberto | PRJ-009 `docs/communication.md`. |
 | 88 | Relatório executivo | coberto | PRJ-007-QT-007 `executive-report.md`, com valor, risco e decisão pedida. |
-| 89 | Explicar o que os números significam e o que não significam | parcial | PRJ-038 `docs/decision.md` avisa que o resultado sintético não prova efeito em cliente real. |
-| 90 | Medição de impacto, ROI e análise de valor | parcial | PRJ-007 `docs/roi.md` com premissas de laboratório. |
-| 91 | Dashboards de resultado para liderança e Customer Success | parcial | Painel HTML do PRJ-007-QT-004 para agente; sem painel de resultado de engajamento. |
-| 92 | Apresentar resultados a executivos | parcial | PRJ-007-QT-007 `vp-roleplay.md`, roleplay escrito. |
+| 89 | Explicar o que os números significam e o que não significam | coberto |  PRJ-072: docs/meaning.md |
+| 90 | Medição de impacto, ROI e análise de valor | parcial |  PRJ-072 pede piloto; ainda nao ha impacto medido depois da intervencao |
+| 91 | Dashboards de resultado para liderança e Customer Success | coberto |  PRJ-072: docs/dashboard.html |
+| 92 | Apresentar resultados a executivos | coberto |  PRJ-072: docs/executive.md |
 | 93 | Escrita técnica | coberto | READMEs, runbook e postmortem do PRJ-002. |
 | 94 | Produtizar análise reutilizável entre clientes | coberto | Catálogo, PRJ-002-QT-005 e segundo cliente só com outra configuração. |
 | 95 | Levar aprendizados do campo de volta ao produto | coberto | PRJ-007 `docs/feedback.md`. |
-| 96 | Workshop e treinamento do time do cliente | aberto |  |
+| 96 | Workshop e treinamento do time do cliente | coberto |  PRJ-072: docs/workshop.md |

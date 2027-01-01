@@ -377,6 +377,8 @@ jobs:
           curl -sf -X POST http://127.0.0.1:8100/ -H 'Content-Type: application/json' -d '{"x":0.2}' | grep probability
       - name: PRJ-071
         run: python3 projects/PRJ-071-warehouse-cliente/src/run.py | grep streamed_rows
+      - name: PRJ-072
+        run: python3 projects/PRJ-072-engajamento-fdds/src/engagement.py | grep baseline
       - name: PRJ-027
         run: python3 projects/PRJ-027-dynamodb-lab/run_lab.py | grep dynamodb_lab_ok
       - name: PRJ-015-QT-002
