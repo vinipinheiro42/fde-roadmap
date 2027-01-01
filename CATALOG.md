@@ -127,9 +127,13 @@
 
 ## Mapas
 
+A ordem de estudo e de revisao esta em [`maps/README.md`](maps/README.md).
+
+
 | Arquivo | Conteúdo |
 | --- | --- |
 | [`maps/fde-roadmap-visual.excalidraw`](maps/fde-roadmap-visual.excalidraw) | Mapa visual do roadmap FDE com seções, tópicos e subtópicos |
 | [`maps/fde-audit-map.excalidraw`](maps/fde-audit-map.excalidraw) | Mapa de auditoria do roadmap |
 | [`maps/fde-asis-tobe-lastmile.excalidraw`](maps/fde-asis-tobe-lastmile.excalidraw) | AS-IS → Last-Mile → Deploy (VPC do cliente × plataforma) → TO-BE |
 | [`maps/roadmap-coverage.md`](maps/roadmap-coverage.md) | 94 itens do roadmap e a secao de nivel 2 |
+| [`maps/README.md`](maps/README.md) | Trilha de estudo e ordem de revisao dos PRs |

@@ -234,4 +234,6 @@ Abra os arquivos em [excalidraw.com](https://excalidraw.com).
 
 Cobertura dos 94 itens: [`maps/roadmap-coverage.md`](maps/roadmap-coverage.md).
 
+Trilha de estudo e ordem de revisao: [`maps/README.md`](maps/README.md).
+
 Veja o índice completo em [`CATALOG.md`](CATALOG.md).

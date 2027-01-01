@@ -164,3 +164,4 @@ Checks novos, fora da conta dos 94. `coberto` aqui significa que o laboratorio e
 | L2-46 | Next.js com Keycloak local | coberto | token de `banco` devolveu so `DSP-B1`; sem token a API respondeu 401 |
 | L2-47 | Backtest TimeSeriesSplit | coberto | MAE medio 1.066 em 4 folds |
 | L2-48 | Intervalos P50 e P90 | coberto | ultimo ponto P50 46.753 e P90 48.433; cobertura P90 0.765 |
+| L2-49 | Indice da trilha de estudo | coberto | `maps/README.md` ordena a revisao do nivel 1 ao 2 |
