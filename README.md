@@ -58,7 +58,11 @@ fde-roadmap/
 │   ├── PRJ-008-QT-002-tenant-quota/
 │   ├── PRJ-008-QT-003-isolation-tests/
 │   ├── PRJ-008-QT-004-failover/
-│   └── PRJ-008-QT-005-ci-secret-scan/
+│   ├── PRJ-008-QT-005-ci-secret-scan/
+│   ├── PRJ-009-QT-001-a2a-local/
+│   ├── PRJ-009-QT-002-agent-registry/
+│   ├── PRJ-009-QT-003-multi-client-config/
+│   └── PRJ-009-QT-004-engagement-pack/
 ├── providers/                  # Receitas de infra/deploy/rede por provedor
 │   ├── aws/PRJ-001-QT-001-PRV-AWS/
 │   ├── gcp/PRJ-001-QT-001-PRV-GCP/
@@ -73,7 +77,8 @@ fde-roadmap/
     ├── PRJ-005-fraude-eventos-assincronos/
     ├── PRJ-006-perfil-unificado/
     ├── PRJ-007-llmops-rollout/
-    └── PRJ-008-plataforma-multitenant/
+    ├── PRJ-008-plataforma-multitenant/
+    └── PRJ-009-empresa-agentica/
 ```
 
 ## Convenção de IDs
@@ -148,6 +153,7 @@ Abra os arquivos em [excalidraw.com](https://excalidraw.com).
 - [`PRJ-006`](projects/PRJ-006-perfil-unificado/README.md): perfil unificado simulado, DuckDB e filtro de acesso.
 - [`PRJ-007`](projects/PRJ-007-llmops-rollout/README.md): piloto em modo sombra, painel e gate de expansao.
 - [`PRJ-008`](projects/PRJ-008-plataforma-multitenant/README.md): isolamento por tenant, cota, failover e varredura de segredo.
+- [`PRJ-009`](projects/PRJ-009-empresa-agentica/README.md): capstone com A2A local e segundo cliente por configuracao.
 
 Cobertura dos 94 itens: [`maps/roadmap-coverage.md`](maps/roadmap-coverage.md).
 
