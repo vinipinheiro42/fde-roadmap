@@ -209,6 +209,8 @@ jobs:
       - name: PRJ-026
         run: |
           python3 -m pip install boto3
-          docker run -d --name localstack -p 4566:4566 -e SERVICES=sqs localstack/localstack:4.3
+          docker run -d --name localstack -p 4566:4566 -e SERVICES=sqs,dynamodb localstack/localstack:4.3
           for i in $(seq 1 30); do curl -sf http://127.0.0.1:4566/_localstack/health && break; sleep 2; done
           python3 projects/PRJ-026-sqs-lab/run_lab.py | grep sqs_lab_ok
+      - name: PRJ-027
+        run: python3 projects/PRJ-027-dynamodb-lab/run_lab.py | grep dynamodb_lab_ok
