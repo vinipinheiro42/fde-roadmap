@@ -30,16 +30,23 @@ fde-roadmap/
 │   ├── PRJ-003-QT-004-prompt-registry/
 │   ├── PRJ-003-QT-005-testing-center-cases/
 │   ├── PRJ-003-QT-006-prompt-injection-guard/
-│   └── PRJ-003-QT-007-human-approval-audit/
+│   ├── PRJ-003-QT-007-human-approval-audit/
+│   ├── PRJ-004-QT-001-sharing-visibility/
+│   ├── PRJ-004-QT-002-access-test-matrix/
+│   ├── PRJ-004-QT-003-customer-identity/
+│   ├── PRJ-004-QT-004-idempotency-key/
+│   └── PRJ-004-QT-005-layered-integration/
 ├── providers/                  # Receitas de infra/deploy/rede por provedor
 │   ├── aws/PRJ-001-QT-001-PRV-AWS/
 │   ├── gcp/PRJ-001-QT-001-PRV-GCP/
 │   ├── azure/PRJ-001-QT-001-PRV-AZR/
-│   └── salesforce/PRJ-001-QT-001-PRV-SF/
+│   ├── salesforce/PRJ-001-QT-001-PRV-SF/
+│   └── salesforce/PRJ-004-QT-005-PRV-SF/
 └── projects/                   # Cenários ponta a ponta que compõem os QTs (agnósticos de provedor)
     ├── PRJ-001-seguradora-lastmile/
     ├── PRJ-002-contestacao-cartao-lastmile/
-    └── PRJ-003-agente-atendimento-subagents/
+    ├── PRJ-003-agente-atendimento-subagents/
+    └── PRJ-004-sharing-visibility-crm/
 ```
 
 ## Convenção de IDs
@@ -109,6 +116,7 @@ Abra os arquivos em [excalidraw.com](https://excalidraw.com).
 - [`PRJ-001`](projects/PRJ-001-seguradora-lastmile/README.md): seguradora ficticia, last-mile, evals e UAT.
 - [`PRJ-002`](projects/PRJ-002-contestacao-cartao-lastmile/README.md): banco ficticio, contestacao de cartao, Day 2 e segundo cliente.
 - [`PRJ-003`](projects/PRJ-003-agente-atendimento-subagents/README.md): agente com subagents, FastMCP e aprovacao humana.
+- [`PRJ-004`](projects/PRJ-004-sharing-visibility-crm/README.md): sharing, JWT e APIs em camadas. Salesforce so como receita.
 
 Cobertura dos 94 itens: [`maps/roadmap-coverage.md`](maps/roadmap-coverage.md).
 

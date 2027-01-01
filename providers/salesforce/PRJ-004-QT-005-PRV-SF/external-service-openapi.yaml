@@ -1,0 +1,19 @@
+openapi: 3.0.3
+info:
+  title: Aurora CRM Experience
+  version: 1.0.0
+paths:
+  /experience/customers/{customer_id}:
+    get:
+      operationId: getCustomerSummary
+      parameters:
+        - in: path
+          name: customer_id
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Cliente visivel no contexto do usuario
+        "404":
+          description: Fora do sharing
