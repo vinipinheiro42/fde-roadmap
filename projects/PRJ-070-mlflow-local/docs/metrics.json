@@ -1,0 +1,13 @@
+{
+  "client_auc": {
+    "banco-lab": 0.697,
+    "credor-lab": 0.742
+  },
+  "champion_auc": 0.697,
+  "challenger_auc": 0.697,
+  "promoted": "champion",
+  "rollback": "champion",
+  "psi": 2.109,
+  "concept_auc": 0.279,
+  "served_probability": 0.493
+}

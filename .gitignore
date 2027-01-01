@@ -57,3 +57,6 @@ projects/PRJ-059-dbt-redacted/logs/
 projects/PRJ-059-dbt-redacted/.user.yml
 projects/PRJ-062-next-keycloak/web/node_modules/
 projects/PRJ-062-next-keycloak/web/.next/
+projects/PRJ-070-mlflow-local/mlruns/
+projects/PRJ-070-mlflow-local/mlflow.db
+projects/PRJ-070-mlflow-local/mlartifacts/

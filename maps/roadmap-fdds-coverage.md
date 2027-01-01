@@ -77,17 +77,17 @@ Os status `coberto` do levantamento foram conferidos contra os arquivos do repos
 | 69 | Explicabilidade com SHAP e reason codes | coberto |  PRJ-068: SHAP medio absoluto; atrasos 0.0753 |
 | 70 | Sobrevivência, churn e NPV | coberto |  PRJ-069: Kaplan-Meier no mes 6 igual a 0.797 e NPV 80.64 |
 | 71 | Regressão quantílica | coberto |  PRJ-069: QuantileRegressor P50 46.848 e P90 49.089 |
-| 72 | Modelo ajustado por cliente | aberto |  |
+| 72 | Modelo ajustado por cliente | coberto |  PRJ-070: AUC banco-lab 0.697 e credor-lab 0.742 |
 | 73 | Backtest temporal | coberto | PRJ-063: MAE médio 1.066 em 4 folds, branch `cursor/prj-063-serie-temporal-bfd8`. |
 | 74 | Intervalos de previsão P50 e P90 | coberto | PRJ-063: último ponto P50 46.753 e P90 48.433. |
 | 75 | Cobertura e calibração do intervalo | coberto |  PRJ-069: cobertura P90 passou de 0.769 para 0.904 depois da escala 1.5 |
 | 76 | Sazonalidade, tendência e baseline ingênuo | coberto |  PRJ-069: MAE Ridge 0.993 contra baseline ingenuo 1.259 |
 | 77 | Previsão ligada a uma decisão de negócio | coberto |  PRJ-069: P90 49.089 acima da capacidade 48; decisao aumentar capacidade |
-| 78 | Registro e versionamento de modelos | aberto | MLflow não aparece nos projetos. |
-| 79 | Champion e challenger, promoção e rollback | parcial | PRJ-007-QT-001 regressão de evals e gate de expansão; sem promoção de modelo. |
-| 80 | Monitoramento de drift | parcial | PRJ-045 alerta quando a média da feature muda mais de 0.3; sem PSI nem drift de conceito. |
+| 78 | Registro e versionamento de modelos | coberto |  PRJ-070: modelos registrados no MLflow local com SQLite |
+| 79 | Champion e challenger, promoção e rollback | coberto |  PRJ-070: champion e challenger empataram em 0.697; rollback para champion |
+| 80 | Monitoramento de drift | coberto |  PRJ-070: PSI 2.109 e AUC 0.279 depois de inverter o efeito |
 | 81 | Modo sombra e rollout gradual | coberto | PRJ-007-QT-003 modo sombra, `acted` sempre falso. |
-| 82 | Servir modelo por API ou no ambiente do cliente | parcial | Deploy local em kind no PRJ-039 e PRJ-044, de serviços, não de modelo de ciência de dados. |
+| 82 | Servir modelo por API ou no ambiente do cliente | coberto |  PRJ-070: POST local devolveu probabilidade 0.493 |
 | 83 | Avaliação de features com LLM | coberto | PRJ-001-QT-006 harness com golden dataset; PRJ-041 gate de evals antes do deploy; PRJ-042 evals de trajetória. |
 | 84 | RAG avaliado para perguntas sobre dados e políticas | coberto | PRJ-043 RAG híbrido com groundedness; PRJ-046 embeddings MiniLM. |
 | 85 | Protótipo rápido com IA generativa e agentes | coberto | PRJ-003 agentes; PRJ-042 supervisor A2A. |
