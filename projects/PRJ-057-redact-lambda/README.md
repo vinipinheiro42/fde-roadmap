@@ -2,4 +2,4 @@
 
 O Rust redige o cartao sintetico. A Lambda do PRJ-048 grava a chave no DynamoDB do LocalStack.
 
-A tabela guarda a chave e o caso. A nota redigida segue no pedido da Lambda e nao e uma coluna da tabela. Nao e uma conta AWS.
+A tabela guarda a chave, o caso e a nota. A nota gravada precisa ter `[cartao]` e nao pode ter os digitos. Nao e uma conta AWS.
