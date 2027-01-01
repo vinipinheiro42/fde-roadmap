@@ -1,0 +1,4 @@
+project:
+  id: PRJ-059
+  name: dbt-redacted
+  scenario: synthetic

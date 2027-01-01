@@ -313,6 +313,13 @@ jobs:
         run: bash projects/PRJ-056-consumers-redacted/scripts/run.sh
       - name: PRJ-057
         run: python3 projects/PRJ-057-redact-lambda/send.py | grep redact_lambda_ok
+      - name: PRJ-059
+        run: |
+          python3 projects/PRJ-059-dbt-redacted/export.py | grep exported
+          cd projects/PRJ-059-dbt-redacted
+          dbt seed --profiles-dir .
+          dbt run --profiles-dir .
+          dbt test --profiles-dir .
       - name: PRJ-027
         run: python3 projects/PRJ-027-dynamodb-lab/run_lab.py | grep dynamodb_lab_ok
       - name: PRJ-015-QT-002

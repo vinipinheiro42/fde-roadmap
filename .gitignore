@@ -51,3 +51,7 @@ projects/PRJ-050-dbt-duckdb/.user.yml
 projects/PRJ-056-consumers-redacted/java/*.class
 projects/PRJ-056-consumers-redacted/dotnet/bin/
 projects/PRJ-056-consumers-redacted/dotnet/obj/
+projects/PRJ-059-dbt-redacted/seeds/redacted_notes.csv
+projects/PRJ-059-dbt-redacted/target/
+projects/PRJ-059-dbt-redacted/logs/
+projects/PRJ-059-dbt-redacted/.user.yml

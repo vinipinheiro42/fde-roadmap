@@ -1,0 +1,7 @@
+prj059:
+  target: lab
+  outputs:
+    lab:
+      type: duckdb
+      path: /tmp/prj059.duckdb
+      threads: 1

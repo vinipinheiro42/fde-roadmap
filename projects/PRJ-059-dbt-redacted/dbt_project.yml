@@ -1,0 +1,6 @@
+name: prj059
+version: "1.0"
+profile: prj059
+model-paths: ["models"]
+seed-paths: ["seeds"]
+clean-targets: ["target", "dbt_packages"]
