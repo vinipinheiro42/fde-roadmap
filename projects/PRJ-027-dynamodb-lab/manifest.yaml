@@ -1,0 +1,4 @@
+project:
+  id: PRJ-027
+  name: dynamodb-lab
+  scenario: synthetic
