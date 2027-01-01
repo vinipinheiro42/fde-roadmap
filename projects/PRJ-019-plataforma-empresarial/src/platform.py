@@ -26,3 +26,6 @@ class Platform:
 
     def health(self) -> dict:
         return {"status": "ok", "tenants": len(TENANTS), "events": len(self.audit)}
+
+    def export_audit(self) -> list[dict]:
+        return list(self.audit)

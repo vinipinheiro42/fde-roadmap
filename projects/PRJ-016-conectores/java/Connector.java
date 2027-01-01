@@ -53,6 +53,12 @@ public class Connector {
             rs.next();
             if (rs.getInt(1) != 1) throw new IllegalStateException("duplicate row");
         }
+        failures = 0;
+        open = false;
+        record(false);
+        record(false);
+        record(false);
+        if (!open) throw new IllegalStateException("circuit should open");
         System.out.println("java_connector_ok");
     }
 }
