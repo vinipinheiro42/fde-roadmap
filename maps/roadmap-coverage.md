@@ -2,7 +2,7 @@
 
 Lista dos 94 itens rastreaveis (topicos + subtopicos). `coberto` significa que o repositorio tem artefato e teste ou documento executavel. `parcial` significa recorte incompleto. `aberto` ainda nao foi trabalhado neste ciclo.
 
-Atualizado com PRJ-001 e PRJ-002.
+Atualizado com PRJ-001, PRJ-002 e PRJ-003.
 
 | # | Item | Status | Evidencia |
 | --- | --- | --- | --- |
@@ -45,18 +45,18 @@ Atualizado com PRJ-001 e PRJ-002.
 | 37 | Spark | aberto | P5 |
 | 38 | Airflow | aberto | P5 |
 | 39 | AI Engineering Skills | parcial | retriever e orquestrador; sem LLM |
-| 40 | LLM Fundamentals | aberto | P2/P6 |
-| 41 | Prompt Engineering | parcial | prompt versionado; codigo decide |
-| 42 | Context Engineering | aberto | P2/P5 |
+| 40 | LLM Fundamentals | parcial | provedor falso; sem modelo real |
+| 41 | Prompt Engineering | coberto | PRJ-003-QT-004 e prompts do PRJ-002 |
+| 42 | Context Engineering | parcial | historico de sessao; sem montagem rica de contexto |
 | 43 | RAGs | coberto | PRJ-001-QT-003 reusado na politica |
 | 44 | Vector DBs | aberto | P5 |
-| 45 | Choosing Model Providers | aberto | P2/P6 |
-| 46 | Prompt Management | parcial | `prompts/status_reply.txt` |
-| 47 | AI Agents | aberto | P2 |
-| 48 | Agent Architectures | aberto | P2 |
-| 49 | Tools & Functions | parcial | ferramentas deterministicas, sem agent loop |
-| 50 | Memory & State | aberto | P2 |
-| 51 | MCP | aberto | P2 |
+| 45 | Choosing Model Providers | parcial | adaptador fake/Bedrock; Bedrock nao chamado |
+| 46 | Prompt Management | coberto | PRJ-003-QT-004 |
+| 47 | AI Agents | coberto | PRJ-003 |
+| 48 | Agent Architectures | coberto | subagents + passos deterministicos |
+| 49 | Tools & Functions | coberto | FastMCP tools |
+| 50 | Memory & State | coberto | sessao com identidade e historico |
+| 51 | MCP | coberto | PRJ-003-QT-001 |
 | 52 | Multi-Agents | aberto | P8 |
 | 53 | AI-Assisted Coding Tools | aberto | nao documentado como entrega |
 | 54 | Claude Code | aberto | |
@@ -78,13 +78,13 @@ Atualizado com PRJ-001 e PRJ-002.
 | 70 | DevOps Skills | parcial | testes locais; CI adicionado neste ciclo |
 | 71 | Observability | coberto | PRJ-002-QT-004 |
 | 72 | Building Eval Pipelines | coberto | PRJ-001-QT-006, PRJ-002 evals |
-| 73 | Debugging Agent Logic | aberto | P2 |
+| 73 | Debugging Agent Logic | parcial | trace por turno; sem replay |
 | 74 | Inference Optimization | aberto | P6/P7 |
-| 75 | Security | parcial | RLS e PII; sem defesa de agente |
+| 75 | Security | parcial | RLS, PII e injection; sem hardening de API |
 | 76 | DevSecOps | aberto | P4/P7 |
-| 77 | API Security | parcial | validacao minima; sem auth de producao |
-| 78 | Authentication | aberto | P3 |
-| 79 | AI Governance | aberto | P3/P6 |
+| 77 | API Security | parcial | identidade e injection; sem auth de producao |
+| 78 | Authentication | parcial | verificacao de cliente no laboratorio |
+| 79 | AI Governance | parcial | aprovacao humana e trilha; sem criterio de liberacao |
 | 80 | Data Privacy & Compliance | coberto | redacao em log; RLS de acesso |
 | 81 | MLOps | aberto | P4/P6 |
 | 82 | Discovery & Scoping | coberto | PRJ-002 `discovery/` |
@@ -103,9 +103,9 @@ Atualizado com PRJ-001 e PRJ-002.
 
 ## Contagem
 
-- Cobertos: 27
-- Parciais: 22
-- Abertos: 45
+- Cobertos: 34
+- Parciais: 25
+- Abertos: 35
 - Total: 94
 
-Itens `parcial` nao entram na conta de cobertura completa. O ciclo seguinte deve fechar parciais e abrir os itens de agente (P2).
+Itens `parcial` nao entram na conta de cobertura completa. O ciclo seguinte e o P3 (`sharing-visibility-crm`).

@@ -1,0 +1,3 @@
+Versao: v1
+Classifique a frase em um subagent: consultar_contestacao, abrir_contestacao, duvida_politica, falar_com_humano.
+Nao consulte dado de cliente. Nao abra contestacao.

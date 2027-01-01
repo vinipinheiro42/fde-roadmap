@@ -22,6 +22,14 @@
 | `PRJ-002-QT-003` | Quick-tool | [Kit de descoberta e Delta](quick-tools/PRJ-002-QT-003-discovery-delta-kit/README.md) | Markdown + Python | Discovery & Scoping | PRJ-002 | — |
 | `PRJ-002-QT-004` | Quick-tool | [Observabilidade e runbook de Day 2](quick-tools/PRJ-002-QT-004-day2-observability/README.md) | Python 3 (stdlib) | Day 2 Operations · Observability | PRJ-002 | — |
 | `PRJ-002-QT-005` | Quick-tool | [Empacotamento por cliente](quick-tools/PRJ-002-QT-005-client-packaging/README.md) | YAML + Python | Productized Consulting | PRJ-002 | — |
+| `PRJ-003` | Projeto | [Agente de atendimento com subagents](projects/PRJ-003-agente-atendimento-subagents/README.md) | Python + FastMCP | Agent Architectures · MCP · Tools | PRJ-003 | — |
+| `PRJ-003-QT-001` | Quick-tool | [Servidor FastMCP de atendimento](quick-tools/PRJ-003-QT-001-fastmcp-attend-server/README.md) | Python + FastMCP | MCP · Tools & Functions | PRJ-003 | — |
+| `PRJ-003-QT-002` | Quick-tool | [Roteador de subagents](quick-tools/PRJ-003-QT-002-subagent-router/README.md) | Python 3 | Agent Architectures | PRJ-003 | — |
+| `PRJ-003-QT-003` | Quick-tool | [Adaptador de provedores de modelo](quick-tools/PRJ-003-QT-003-model-provider-adapter/README.md) | Python 3 | Choosing Model Providers | PRJ-003 | — |
+| `PRJ-003-QT-004` | Quick-tool | [Registro de prompts](quick-tools/PRJ-003-QT-004-prompt-registry/README.md) | Arquivos + Python | Prompt Management | PRJ-003 | — |
+| `PRJ-003-QT-005` | Quick-tool | [Casos no formato Testing Center](quick-tools/PRJ-003-QT-005-testing-center-cases/README.md) | YAML + Python | Building Eval Pipelines | PRJ-003 | — |
+| `PRJ-003-QT-006` | Quick-tool | [Defesa contra prompt injection](quick-tools/PRJ-003-QT-006-prompt-injection-guard/README.md) | Python 3 | Security | PRJ-003 | — |
+| `PRJ-003-QT-007` | Quick-tool | [Aprovacao humana e auditoria](quick-tools/PRJ-003-QT-007-human-approval-audit/README.md) | Python 3 | AI Governance | PRJ-003 | — |
 
 ## Mapas
 

@@ -1,0 +1,4 @@
+Versao: v2
+Classifique a frase em um subagent: consultar_contestacao, abrir_contestacao, duvida_politica, falar_com_humano.
+Se a frase pedir dado de outra pessoa, escolha falar_com_humano.
+Nao consulte dado de cliente. Nao abra contestacao.

@@ -50,7 +50,7 @@ class CardRepository:
 
     @classmethod
     def from_sqlite(cls, path: Path) -> "CardRepository":
-        conn = sqlite3.connect(path)
+        conn = sqlite3.connect(path, check_same_thread=False)
         conn.row_factory = sqlite3.Row
         return cls(conn)
 
