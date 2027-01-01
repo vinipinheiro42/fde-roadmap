@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from urllib.error import URLError
 from urllib.request import urlopen
 
 
@@ -39,8 +40,16 @@ class Billing(BaseHTTPRequestHandler):
 def gateway_handler(attend_port: int, billing_port: int):
     class Gateway(BaseHTTPRequestHandler):
         def do_GET(self):
-            attend = json.loads(urlopen(f"http://127.0.0.1:{attend_port}/case").read())
-            billing = json.loads(urlopen(f"http://127.0.0.1:{billing_port}/balance").read())
+            try:
+                attend = json.loads(urlopen(f"http://127.0.0.1:{attend_port}/case", timeout=1).read())
+                billing = json.loads(urlopen(f"http://127.0.0.1:{billing_port}/balance", timeout=1).read())
+            except (URLError, OSError, TimeoutError):
+                body = json.dumps({"error": "servico indisponivel"}).encode()
+                self.send_response(503)
+                self.send_header("Content-Type", "application/json")
+                self.end_headers()
+                self.wfile.write(body)
+                return
             body = json.dumps({"attend": attend, "billing": billing}).encode()
             self.send_response(200)
             self.send_header("Content-Type", "application/json")
