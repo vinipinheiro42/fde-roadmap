@@ -37,11 +37,31 @@ def bm25(query: str, documents: list[str]) -> list[float]:
     return scores
 
 
+_MODEL = None
+
+
+def neural_vectors(texts: list[str]):
+    global _MODEL
+    if _MODEL is None:
+        from sentence_transformers import SentenceTransformer
+
+        _MODEL = SentenceTransformer("sentence-transformers/all-MiniLM-L6-v2")
+    return _MODEL.encode(texts, normalize_embeddings=True)
+
+
 def vector_score(query: str, documents: list[str]) -> list[float]:
+    vectors = neural_vectors([query, *documents])
+    query_vec = vectors[0]
+    return [float(query_vec @ doc_vec) for doc_vec in vectors[1:]]
+
+
+def bag_score(query: str, documents: list[str]) -> list[float]:
     vocab = sorted({term for doc in documents + [query] for term in tokens(doc)})
+
     def vec(text: str) -> list[float]:
         bag = tokens(text)
         return [float(bag.count(term)) for term in vocab]
+
     q = vec(query)
     scores = []
     for doc in documents:

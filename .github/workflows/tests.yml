@@ -38,7 +38,7 @@ jobs:
         with:
           dotnet-version: "8.0"
       - name: Install pytest
-        run: python3 -m pip install pytest fastmcp fastapi pyjwt 'psycopg[binary]' httpx duckdb pyspark apache-airflow strawberry-graphql torch transformers numpyro opentelemetry-sdk scikit-learn
+        run: python3 -m pip install pytest fastmcp fastapi pyjwt 'psycopg[binary]' httpx duckdb pyspark apache-airflow strawberry-graphql torch transformers numpyro opentelemetry-sdk scikit-learn sentence-transformers
       - name: PRJ-001
         run: |
           (cd quick-tools/PRJ-001-QT-001-go-soap-rest-adapter && go test ./...)
@@ -249,6 +249,7 @@ jobs:
         run: |
           cd projects/PRJ-043-rag-hibrido
           python3 -m pytest -q
+          PYTHONPATH=src python3 src/recall.py | grep neural_recall_at_1
       - name: PRJ-044
         run: |
           python3 - <<'PY'

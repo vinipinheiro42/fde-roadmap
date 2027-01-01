@@ -108,7 +108,8 @@
 | `PRJ-040` | Projeto | [Entrada multi-tenant](projects/PRJ-040-intake-multitenant/README.md) | Python | Multi-tenant · filas | PRJ-040 | — |
 | `PRJ-041` | Projeto | [Gate de evals](projects/PRJ-041-gate-evals/README.md) | Python | Evals · deploy | PRJ-041 | — |
 | `PRJ-042` | Projeto | [Supervisor A2A](projects/PRJ-042-a2a-supervisor/README.md) | Python | A2A · HITL · trajetoria | PRJ-042 | — |
-| `PRJ-043` | Projeto | [RAG hibrido](projects/PRJ-043-rag-hibrido/README.md) | Python + FastMCP | BM25 · vetor · groundedness | PRJ-043 | — |
+| `PRJ-043` | Projeto | [RAG hibrido](projects/PRJ-043-rag-hibrido/README.md) | Python + FastMCP + MiniLM | BM25 · embedding · groundedness | PRJ-043 | — |
+| `PRJ-043-recall` | Evidencia | [Recall MiniLM](projects/PRJ-043-rag-hibrido/docs/recall.md) | sentence-transformers | Recall@k | PRJ-043 | — |
 | `PRJ-044` | Projeto | [Go React RLS](projects/PRJ-044-go-react-rls/README.md) | Go + React + Postgres | SSE · RLS · Helm · kind | PRJ-044 | — |
 | `PRJ-045` | Projeto | [Churn e uplift](projects/PRJ-045-churn-uplift/README.md) | Python + scikit-learn | FDDS · T-Learner · drift | PRJ-045 | — |
 

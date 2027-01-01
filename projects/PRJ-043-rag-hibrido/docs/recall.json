@@ -1,0 +1,8 @@
+{
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "queries": 3,
+  "bag_recall_at_1": 1.0,
+  "neural_recall_at_1": 1.0,
+  "bag_recall_at_2": 1.0,
+  "neural_recall_at_2": 1.0
+}
