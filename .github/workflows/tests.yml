@@ -270,6 +270,12 @@ jobs:
           cd projects/PRJ-045-churn-uplift
           PYTHONPATH=. python3 -m pytest -q
           PYTHONPATH=src python3 src/run_report.py | grep '"uplift_mean": 0.213'
+      - name: PRJ-047
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq maven
+          docker run -d --name redpanda -p 9092:9092 redpandadata/redpanda:v24.2.7 redpanda start --overprovisioned --smp 1 --memory 512M --reserve-memory 0M --node-id 0 --check=false --kafka-addr PLAINTEXT://0.0.0.0:9092 --advertise-kafka-addr PLAINTEXT://127.0.0.1:9092
+          for i in $(seq 1 30); do docker exec redpanda rpk cluster health | grep -q true && break; sleep 2; done
+          bash projects/PRJ-047-kafka-dotnet-java/scripts/run_contract.sh | grep contract_ok
       - name: PRJ-027
         run: python3 projects/PRJ-027-dynamodb-lab/run_lab.py | grep dynamodb_lab_ok
       - name: PRJ-015-QT-002

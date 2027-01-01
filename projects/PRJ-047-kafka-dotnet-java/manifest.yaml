@@ -1,0 +1,4 @@
+project:
+  id: PRJ-047
+  name: kafka-dotnet-java
+  scenario: synthetic
