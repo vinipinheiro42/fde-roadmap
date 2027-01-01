@@ -91,6 +91,7 @@
 | `PRJ-016` | Projeto | [Conectores N3](projects/PRJ-016-conectores/README.md) | Java 21 + .NET 8 + Postgres | Conectores · idempotencia | PRJ-016 | — |
 | `PRJ-017` | Projeto | [Streaming N4](projects/PRJ-017-streaming/README.md) | Redpanda + DuckDB | Kafka · warehouse | PRJ-017 | — |
 | `PRJ-018` | Projeto | [Edge offline N5](projects/PRJ-018-edge-offline/README.md) | Python | Edge · offline | PRJ-018 | — |
+| `PRJ-019` | Projeto | [Plataforma empresarial N6](projects/PRJ-019-plataforma-empresarial/README.md) | Python | Multi-tenant · on-prem · VPC | PRJ-019 | — |
 
 ## Mapas
 
