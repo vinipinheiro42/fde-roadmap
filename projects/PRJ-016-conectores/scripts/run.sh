@@ -7,3 +7,4 @@ if [ ! -f "$jar" ]; then
 fi
 (cd "$root/java" && javac -cp postgresql.jar Connector.java && java -cp .:postgresql.jar Connector)
 dotnet run --project "$root/dotnet/Connector.csproj"
+python3 "$root/scripts/check_contract.py"

@@ -18,6 +18,7 @@ async Task Upsert(string key)
 
 await Upsert("evt-dotnet");
 await Upsert("evt-dotnet");
+await Upsert("evt-shared");
 await using (var cmd = ds.CreateCommand("select count(*) from connector_events where idempotency_key = 'evt-dotnet'"))
 {
     var count = (long)(await cmd.ExecuteScalarAsync() ?? 0L);
