@@ -233,6 +233,10 @@ jobs:
         run: |
           cd projects/PRJ-039-caso-fde-integrado
           python3 -m pytest -q
+      - name: PRJ-040
+        run: |
+          cd projects/PRJ-040-intake-multitenant
+          PYTHONPATH=. python3 -m pytest -q
       - name: PRJ-027
         run: python3 projects/PRJ-027-dynamodb-lab/run_lab.py | grep dynamodb_lab_ok
       - name: PRJ-015-QT-002
