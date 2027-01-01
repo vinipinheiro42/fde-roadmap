@@ -194,3 +194,7 @@ jobs:
         run: |
           grep -q 'OpenClaw' projects/PRJ-021-openclaw-lab/README.md
           grep -q 'qwen-local' projects/PRJ-021-openclaw-lab/README.md
+      - name: PRJ-023
+        run: |
+          cd projects/PRJ-023-microsservicos
+          python3 -m pytest -q
