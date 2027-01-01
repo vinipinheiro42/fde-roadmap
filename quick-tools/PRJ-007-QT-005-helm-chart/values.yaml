@@ -1,0 +1,4 @@
+replicaCount: 2
+image: attend-agent:lab
+probes:
+  path: /health

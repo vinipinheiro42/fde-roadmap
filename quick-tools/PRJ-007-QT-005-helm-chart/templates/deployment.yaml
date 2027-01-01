@@ -1,0 +1,25 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: attend-agent
+spec:
+  replicas: {{ .Values.replicaCount }}
+  selector:
+    matchLabels:
+      app: attend-agent
+  template:
+    metadata:
+      labels:
+        app: attend-agent
+    spec:
+      containers:
+        - name: agent
+          image: {{ .Values.image }}
+          livenessProbe:
+            httpGet:
+              path: {{ .Values.probes.path }}
+              port: 8080
+          readinessProbe:
+            httpGet:
+              path: {{ .Values.probes.path }}
+              port: 8080

@@ -1,0 +1,5 @@
+project:
+  id: PRJ-007
+  name: llmops-rollout
+  client: Assinaturas Horizonte
+  scenario: synthetic

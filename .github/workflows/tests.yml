@@ -92,3 +92,14 @@ jobs:
           (cd quick-tools/PRJ-006-QT-006-warehouse-adapter && python3 -m pytest -q)
           (cd quick-tools/PRJ-006-QT-007-graphql-profile && python3 -m pytest -q)
           (cd projects/PRJ-006-perfil-unificado && python3 -m pytest -q tests)
+      - name: PRJ-007
+        run: |
+          (cd quick-tools/PRJ-007-QT-001-eval-regression && python3 -m pytest -q)
+          (cd quick-tools/PRJ-007-QT-002-multiturn-eval && python3 -m pytest -q)
+          (cd quick-tools/PRJ-007-QT-003-shadow-mode && python3 -m pytest -q)
+          (cd quick-tools/PRJ-007-QT-004-agent-dashboard && python3 -m pytest -q)
+          (cd quick-tools/PRJ-007-QT-005-helm-chart && python3 -m pytest -q)
+          (cd quick-tools/PRJ-007-QT-006-experiment-analysis && python3 -m pytest -q)
+          (cd quick-tools/PRJ-007-QT-007-roleplay-exec-kit && python3 -m pytest -q)
+          (cd projects/PRJ-007-llmops-rollout && python3 -m pytest -q tests)
+          node -e "const {metrics}=require('./quick-tools/PRJ-007-QT-004-agent-dashboard/bff.js'); if(metrics.sessions!==12) process.exit(1)"

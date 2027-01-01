@@ -2,7 +2,7 @@
 
 Lista dos 94 itens rastreaveis (topicos + subtopicos). `coberto` significa que o repositorio tem artefato e teste ou documento executavel. `parcial` significa recorte incompleto. `aberto` ainda nao foi trabalhado neste ciclo.
 
-Atualizado com PRJ-001 a PRJ-006.
+Atualizado com PRJ-001 a PRJ-007.
 
 | # | Item | Status | Evidencia |
 | --- | --- | --- | --- |
@@ -25,15 +25,15 @@ Atualizado com PRJ-001 a PRJ-006.
 | 17 | C++ | coberto | PRJ-002 `hackathon/height_checker.cpp` |
 | 18 | DSA & System Design | coberto | Height Checker + desenho last-mile |
 | 19 | Git & GitHub | coberto | historico do repositorio |
-| 20 | Linux Skills | parcial | scripts do laboratorio; sem diagnostico de host |
-| 21 | Frontend Skills | aberto | P6/P8 |
-| 22 | CSS | aberto | P6/P8 |
-| 23 | HTML | aberto | P6/P8 |
-| 24 | JavaScript | aberto | P6/P8 |
+| 20 | Linux Skills | coberto | PRJ-007 `scripts/diagnose.sh` |
+| 21 | Frontend Skills | coberto | painel HTML/CSS/JS do PRJ-007 |
+| 22 | CSS | coberto | `PRJ-007-QT-004-agent-dashboard/styles.css` |
+| 23 | HTML | coberto | `PRJ-007-QT-004-agent-dashboard/index.html` |
+| 24 | JavaScript | coberto | `app.js` e BFF Node |
 | 25 | React | aberto | P6/P8 |
 | 26 | Backend Skills | coberto | PRJ-004 FastAPI em camadas |
 | 27 | SQL | coberto | RLS, schema, `hackathon/sql_dates.sql` |
-| 28 | Node.js | aberto | P6 opcional |
+| 28 | Node.js | coberto | BFF `bff.js` do painel |
 | 29 | PostgreSQL | coberto | PRJ-004 Postgres local com `CREATE POLICY` |
 | 30 | NoSQL DBs | coberto | PRJ-005 armazenamento local de casos com esquema flexivel |
 | 31 | APIs Design | coberto | OpenAPI do FastAPI e contrato Salesforce |
@@ -74,7 +74,7 @@ Atualizado com PRJ-001 a PRJ-006.
 | 66 | Terraform | parcial | arquivos em `providers/`; sem apply |
 | 67 | Containers | parcial | Dockerfile e Compose escritos; Docker nao executado aqui |
 | 68 | Docker | parcial | idem |
-| 69 | Kubernetes | aberto | P6/P7 |
+| 69 | Kubernetes | parcial | chart Helm com probes; cluster nao executado |
 | 70 | DevOps Skills | parcial | testes locais; CI adicionado neste ciclo |
 | 71 | Observability | coberto | PRJ-002-QT-004 |
 | 72 | Building Eval Pipelines | coberto | PRJ-001-QT-006, PRJ-002 evals |
@@ -86,26 +86,26 @@ Atualizado com PRJ-001 a PRJ-006.
 | 78 | Authentication | coberto | JWT HS256 e verificacao de cliente |
 | 79 | AI Governance | parcial | aprovacao humana e trilha; sem criterio de liberacao |
 | 80 | Data Privacy & Compliance | coberto | redacao em log; RLS de acesso |
-| 81 | MLOps | parcial | parametros versionados do escore; sem serving de modelo |
+| 81 | MLOps | coberto | regressao de eval, modo sombra e gate de expansao |
 | 82 | Discovery & Scoping | coberto | PRJ-002 `discovery/` |
 | 83 | Requirements Gathering | coberto | `discovery/requirements.md` |
 | 84 | Scoping & Sequencing | coberto | manifesto e recorte do P1 |
 | 85 | Scope, Speed, Quality | coberto | `docs/scope-tradeoffs.md` |
 | 86 | Business Acumen | parcial | baseline de atendimento declarado como premissa |
 | 87 | Enterprise Workflow | coberto | papeis, carteiras e alcada de sharing no PRJ-004 |
-| 88 | ROI & AI Impact | aberto | P6/P8 |
-| 89 | Stakeholder Management | parcial | areas do UAT; sem roleplay |
-| 90 | Product Feedback Loop | aberto | P6 |
+| 88 | ROI & AI Impact | coberto | PRJ-007 `docs/roi.md` com premissas |
+| 89 | Stakeholder Management | coberto | roleplay do VP |
+| 90 | Product Feedback Loop | coberto | PRJ-007 `docs/feedback.md` |
 | 91 | Time-to-Value | coberto | primeira consulta no laboratorio |
 | 92 | Communication | aberto | |
 | 93 | Technical Writing | coberto | READMEs, runbook, postmortem |
-| 94 | Executive Reporting | aberto | P6/P8 |
+| 94 | Executive Reporting | coberto | `executive-report.md` |
 
 ## Contagem
 
-- Cobertos: 48
-- Parciais: 20
-- Abertos: 26
+- Cobertos: 59
+- Parciais: 18
+- Abertos: 17
 - Total: 94
 
-Itens `parcial` nao entram na conta de cobertura completa. O ciclo seguinte e o P6 (`llmops-rollout-suporte`).
+Itens `parcial` nao entram na conta de cobertura completa. O ciclo seguinte e o P7 (`plataforma-multitenant-regulada`).
