@@ -38,7 +38,7 @@ jobs:
         with:
           dotnet-version: "8.0"
       - name: Install pytest
-        run: python3 -m pip install pytest fastmcp fastapi pyjwt 'psycopg[binary]' httpx duckdb pyspark apache-airflow strawberry-graphql
+        run: python3 -m pip install pytest fastmcp fastapi pyjwt 'psycopg[binary]' httpx duckdb pyspark apache-airflow strawberry-graphql torch transformers
       - name: PRJ-001
         run: |
           (cd quick-tools/PRJ-001-QT-001-go-soap-rest-adapter && go test ./...)
@@ -149,3 +149,7 @@ jobs:
           rustc quick-tools/PRJ-011-QT-001-polyglot-idempotency/rust/main.rs -o /tmp/idem-rs && /tmp/idem-rs
           dotnet run --project quick-tools/PRJ-011-QT-001-polyglot-idempotency/dotnet/idempotency.csproj
           (cd quick-tools/PRJ-011-QT-002-react-portal && npm install react@18.3.1 react-dom@18.3.1 --no-fund --no-audit && node portal.test.js)
+      - name: PRJ-012
+        run: |
+          (cd quick-tools/PRJ-012-QT-001-local-model && python3 -m pytest -q)
+          (cd quick-tools/PRJ-012-QT-002-provider-compare && python3 -m pytest -q)

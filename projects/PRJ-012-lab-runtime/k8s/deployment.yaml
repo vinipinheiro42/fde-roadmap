@@ -1,0 +1,19 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: attend-runtime
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: attend-runtime
+  template:
+    metadata:
+      labels:
+        app: attend-runtime
+    spec:
+      containers:
+        - name: app
+          image: prj010-lab:latest
+          imagePullPolicy: Never
+          command: ["python3", "-c", "import time; print('k8s_ok', flush=True); time.sleep(3600)"]

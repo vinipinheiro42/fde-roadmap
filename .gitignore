@@ -23,3 +23,7 @@ quick-tools/PRJ-011-QT-002-react-portal/package.json
 quick-tools/PRJ-011-QT-002-react-portal/package-lock.json
 bin/
 obj/
+*.tfstate
+*.tfstate.*
+.terraform/
+projects/PRJ-012-lab-runtime/terraform/applied.txt
