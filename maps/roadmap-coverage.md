@@ -140,3 +140,5 @@ Checks novos, fora da conta dos 94. `coberto` aqui significa que o laboratorio e
 | L2-22 | Calibracao | coberto | tabela previsto versus observado no grupo de controle |
 | L2-23 | Monitoramento de drift | coberto | shift 0.024 sem alerta; shift 0.805 com alerta |
 | L2-24 | Embeddings neurais locais | coberto | MiniLM no RAG; Recall@1 1.0, igual ao bag-of-words neste conjunto |
+| L2-25 | Consumidores .NET e Java | coberto | os dois aceitaram `c1` e `c2` no topico `dispute-contract` |
+| L2-26 | Teste de contrato Kafka | coberto | mensagem sem `event_id` ignorada; id repetido entra uma vez |
