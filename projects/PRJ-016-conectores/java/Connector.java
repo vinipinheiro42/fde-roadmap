@@ -47,9 +47,10 @@ public class Connector {
         }
         upsert("evt-1", "contestacao");
         upsert("evt-1", "contestacao");
+        upsert("evt-shared", "contestacao");
         try (Connection c = DriverManager.getConnection(URL, "fde", "fde");
              Statement st = c.createStatement();
-             ResultSet rs = st.executeQuery("select count(*) from connector_events")) {
+             ResultSet rs = st.executeQuery("select count(*) from connector_events where idempotency_key = 'evt-1'")) {
             rs.next();
             if (rs.getInt(1) != 1) throw new IllegalStateException("duplicate row");
         }

@@ -1,0 +1,8 @@
+{
+  "table": "connector_events",
+  "cases": [
+    {"name": "java_idempotent", "key": "evt-1", "rows": 1},
+    {"name": "dotnet_idempotent", "key": "evt-dotnet", "rows": 1},
+    {"name": "shared_key_across_languages", "key": "evt-shared", "rows": 1}
+  ]
+}
