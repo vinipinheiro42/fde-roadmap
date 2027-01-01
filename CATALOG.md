@@ -105,6 +105,7 @@
 | `PRJ-037` | Projeto | [Bind local](projects/PRJ-037-bind-local/README.md) | Python HTTP | On-prem · VPC local | PRJ-037 | — |
 | `PRJ-038` | Projeto | [Experimento A/B](projects/PRJ-038-experimento-ab/README.md) | Python + NumPyro | FDDS · CUPED · Bayes | PRJ-038 | — |
 | `PRJ-039` | Projeto | [Caso FDE integrado](projects/PRJ-039-caso-fde-integrado/README.md) | Python + FastMCP + kind + OTel | Legado · streaming · MCP · evals | PRJ-039 | — |
+| `PRJ-040` | Projeto | [Entrada multi-tenant](projects/PRJ-040-intake-multitenant/README.md) | Python | Multi-tenant · filas | PRJ-040 | — |
 
 ## Mapas
 

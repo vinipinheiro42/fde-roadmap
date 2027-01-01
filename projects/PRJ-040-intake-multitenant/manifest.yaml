@@ -1,0 +1,4 @@
+project:
+  id: PRJ-040
+  name: intake-multitenant
+  scenario: synthetic
