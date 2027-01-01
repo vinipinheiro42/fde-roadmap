@@ -6,4 +6,4 @@ Tres processos HTTP no laboratorio:
 - cobranca devolve o saldo sintetico
 - o gateway junta as duas respostas
 
-Nao ha cluster nem service mesh.
+Se a cobranca para, o gateway responde 503. Nao ha cluster nem service mesh.

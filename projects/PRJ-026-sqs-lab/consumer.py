@@ -16,9 +16,14 @@ def client():
 
 
 def drain(queue_url: str) -> list[str]:
+    return drain_stats(queue_url)["accepted"]
+
+
+def drain_stats(queue_url: str) -> dict:
     sqs = client()
     seen: set[str] = set()
     accepted: list[str] = []
+    deleted = 0
     while True:
         batch = sqs.receive_message(QueueUrl=queue_url, MaxNumberOfMessages=10, WaitTimeSeconds=1)
         messages = batch.get("Messages", [])
@@ -30,4 +35,5 @@ def drain(queue_url: str) -> list[str]:
                 seen.add(event_id)
                 accepted.append(event_id)
             sqs.delete_message(QueueUrl=queue_url, ReceiptHandle=message["ReceiptHandle"])
-    return accepted
+            deleted += 1
+    return {"accepted": accepted, "deleted": deleted}
