@@ -21,6 +21,14 @@ def intent(text: str) -> str:
     return "humano"
 
 
+def turn(text: str, speaking: bool) -> dict:
+    if speaking and text.strip():
+        return {"action": "barge_in", "reply": reply(text)}
+    if not text.strip():
+        return {"action": "silence", "reply": None}
+    return {"action": "listen", "reply": reply(text)}
+
+
 def reply(text: str) -> dict:
     started = time.perf_counter()
     safe = redact(text)
