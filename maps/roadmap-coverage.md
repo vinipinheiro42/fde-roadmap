@@ -2,7 +2,7 @@
 
 Lista dos 94 itens rastreaveis (topicos + subtopicos). `coberto` significa que o repositorio tem artefato e teste ou documento executavel. `parcial` significa recorte incompleto. `aberto` ainda nao foi trabalhado neste ciclo.
 
-Atualizado com PRJ-001 a PRJ-007.
+Atualizado com PRJ-001 a PRJ-008.
 
 | # | Item | Status | Evidencia |
 | --- | --- | --- | --- |
@@ -81,7 +81,7 @@ Atualizado com PRJ-001 a PRJ-007.
 | 73 | Debugging Agent Logic | parcial | trace por turno; sem replay |
 | 74 | Inference Optimization | aberto | P6/P7 |
 | 75 | Security | coberto | sharing, RLS, PII e injection |
-| 76 | DevSecOps | aberto | P4/P7 |
+| 76 | DevSecOps | coberto | varredura de segredo no CI do PRJ-008 |
 | 77 | API Security | coberto | JWT, 401/404 e chave de idempotencia |
 | 78 | Authentication | coberto | JWT HS256 e verificacao de cliente |
 | 79 | AI Governance | parcial | aprovacao humana e trilha; sem criterio de liberacao |
@@ -103,9 +103,9 @@ Atualizado com PRJ-001 a PRJ-007.
 
 ## Contagem
 
-- Cobertos: 59
+- Cobertos: 60
 - Parciais: 18
-- Abertos: 17
+- Abertos: 16
 - Total: 94
 
-Itens `parcial` nao entram na conta de cobertura completa. O ciclo seguinte e o P7 (`plataforma-multitenant-regulada`).
+Itens `parcial` nao entram na conta de cobertura completa. O ciclo seguinte e o P8 (`empresa-agentica-capstone`).
