@@ -70,6 +70,15 @@
 | `PRJ-009-QT-002` | Quick-tool | [Registro de agentes](quick-tools/PRJ-009-QT-002-agent-registry/README.md) | Python 3 | MCP · A2A | PRJ-009 | — |
 | `PRJ-009-QT-003` | Quick-tool | [Configuracao multi-cliente](quick-tools/PRJ-009-QT-003-multi-client-config/README.md) | YAML | Productized Consulting | PRJ-009 | — |
 | `PRJ-009-QT-004` | Quick-tool | [Pacote de engajamento](quick-tools/PRJ-009-QT-004-engagement-pack/README.md) | Markdown | FDE Tiers · handoff | PRJ-009 | — |
+| `PRJ-010` | Projeto | [Lacunas de runtime](projects/PRJ-010-runtime-gaps/README.md) | Python + Java + Docker | Spark · Airflow · GraphQL | PRJ-010 | — |
+| `PRJ-010-QT-001` | Quick-tool | [PySpark local](quick-tools/PRJ-010-QT-001-spark-local/README.md) | PySpark | Spark | PRJ-010 | — |
+| `PRJ-010-QT-002` | Quick-tool | [DAG Airflow](quick-tools/PRJ-010-QT-002-airflow-dag/README.md) | Airflow | Airflow | PRJ-010 | — |
+| `PRJ-010-QT-003` | Quick-tool | [Servidor GraphQL](quick-tools/PRJ-010-QT-003-graphql-server/README.md) | Strawberry | GraphQL | PRJ-010 | — |
+| `PRJ-010-QT-004` | Quick-tool | [Consumidor Java](quick-tools/PRJ-010-QT-004-java-consumer/README.md) | Java | Java | PRJ-010 | — |
+| `PRJ-010-QT-005` | Quick-tool | [Indice vetorial local](quick-tools/PRJ-010-QT-005-local-vector-index/README.md) | Python 3 | Vector DBs | PRJ-010 | — |
+| `PRJ-010-QT-006` | Quick-tool | [Replay de trace](quick-tools/PRJ-010-QT-006-trace-replay/README.md) | Python 3 | Debugging Agent Logic | PRJ-010 | — |
+| `PRJ-010-QT-007` | Quick-tool | [Cache de inferencia](quick-tools/PRJ-010-QT-007-inference-cache/README.md) | Python 3 | Inference Optimization | PRJ-010 | — |
+| `PRJ-010-QT-008` | Quick-tool | [Baseline de negocio](quick-tools/PRJ-010-QT-008-business-baseline/README.md) | Python 3 | Business Acumen | PRJ-010 | — |
 
 ## Mapas
 

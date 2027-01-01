@@ -2,7 +2,7 @@
 
 Lista dos 94 itens rastreaveis (topicos + subtopicos). `coberto` significa que o repositorio tem artefato e teste ou documento executavel. `parcial` significa recorte incompleto. `aberto` ainda nao foi trabalhado neste ciclo.
 
-Atualizado com PRJ-001 a PRJ-009.
+Atualizado com PRJ-001 a PRJ-010.
 
 | # | Item | Status | Evidencia |
 | --- | --- | --- | --- |
@@ -19,7 +19,7 @@ Atualizado com PRJ-001 a PRJ-009.
 | 11 | Learn a Language | coberto | Python, Go, Rust, C++ no hackathon |
 | 12 | Python | coberto | quick-tools e orquestrador |
 | 13 | JavaScript / TypeScript | aberto | P6/P8 |
-| 14 | Java / Scala | aberto | P4 opcional |
+| 14 | Java / Scala | coberto | PRJ-010 consumidor Java; Scala nao usado |
 | 15 | Go | coberto | PRJ-001-QT-001 |
 | 16 | Rust | coberto | PRJ-001-QT-004 |
 | 17 | C++ | coberto | PRJ-002 `hackathon/height_checker.cpp` |
@@ -37,19 +37,19 @@ Atualizado com PRJ-001 a PRJ-009.
 | 29 | PostgreSQL | coberto | PRJ-004 Postgres local com `CREATE POLICY` |
 | 30 | NoSQL DBs | coberto | PRJ-005 armazenamento local de casos com esquema flexivel |
 | 31 | APIs Design | coberto | OpenAPI do FastAPI e contrato Salesforce |
-| 32 | GraphQL | parcial | seletor de campos no PRJ-006; sem servidor GraphQL |
+| 32 | GraphQL | coberto | PRJ-010 schema Strawberry com filtro de papel |
 | 33 | Data Engineering Skills | coberto | PRJ-006 ingestao, harmonizacao e perfil |
 | 34 | Data Modeling | coberto | perfil unificado e visao do agente |
 | 35 | Data Pipelines | coberto | PRJ-005 log de eventos, consumidor idempotente e DLQ |
 | 36 | Data Warehouses | coberto | DuckDB local no PRJ-006; Snowflake nao usado |
-| 37 | Spark | aberto | P5 |
-| 38 | Airflow | parcial | orquestrador local em sequencia; Airflow nao instalado |
+| 37 | Spark | coberto | PRJ-010 PySpark local |
+| 38 | Airflow | coberto | PRJ-010 DAG importavel; scheduler web nao subiu |
 | 39 | AI Engineering Skills | parcial | retriever e orquestrador; sem LLM |
 | 40 | LLM Fundamentals | parcial | provedor falso; sem modelo real |
 | 41 | Prompt Engineering | coberto | PRJ-003-QT-004 e prompts do PRJ-002 |
 | 42 | Context Engineering | coberto | visao do agente montada a partir do perfil unificado |
 | 43 | RAGs | coberto | PRJ-001-QT-003 reusado na politica |
-| 44 | Vector DBs | aberto | P5 |
+| 44 | Vector DBs | coberto | PRJ-010 indice local com cosseno e filtro de papel |
 | 45 | Choosing Model Providers | parcial | adaptador fake/Bedrock; Bedrock nao chamado |
 | 46 | Prompt Management | coberto | PRJ-003-QT-004 |
 | 47 | AI Agents | coberto | PRJ-003 |
@@ -72,14 +72,14 @@ Atualizado com PRJ-001 a PRJ-009.
 | 64 | GCP | parcial | receita Terraform nao aplicada |
 | 65 | Azure | parcial | receita Terraform nao aplicada |
 | 66 | Terraform | parcial | arquivos em `providers/`; sem apply |
-| 67 | Containers | parcial | Dockerfile e Compose escritos; Docker nao executado aqui |
-| 68 | Docker | parcial | idem |
-| 69 | Kubernetes | parcial | chart Helm com probes; cluster nao executado |
+| 67 | Containers | coberto | imagem PRJ-010 construida e executada |
+| 68 | Docker | coberto | `docker build` e `docker run` do laboratorio |
+| 69 | Kubernetes | parcial | cluster kind Ready; Deployment ficou em ImagePullBackOff |
 | 70 | DevOps Skills | coberto | CI executa os testes de PRJ-001 a PRJ-009 |
 | 71 | Observability | coberto | PRJ-002-QT-004 |
 | 72 | Building Eval Pipelines | coberto | PRJ-001-QT-006, PRJ-002 evals |
-| 73 | Debugging Agent Logic | parcial | trace por turno; sem replay |
-| 74 | Inference Optimization | aberto | P6/P7 |
+| 73 | Debugging Agent Logic | coberto | PRJ-010 replay de trace |
+| 74 | Inference Optimization | coberto | PRJ-010 cache de resposta |
 | 75 | Security | coberto | sharing, RLS, PII e injection |
 | 76 | DevSecOps | coberto | varredura de segredo no CI do PRJ-008 |
 | 77 | API Security | coberto | JWT, 401/404 e chave de idempotencia |
@@ -91,7 +91,7 @@ Atualizado com PRJ-001 a PRJ-009.
 | 83 | Requirements Gathering | coberto | `discovery/requirements.md` |
 | 84 | Scoping & Sequencing | coberto | manifesto e recorte do P1 |
 | 85 | Scope, Speed, Quality | coberto | `docs/scope-tradeoffs.md` |
-| 86 | Business Acumen | parcial | baseline de atendimento declarado como premissa |
+| 86 | Business Acumen | coberto | PRJ-010 baseline com premissa declarada |
 | 87 | Enterprise Workflow | coberto | papeis, carteiras e alcada de sharing no PRJ-004 |
 | 88 | ROI & AI Impact | coberto | PRJ-007 `docs/roi.md` com premissas |
 | 89 | Stakeholder Management | coberto | roleplay do VP |
@@ -103,9 +103,9 @@ Atualizado com PRJ-001 a PRJ-009.
 
 ## Contagem
 
-- Cobertos: 65
-- Parciais: 16
-- Abertos: 13
+- Cobertos: 75
+- Parciais: 10
+- Abertos: 9
 - Total: 94
 
 Itens `parcial` nao entram na conta de cobertura completa. A sequencia P1-P8 do plano esta no repositorio como PRJ-002 a PRJ-009. Itens abertos ou parciais pedem execucao real (cluster, Spark, Airflow, modelo, org Salesforce) ou ferramenta ainda nao usada.

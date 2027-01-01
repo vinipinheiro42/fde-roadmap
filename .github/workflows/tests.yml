@@ -30,8 +30,12 @@ jobs:
         with:
           python-version: "3.12"
       - uses: dtolnay/rust-toolchain@stable
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
       - name: Install pytest
-        run: python3 -m pip install pytest fastmcp fastapi pyjwt 'psycopg[binary]' httpx duckdb
+        run: python3 -m pip install pytest fastmcp fastapi pyjwt 'psycopg[binary]' httpx duckdb pyspark apache-airflow strawberry-graphql
       - name: PRJ-001
         run: |
           (cd quick-tools/PRJ-001-QT-001-go-soap-rest-adapter && go test ./...)
@@ -118,3 +122,17 @@ jobs:
           (cd quick-tools/PRJ-009-QT-003-multi-client-config && python3 -m pytest -q)
           (cd quick-tools/PRJ-009-QT-004-engagement-pack && python3 -m pytest -q)
           (cd projects/PRJ-009-empresa-agentica && python3 -m pytest -q tests)
+      - name: PRJ-010
+        env:
+          AIRFLOW_HOME: /tmp/airflow-home
+        run: |
+          (cd quick-tools/PRJ-010-QT-001-spark-local && python3 -m pytest -q)
+          (cd quick-tools/PRJ-010-QT-002-airflow-dag && python3 -m pytest -q)
+          (cd quick-tools/PRJ-010-QT-003-graphql-server && python3 -m pytest -q)
+          (cd quick-tools/PRJ-010-QT-004-java-consumer && javac Consumer.java ConsumerTest.java && java ConsumerTest)
+          (cd quick-tools/PRJ-010-QT-005-local-vector-index && python3 -m pytest -q)
+          (cd quick-tools/PRJ-010-QT-006-trace-replay && python3 -m pytest -q)
+          (cd quick-tools/PRJ-010-QT-007-inference-cache && python3 -m pytest -q)
+          (cd quick-tools/PRJ-010-QT-008-business-baseline && python3 -m pytest -q)
+          docker build -t prj010-lab projects/PRJ-010-runtime-gaps/docker
+          docker run --rm prj010-lab | grep docker_ok
