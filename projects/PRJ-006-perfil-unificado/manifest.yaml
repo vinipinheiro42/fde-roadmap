@@ -1,0 +1,5 @@
+project:
+  id: PRJ-006
+  name: perfil-unificado
+  client: Serra Mercado
+  scenario: synthetic

@@ -31,7 +31,7 @@ jobs:
           python-version: "3.12"
       - uses: dtolnay/rust-toolchain@stable
       - name: Install pytest
-        run: python3 -m pip install pytest fastmcp fastapi pyjwt 'psycopg[binary]' httpx
+        run: python3 -m pip install pytest fastmcp fastapi pyjwt 'psycopg[binary]' httpx duckdb
       - name: PRJ-001
         run: |
           (cd quick-tools/PRJ-001-QT-001-go-soap-rest-adapter && go test ./...)
@@ -82,3 +82,13 @@ jobs:
           (cd quick-tools/PRJ-005-QT-003-bayes-priority && python3 -m pytest -q)
           (cd quick-tools/PRJ-005-QT-004-local-case-store && python3 -m pytest -q)
           (cd projects/PRJ-005-fraude-eventos-assincronos && python3 -m pytest -q tests)
+      - name: PRJ-006
+        run: |
+          (cd quick-tools/PRJ-006-QT-001-ingest-harmonize && python3 -m pytest -q)
+          (cd quick-tools/PRJ-006-QT-002-identity-resolution && python3 -m pytest -q)
+          (cd quick-tools/PRJ-006-QT-003-unified-profile && python3 -m pytest -q)
+          (cd quick-tools/PRJ-006-QT-004-access-filtered-retriever && python3 -m pytest -q)
+          (cd quick-tools/PRJ-006-QT-005-pipeline-orchestrator && python3 -m pytest -q)
+          (cd quick-tools/PRJ-006-QT-006-warehouse-adapter && python3 -m pytest -q)
+          (cd quick-tools/PRJ-006-QT-007-graphql-profile && python3 -m pytest -q)
+          (cd projects/PRJ-006-perfil-unificado && python3 -m pytest -q tests)
