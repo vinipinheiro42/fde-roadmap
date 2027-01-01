@@ -127,3 +127,4 @@ Checks novos, fora da conta dos 94. `coberto` aqui significa que o laboratorio e
 | L2-09 | Deploy local em kind | coberto | deployment `prj039-case` Ready; resposta `prj-039` |
 | L2-10 | OpenTelemetry | coberto | spans `legacy.soap` e `case.lookup` em memoria |
 | L2-11 | Fila isolada por tenant | coberto | PRJ-040 aceita o mesmo id em tenants diferentes e recusa a duplicata no mesmo tenant |
+| L2-12 | Gate de evals antes do deploy | coberto | PRJ-041 bloqueia o deploy quando um eval falha |
