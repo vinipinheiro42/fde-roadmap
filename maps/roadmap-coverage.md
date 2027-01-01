@@ -2,7 +2,7 @@
 
 Lista dos 94 itens rastreaveis (topicos + subtopicos). `coberto` significa que o repositorio tem artefato e teste ou documento executavel. `parcial` significa recorte incompleto. `aberto` ainda nao foi trabalhado neste ciclo.
 
-Atualizado com PRJ-001 a PRJ-012.
+Atualizado com PRJ-001 a PRJ-014.
 
 | # | Item | Status | Evidencia |
 | --- | --- | --- | --- |
@@ -58,19 +58,19 @@ Atualizado com PRJ-001 a PRJ-012.
 | 50 | Memory & State | coberto | sessao com identidade e historico |
 | 51 | MCP | coberto | PRJ-003-QT-001 |
 | 52 | Multi-Agents | coberto | PRJ-009 A2A local entre atendimento e cobranca |
-| 53 | AI-Assisted Coding Tools | aberto | nao documentado como entrega |
-| 54 | Claude Code | aberto | |
-| 55 | Codex | aberto | |
-| 56 | Gemini | aberto | |
-| 57 | Grok Build | aberto | |
-| 58 | OpenClaw | aberto | |
-| 59 | OpenCode | aberto | |
+| 53 | AI-Assisted Coding Tools | coberto | OpenCode respondeu a um pedido; outras CLIs sem sessao |
+| 54 | Claude Code | parcial | CLI 2.1.358 instalada; sem login |
+| 55 | Codex | parcial | CLI 0.180.0 instalada; sem sessao autenticada |
+| 56 | Gemini | parcial | CLI 0.74.1 instalada; sem chave |
+| 57 | Grok Build | coberto | este ciclo editou o repositorio e rodou testes nesta sessao |
+| 58 | OpenClaw | parcial | CLI instalada; nenhum modelo configurado |
+| 59 | OpenCode | coberto | `opencode run` respondeu `ok` com modelo gratuito |
 | 60 | Integration Engineering | coberto | SOAP, SQL, documentos |
 | 61 | Working with Legacy Systems | coberto | simulador SOAP + adapter |
-| 62 | Cloud Platforms | parcial | receitas PRJ-001 nao aplicadas |
-| 63 | AWS | parcial | receita Terraform nao aplicada |
-| 64 | GCP | parcial | receita Terraform nao aplicada |
-| 65 | Azure | parcial | receita Terraform nao aplicada |
+| 62 | Cloud Platforms | coberto | LocalStack, fake GCS e Azurite; nao sao contas reais |
+| 63 | AWS | coberto | LocalStack: bucket, objeto e fila SQS |
+| 64 | GCP | coberto | fake-gcs-server: bucket `fde-lab` |
+| 65 | Azure | coberto | Azurite: container e blob `hello.txt` |
 | 66 | Terraform | coberto | apply local em PRJ-012; nuvens nao aplicadas |
 | 67 | Containers | coberto | imagem PRJ-010 construida e executada |
 | 68 | Docker | coberto | `docker build` e `docker run` do laboratorio |
@@ -103,9 +103,9 @@ Atualizado com PRJ-001 a PRJ-012.
 
 ## Contagem
 
-- Cobertos: 83
+- Cobertos: 90
 - Parciais: 4
-- Abertos: 7
+- Abertos: 0
 - Total: 94
 
 Itens `parcial` nao entram na conta de cobertura completa. A sequencia P1-P8 do plano esta no repositorio como PRJ-002 a PRJ-009. Itens abertos ou parciais pedem execucao real (cluster, Spark, Airflow, modelo, org Salesforce) ou ferramenta ainda nao usada.
