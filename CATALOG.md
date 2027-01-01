@@ -106,6 +106,7 @@
 | `PRJ-038` | Projeto | [Experimento A/B](projects/PRJ-038-experimento-ab/README.md) | Python + NumPyro | FDDS · CUPED · Bayes | PRJ-038 | — |
 | `PRJ-039` | Projeto | [Caso FDE integrado](projects/PRJ-039-caso-fde-integrado/README.md) | Python + FastMCP + kind + OTel | Legado · streaming · MCP · evals | PRJ-039 | — |
 | `PRJ-040` | Projeto | [Entrada multi-tenant](projects/PRJ-040-intake-multitenant/README.md) | Python | Multi-tenant · filas | PRJ-040 | — |
+| `PRJ-041` | Projeto | [Gate de evals](projects/PRJ-041-gate-evals/README.md) | Python | Evals · deploy | PRJ-041 | — |
 
 ## Mapas
 
