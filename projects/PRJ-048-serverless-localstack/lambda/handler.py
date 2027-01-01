@@ -20,6 +20,6 @@ def handler(event, context):
     existing = table.get_item(Key={"idempotency_key": key}).get("Item")
     if existing:
         return {"statusCode": 200, "body": json.dumps({"replayed": True, "idempotency_key": key})}
-    table.put_item(Item={"idempotency_key": key, "case_id": body.get("case_id", "")})
+    table.put_item(Item={"idempotency_key": key, "case_id": body.get("case_id", ""), "note": body.get("note", "")})
     client("sqs").send_message(QueueUrl=os.environ["QUEUE_URL"], MessageBody=json.dumps(body))
     return {"statusCode": 200, "body": json.dumps({"replayed": False, "idempotency_key": key})}

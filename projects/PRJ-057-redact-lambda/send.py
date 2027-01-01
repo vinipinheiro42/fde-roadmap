@@ -33,7 +33,7 @@ def main() -> None:
         raise SystemExit(body)
     table = boto3.resource("dynamodb", endpoint_url="http://127.0.0.1:4566", region_name="us-east-1").Table("idempotency_keys")
     item = table.get_item(Key={"idempotency_key": key}).get("Item")
-    if not item or item.get("case_id") != "DSP-R":
+    if not item or item.get("case_id") != "DSP-R" or "[cartao]" not in item.get("note", "") or "4111" in item.get("note", ""):
         raise SystemExit(item)
     print("redact_lambda_ok")
 

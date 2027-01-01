@@ -117,7 +117,7 @@
 | `PRJ-051` | Projeto | [Redator HTTP](projects/PRJ-051-rust-http/README.md) | Python + Rust | HTTP local | PRJ-051 | — |
 | `PRJ-055` | Projeto | [Evento redigido](projects/PRJ-055-redact-kafka/README.md) | Rust + Redpanda | PII · Kafka | PRJ-055 | — |
 | `PRJ-056` | Projeto | [Consumo redigido](projects/PRJ-056-consumers-redacted/README.md) | .NET + Java | Kafka · PII | PRJ-056 | — |
-| `PRJ-057` | Projeto | [Caso redigido na Lambda](projects/PRJ-057-redact-lambda/README.md) | Rust + Lambda | PII · LocalStack | PRJ-057 | emulador AWS |
+| `PRJ-057` | Projeto | [Caso redigido na Lambda](projects/PRJ-057-redact-lambda/README.md) | Rust + Lambda | PII · LocalStack · nota | PRJ-057 | emulador AWS |
 | `PRJ-044` | Projeto | [Go React RLS](projects/PRJ-044-go-react-rls/README.md) | Go + React + Postgres | SSE · RLS · Helm · kind | PRJ-044 | — |
 | `PRJ-045` | Projeto | [Churn e uplift](projects/PRJ-045-churn-uplift/README.md) | Python + scikit-learn | FDDS · T-Learner · drift | PRJ-045 | — |
 
