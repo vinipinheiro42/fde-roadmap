@@ -1,0 +1,5 @@
+project:
+  id: PRJ-013
+  name: portal-fullstack
+  wave: N1
+  scenario: synthetic
