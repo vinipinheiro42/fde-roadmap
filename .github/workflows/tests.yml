@@ -180,3 +180,7 @@ jobs:
         run: |
           cd projects/PRJ-018-edge-offline
           PYTHONPATH=. python3 -m pytest -q
+      - name: PRJ-019
+        run: |
+          cd projects/PRJ-019-plataforma-empresarial
+          PYTHONPATH=. python3 -m pytest -q
