@@ -2,7 +2,7 @@
 
 Lista dos 94 itens rastreaveis (topicos + subtopicos). `coberto` significa que o repositorio tem artefato e teste ou documento executavel. `parcial` significa recorte incompleto. `aberto` ainda nao foi trabalhado neste ciclo.
 
-Atualizado com PRJ-001 a PRJ-008.
+Atualizado com PRJ-001 a PRJ-009.
 
 | # | Item | Status | Evidencia |
 | --- | --- | --- | --- |
@@ -15,7 +15,7 @@ Atualizado com PRJ-001 a PRJ-008.
 | 7 | Introduction | coberto | PRJ-002 `docs/fde-role.md` |
 | 8 | From X to FDE | coberto | PRJ-002 `docs/fde-role.md` |
 | 9 | Roles & Responsibilities | parcial | auditoria e evals feitas; deploy de nuvem nao |
-| 10 | FDE Tiers | aberto | previsto no P8 |
+| 10 | FDE Tiers | coberto | PRJ-009 `tiers.md` |
 | 11 | Learn a Language | coberto | Python, Go, Rust, C++ no hackathon |
 | 12 | Python | coberto | quick-tools e orquestrador |
 | 13 | JavaScript / TypeScript | aberto | P6/P8 |
@@ -57,7 +57,7 @@ Atualizado com PRJ-001 a PRJ-008.
 | 49 | Tools & Functions | coberto | FastMCP tools |
 | 50 | Memory & State | coberto | sessao com identidade e historico |
 | 51 | MCP | coberto | PRJ-003-QT-001 |
-| 52 | Multi-Agents | aberto | P8 |
+| 52 | Multi-Agents | coberto | PRJ-009 A2A local entre atendimento e cobranca |
 | 53 | AI-Assisted Coding Tools | aberto | nao documentado como entrega |
 | 54 | Claude Code | aberto | |
 | 55 | Codex | aberto | |
@@ -75,7 +75,7 @@ Atualizado com PRJ-001 a PRJ-008.
 | 67 | Containers | parcial | Dockerfile e Compose escritos; Docker nao executado aqui |
 | 68 | Docker | parcial | idem |
 | 69 | Kubernetes | parcial | chart Helm com probes; cluster nao executado |
-| 70 | DevOps Skills | parcial | testes locais; CI adicionado neste ciclo |
+| 70 | DevOps Skills | coberto | CI executa os testes de PRJ-001 a PRJ-009 |
 | 71 | Observability | coberto | PRJ-002-QT-004 |
 | 72 | Building Eval Pipelines | coberto | PRJ-001-QT-006, PRJ-002 evals |
 | 73 | Debugging Agent Logic | parcial | trace por turno; sem replay |
@@ -84,7 +84,7 @@ Atualizado com PRJ-001 a PRJ-008.
 | 76 | DevSecOps | coberto | varredura de segredo no CI do PRJ-008 |
 | 77 | API Security | coberto | JWT, 401/404 e chave de idempotencia |
 | 78 | Authentication | coberto | JWT HS256 e verificacao de cliente |
-| 79 | AI Governance | parcial | aprovacao humana e trilha; sem criterio de liberacao |
+| 79 | AI Governance | coberto | aprovacao humana, trilha e gate de expansao do PRJ-007 |
 | 80 | Data Privacy & Compliance | coberto | redacao em log; RLS de acesso |
 | 81 | MLOps | coberto | regressao de eval, modo sombra e gate de expansao |
 | 82 | Discovery & Scoping | coberto | PRJ-002 `discovery/` |
@@ -97,15 +97,15 @@ Atualizado com PRJ-001 a PRJ-008.
 | 89 | Stakeholder Management | coberto | roleplay do VP |
 | 90 | Product Feedback Loop | coberto | PRJ-007 `docs/feedback.md` |
 | 91 | Time-to-Value | coberto | primeira consulta no laboratorio |
-| 92 | Communication | aberto | |
+| 92 | Communication | coberto | PRJ-009 `docs/communication.md` |
 | 93 | Technical Writing | coberto | READMEs, runbook, postmortem |
 | 94 | Executive Reporting | coberto | `executive-report.md` |
 
 ## Contagem
 
-- Cobertos: 60
-- Parciais: 18
-- Abertos: 16
+- Cobertos: 65
+- Parciais: 16
+- Abertos: 13
 - Total: 94
 
-Itens `parcial` nao entram na conta de cobertura completa. O ciclo seguinte e o P8 (`empresa-agentica-capstone`).
+Itens `parcial` nao entram na conta de cobertura completa. A sequencia P1-P8 do plano esta no repositorio como PRJ-002 a PRJ-009. Itens abertos ou parciais pedem execucao real (cluster, Spark, Airflow, modelo, org Salesforce) ou ferramenta ainda nao usada.

@@ -1,0 +1,5 @@
+project:
+  id: PRJ-009
+  name: empresa-agentica
+  client: Grupo Aurora
+  scenario: synthetic

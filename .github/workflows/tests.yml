@@ -111,3 +111,10 @@ jobs:
           (cd quick-tools/PRJ-008-QT-004-failover && python3 -m pytest -q)
           (cd quick-tools/PRJ-008-QT-005-ci-secret-scan && python3 -m pytest -q)
           python3 quick-tools/PRJ-008-QT-005-ci-secret-scan/scan_cli.py
+      - name: PRJ-009
+        run: |
+          (cd quick-tools/PRJ-009-QT-001-a2a-local && python3 -m pytest -q)
+          (cd quick-tools/PRJ-009-QT-002-agent-registry && python3 -m pytest -q)
+          (cd quick-tools/PRJ-009-QT-003-multi-client-config && python3 -m pytest -q)
+          (cd quick-tools/PRJ-009-QT-004-engagement-pack && python3 -m pytest -q)
+          (cd projects/PRJ-009-empresa-agentica && python3 -m pytest -q tests)

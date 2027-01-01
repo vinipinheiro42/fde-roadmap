@@ -65,6 +65,11 @@
 | `PRJ-008-QT-003` | Quick-tool | [Testes de isolamento](quick-tools/PRJ-008-QT-003-isolation-tests/README.md) | Python 3 | Security | PRJ-008 | — |
 | `PRJ-008-QT-004` | Quick-tool | [Failover e recuperacao](quick-tools/PRJ-008-QT-004-failover/README.md) | Python 3 | Day 2 | PRJ-008 | — |
 | `PRJ-008-QT-005` | Quick-tool | [Varredura de segredo](quick-tools/PRJ-008-QT-005-ci-secret-scan/README.md) | Python 3 | DevSecOps | PRJ-008 | — |
+| `PRJ-009` | Projeto | [Empresa agentica capstone](projects/PRJ-009-empresa-agentica/README.md) | Python | Multi-Agents · A2A | PRJ-009 | — |
+| `PRJ-009-QT-001` | Quick-tool | [A2A local](quick-tools/PRJ-009-QT-001-a2a-local/README.md) | Python 3 | Multi-Agents | PRJ-009 | — |
+| `PRJ-009-QT-002` | Quick-tool | [Registro de agentes](quick-tools/PRJ-009-QT-002-agent-registry/README.md) | Python 3 | MCP · A2A | PRJ-009 | — |
+| `PRJ-009-QT-003` | Quick-tool | [Configuracao multi-cliente](quick-tools/PRJ-009-QT-003-multi-client-config/README.md) | YAML | Productized Consulting | PRJ-009 | — |
+| `PRJ-009-QT-004` | Quick-tool | [Pacote de engajamento](quick-tools/PRJ-009-QT-004-engagement-pack/README.md) | Markdown | FDE Tiers · handoff | PRJ-009 | — |
 
 ## Mapas
 
