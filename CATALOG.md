@@ -137,3 +137,5 @@ A ordem de estudo e de revisao esta em [`maps/README.md`](maps/README.md).
 | [`maps/fde-asis-tobe-lastmile.excalidraw`](maps/fde-asis-tobe-lastmile.excalidraw) | AS-IS → Last-Mile → Deploy (VPC do cliente × plataforma) → TO-BE |
 | [`maps/roadmap-coverage.md`](maps/roadmap-coverage.md) | 94 itens do roadmap e a secao de nivel 2 |
 | [`maps/README.md`](maps/README.md) | Trilha de estudo e ordem de revisao dos PRs |
+| [`maps/roadmap-fdds.md`](maps/roadmap-fdds.md) | Checklist FDDS com baseline e cobertura |
+| [`maps/roadmap-fdds-coverage.md`](maps/roadmap-fdds-coverage.md) | 96 itens FDDS e o status de cobertura |
