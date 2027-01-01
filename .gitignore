@@ -44,3 +44,6 @@ projects/PRJ-048-serverless-localstack/terraform/.terraform/
 projects/PRJ-048-serverless-localstack/terraform/intake.zip
 projects/PRJ-048-serverless-localstack/terraform/terraform.tfstate
 projects/PRJ-048-serverless-localstack/terraform/terraform.tfstate.backup
+projects/PRJ-050-dbt-duckdb/target/
+projects/PRJ-050-dbt-duckdb/logs/
+projects/PRJ-050-dbt-duckdb/dbt_packages/

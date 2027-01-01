@@ -292,6 +292,13 @@ jobs:
           cd projects/PRJ-049-rust-pii
           cargo test
           cargo run --release | grep rust_pii_ok
+      - name: PRJ-050
+        run: |
+          python3 -m pip install dbt-duckdb
+          cd projects/PRJ-050-dbt-duckdb
+          dbt seed --profiles-dir .
+          dbt run --profiles-dir .
+          dbt test --profiles-dir .
       - name: PRJ-027
         run: python3 projects/PRJ-027-dynamodb-lab/run_lab.py | grep dynamodb_lab_ok
       - name: PRJ-015-QT-002

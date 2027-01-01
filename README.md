@@ -107,7 +107,8 @@ fde-roadmap/
     ├── PRJ-045-churn-uplift/
     ├── PRJ-047-kafka-dotnet-java/
     ├── PRJ-048-serverless-localstack/
-    └── PRJ-049-rust-pii/
+    ├── PRJ-049-rust-pii/
+    └── PRJ-050-dbt-duckdb/
 ```
 
 ## Convenção de IDs
@@ -213,6 +214,7 @@ Abra os arquivos em [excalidraw.com](https://excalidraw.com).
 - [`PRJ-047`](projects/PRJ-047-kafka-dotnet-java/README.md): ASP.NET e Spring Boot no mesmo topico Redpanda.
 - [`PRJ-048`](projects/PRJ-048-serverless-localstack/README.md): Lambda, API Gateway, SQS e DLQ no LocalStack.
 - [`PRJ-049`](projects/PRJ-049-rust-pii/README.md): redator de cartao em Rust com benchmark.
+- [`PRJ-050`](projects/PRJ-050-dbt-duckdb/README.md): dbt com DuckDB no lugar de Snowflake.
 
 Cobertura dos 94 itens: [`maps/roadmap-coverage.md`](maps/roadmap-coverage.md).
 
