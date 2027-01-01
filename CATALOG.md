@@ -104,6 +104,7 @@
 | `PRJ-036` | Projeto | [A2A HTTP local](projects/PRJ-036-a2a-http/README.md) | Python HTTP | Multiagente A2A | PRJ-036 | — |
 | `PRJ-037` | Projeto | [Bind local](projects/PRJ-037-bind-local/README.md) | Python HTTP | On-prem · VPC local | PRJ-037 | — |
 | `PRJ-038` | Projeto | [Experimento A/B](projects/PRJ-038-experimento-ab/README.md) | Python + NumPyro | FDDS · CUPED · Bayes | PRJ-038 | — |
+| `PRJ-039` | Projeto | [Caso FDE integrado](projects/PRJ-039-caso-fde-integrado/README.md) | Python + FastMCP + kind + OTel | Legado · streaming · MCP · evals | PRJ-039 | — |
 
 ## Mapas
 

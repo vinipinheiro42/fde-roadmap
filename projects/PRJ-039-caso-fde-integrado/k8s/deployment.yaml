@@ -1,0 +1,31 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: prj039-case
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: prj039-case
+  template:
+    metadata:
+      labels:
+        app: prj039-case
+    spec:
+      containers:
+        - name: app
+          image: prj039-case:latest
+          imagePullPolicy: Never
+          ports:
+            - containerPort: 8080
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: prj039-case
+spec:
+  selector:
+    app: prj039-case
+  ports:
+    - port: 8080
+      targetPort: 8080
