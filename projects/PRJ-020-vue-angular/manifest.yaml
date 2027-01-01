@@ -1,0 +1,4 @@
+project:
+  id: PRJ-020
+  name: vue-angular
+  scenario: synthetic

@@ -32,3 +32,7 @@ obj/
 .terraform/
 projects/PRJ-012-lab-runtime/terraform/applied.txt
 projects/PRJ-016-conectores/java/postgresql.jar
+projects/PRJ-020-vue-angular/node_modules/
+projects/PRJ-020-vue-angular/dist/
+projects/PRJ-020-vue-angular/package.json
+projects/PRJ-020-vue-angular/package-lock.json
