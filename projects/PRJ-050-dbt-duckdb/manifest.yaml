@@ -1,0 +1,4 @@
+project:
+  id: PRJ-050
+  name: dbt-duckdb
+  scenario: synthetic

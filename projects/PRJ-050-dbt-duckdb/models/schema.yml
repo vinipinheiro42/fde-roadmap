@@ -1,0 +1,12 @@
+version: 2
+models:
+  - name: stg_disputes
+    columns:
+      - name: event_id
+        tests: [unique, not_null]
+      - name: amount
+        tests: [not_null]
+  - name: mart_disputes
+    columns:
+      - name: status
+        tests: [unique, not_null]
