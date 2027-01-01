@@ -33,8 +33,8 @@ Baseline:
 
 Cobertura no `fde-roadmap`:
 
-- coberto: 83
-- parcial: 9
+- coberto: 84
+- parcial: 8
 - aberto: 4
 
 A contagem acima inclui o PRJ-065. O levantamento inicial era 33, 25 e 38.
@@ -64,7 +64,7 @@ A base de ciência de dados é forte; o que falta é o formato embarcado com cli
   - FDDS pesa em SQL, estatística, experimentos, métricas e comunicação de impacto; FDE pesa em integração, deploy e operação.
 - **3. Trabalho embarcado no cliente**: baseline: **Revisar** (Stakeholders internos no Santander; cliente externo pouco comprovado.): cobertura: **coberto** (PRJ-004 `docs/embedded-journal.md`.)
   - Participar da rotina do cliente, dos dados e das reuniões onde a decisão acontece.
-- **4. Reformular o problema**: baseline: **Revisar** (Fin/Intercom lista como diferencial saber reformular a pergunta recebida.): cobertura: **parcial** (PRJ-002 `discovery/delta.md` identifica a lacuna entre o produto e a necessidade do cliente.)
+- **4. Reformular o problema**: baseline: **Revisar** (Fin/Intercom lista como diferencial saber reformular a pergunta recebida.): cobertura: **coberto** (PRJ-072 `docs/roles.md` troca "qual modelo usar" pela pergunta do default 0.180)
   - Perceber quando a pergunta recebida não é a certa e propor outra.
 
 ### Discovery e escopo: baseline: **Revisar**
