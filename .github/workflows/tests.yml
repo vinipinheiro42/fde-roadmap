@@ -202,3 +202,7 @@ jobs:
         run: |
           cd projects/PRJ-024-serverless-local
           python3 -m pytest -q
+      - name: PRJ-025 quick-tools
+        run: |
+          (cd quick-tools/PRJ-015-QT-001-voice-intent && python3 -m pytest -q)
+          (cd quick-tools/PRJ-018-QT-001-offline-queue && python3 -m pytest -q)
