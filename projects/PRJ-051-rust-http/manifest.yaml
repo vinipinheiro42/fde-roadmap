@@ -1,0 +1,4 @@
+project:
+  id: PRJ-051
+  name: rust-http
+  scenario: synthetic

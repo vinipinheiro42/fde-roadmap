@@ -108,7 +108,8 @@ fde-roadmap/
     ├── PRJ-047-kafka-dotnet-java/
     ├── PRJ-048-serverless-localstack/
     ├── PRJ-049-rust-pii/
-    └── PRJ-050-dbt-duckdb/
+    ├── PRJ-050-dbt-duckdb/
+    └── PRJ-051-rust-http/
 ```
 
 ## Convenção de IDs
@@ -215,6 +216,7 @@ Abra os arquivos em [excalidraw.com](https://excalidraw.com).
 - [`PRJ-048`](projects/PRJ-048-serverless-localstack/README.md): Lambda, API Gateway, SQS e DLQ no LocalStack.
 - [`PRJ-049`](projects/PRJ-049-rust-pii/README.md): redator de cartao em Rust com benchmark.
 - [`PRJ-050`](projects/PRJ-050-dbt-duckdb/README.md): dbt com DuckDB no lugar de Snowflake.
+- [`PRJ-051`](projects/PRJ-051-rust-http/README.md): redator Rust exposto em HTTP local.
 
 Cobertura dos 94 itens: [`maps/roadmap-coverage.md`](maps/roadmap-coverage.md).
 

@@ -8,14 +8,17 @@ fn redact(input: &str) -> String {
         if chars[i].is_ascii_digit() {
             let start = i;
             let mut digits = 0;
+            let mut last_digit = i;
             while i < chars.len() && (chars[i].is_ascii_digit() || chars[i] == ' ' || chars[i] == '-') {
                 if chars[i].is_ascii_digit() {
                     digits += 1;
+                    last_digit = i;
                 }
                 i += 1;
             }
             if digits >= 13 && digits <= 19 {
                 out.push_str("[cartao]");
+                out.extend(chars[last_digit + 1..i].iter());
             } else {
                 out.extend(chars[start..i].iter());
             }
@@ -28,6 +31,13 @@ fn redact(input: &str) -> String {
 }
 
 fn main() {
+    let mut args = std::env::args();
+    if args.nth(1).as_deref() == Some("--stdin") {
+        let mut input = String::new();
+        std::io::Read::read_to_string(&mut std::io::stdin(), &mut input).expect("stdin");
+        print!("{}", redact(&input));
+        return;
+    }
     let sample = "cliente cartao 4111 1111 1111 1111 pedido 42";
     let redacted = redact(sample);
     if redacted.contains("4111") || !redacted.contains("[cartao]") {
@@ -56,5 +66,6 @@ mod tests {
         let text = redact("cartao 4111 1111 1111 1111 pedido 42");
         assert!(!text.contains("4111"));
         assert!(text.contains("pedido 42"));
+        assert!(text.contains("[cartao] pedido"));
     }
 }
