@@ -90,7 +90,8 @@ fde-roadmap/
     ├── PRJ-018-edge-offline/
     ├── PRJ-019-plataforma-empresarial/
     ├── PRJ-020-vue-angular/
-    └── PRJ-021-openclaw-lab/
+    ├── PRJ-021-openclaw-lab/
+    └── PRJ-023-microsservicos/
 ```
 
 ## Convenção de IDs
@@ -178,6 +179,7 @@ Abra os arquivos em [excalidraw.com](https://excalidraw.com).
 - [`PRJ-019`](projects/PRJ-019-plataforma-empresarial/README.md): plataforma N6 com tenant, cota e trilha.
 - [`PRJ-020`](projects/PRJ-020-vue-angular/README.md): Vue e Angular renderizando a mesma lista.
 - [`PRJ-021`](projects/PRJ-021-openclaw-lab/README.md): OpenClaw com modelo local Qwen.
+- [`PRJ-023`](projects/PRJ-023-microsservicos/README.md): gateway local entre atendimento e cobranca.
 
 Cobertura dos 94 itens: [`maps/roadmap-coverage.md`](maps/roadmap-coverage.md).
 
