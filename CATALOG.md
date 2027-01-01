@@ -59,6 +59,12 @@
 | `PRJ-007-QT-005` | Quick-tool | [Chart Helm](quick-tools/PRJ-007-QT-005-helm-chart/README.md) | Helm | Kubernetes parcial | PRJ-007 | — |
 | `PRJ-007-QT-006` | Quick-tool | [Analise de experimento](quick-tools/PRJ-007-QT-006-experiment-analysis/README.md) | Python 3 | ROI | PRJ-007 | — |
 | `PRJ-007-QT-007` | Quick-tool | [Roleplay e relatorio](quick-tools/PRJ-007-QT-007-roleplay-exec-kit/README.md) | Markdown | Executive Reporting | PRJ-007 | — |
+| `PRJ-008` | Projeto | [Plataforma multi-tenant](projects/PRJ-008-plataforma-multitenant/README.md) | Python | Security · Day 2 | PRJ-008 | — |
+| `PRJ-008-QT-001` | Quick-tool | [Contexto de tenant](quick-tools/PRJ-008-QT-001-tenant-context/README.md) | Python 3 | Security | PRJ-008 | — |
+| `PRJ-008-QT-002` | Quick-tool | [Cota por tenant](quick-tools/PRJ-008-QT-002-tenant-quota/README.md) | Python 3 | Security | PRJ-008 | — |
+| `PRJ-008-QT-003` | Quick-tool | [Testes de isolamento](quick-tools/PRJ-008-QT-003-isolation-tests/README.md) | Python 3 | Security | PRJ-008 | — |
+| `PRJ-008-QT-004` | Quick-tool | [Failover e recuperacao](quick-tools/PRJ-008-QT-004-failover/README.md) | Python 3 | Day 2 | PRJ-008 | — |
+| `PRJ-008-QT-005` | Quick-tool | [Varredura de segredo](quick-tools/PRJ-008-QT-005-ci-secret-scan/README.md) | Python 3 | DevSecOps | PRJ-008 | — |
 
 ## Mapas
 

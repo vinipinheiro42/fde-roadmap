@@ -1,0 +1,5 @@
+project:
+  id: PRJ-008
+  name: plataforma-multitenant
+  client: Provedor Aurora Multi
+  scenario: synthetic

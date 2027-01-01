@@ -53,7 +53,12 @@ fde-roadmap/
 │   ├── PRJ-007-QT-004-agent-dashboard/
 │   ├── PRJ-007-QT-005-helm-chart/
 │   ├── PRJ-007-QT-006-experiment-analysis/
-│   └── PRJ-007-QT-007-roleplay-exec-kit/
+│   ├── PRJ-007-QT-007-roleplay-exec-kit/
+│   ├── PRJ-008-QT-001-tenant-context/
+│   ├── PRJ-008-QT-002-tenant-quota/
+│   ├── PRJ-008-QT-003-isolation-tests/
+│   ├── PRJ-008-QT-004-failover/
+│   └── PRJ-008-QT-005-ci-secret-scan/
 ├── providers/                  # Receitas de infra/deploy/rede por provedor
 │   ├── aws/PRJ-001-QT-001-PRV-AWS/
 │   ├── gcp/PRJ-001-QT-001-PRV-GCP/
@@ -67,7 +72,8 @@ fde-roadmap/
     ├── PRJ-004-sharing-visibility-crm/
     ├── PRJ-005-fraude-eventos-assincronos/
     ├── PRJ-006-perfil-unificado/
-    └── PRJ-007-llmops-rollout/
+    ├── PRJ-007-llmops-rollout/
+    └── PRJ-008-plataforma-multitenant/
 ```
 
 ## Convenção de IDs
@@ -141,6 +147,7 @@ Abra os arquivos em [excalidraw.com](https://excalidraw.com).
 - [`PRJ-005`](projects/PRJ-005-fraude-eventos-assincronos/README.md): eventos duplicados, escore bayesiano e dossie com aprovacao.
 - [`PRJ-006`](projects/PRJ-006-perfil-unificado/README.md): perfil unificado simulado, DuckDB e filtro de acesso.
 - [`PRJ-007`](projects/PRJ-007-llmops-rollout/README.md): piloto em modo sombra, painel e gate de expansao.
+- [`PRJ-008`](projects/PRJ-008-plataforma-multitenant/README.md): isolamento por tenant, cota, failover e varredura de segredo.
 
 Cobertura dos 94 itens: [`maps/roadmap-coverage.md`](maps/roadmap-coverage.md).
 
