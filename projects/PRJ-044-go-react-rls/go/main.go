@@ -47,6 +47,16 @@ func casesFor(tenant string) ([]Case, error) {
 }
 
 func main() {
+	http.HandleFunc("/cases", func(w http.ResponseWriter, r *http.Request) {
+		tenant := r.URL.Query().Get("tenant")
+		items, err := casesFor(tenant)
+		if err != nil {
+			http.Error(w, err.Error(), 500)
+			return
+		}
+		w.Header().Set("Content-Type", "application/json")
+		json.NewEncoder(w).Encode(items)
+	})
 	http.HandleFunc("/events", func(w http.ResponseWriter, r *http.Request) {
 		tenant := r.URL.Query().Get("tenant")
 		items, err := casesFor(tenant)

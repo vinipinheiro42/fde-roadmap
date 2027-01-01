@@ -161,3 +161,4 @@ Checks novos, fora da conta dos 94. `coberto` aqui significa que o laboratorio e
 | L2-43 | dbt rejeita digitos de cartao | coberto | o teste `no_card_digits` passou nas notas exportadas |
 | L2-44 | Whisper medium local | coberto | tres frases sinteticas transcritas com faster-whisper medium |
 | L2-45 | Eval de WER | coberto | WER medio tiny 0.950; medium 0.233 nesta execucao |
+| L2-46 | Next.js com Keycloak local | coberto | token de `banco` devolveu so `DSP-B1`; sem token a API respondeu 401 |

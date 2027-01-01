@@ -55,3 +55,5 @@ projects/PRJ-059-dbt-redacted/seeds/redacted_notes.csv
 projects/PRJ-059-dbt-redacted/target/
 projects/PRJ-059-dbt-redacted/logs/
 projects/PRJ-059-dbt-redacted/.user.yml
+projects/PRJ-062-next-keycloak/web/node_modules/
+projects/PRJ-062-next-keycloak/web/.next/
