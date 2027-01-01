@@ -214,3 +214,7 @@ jobs:
           python3 projects/PRJ-026-sqs-lab/run_lab.py | grep sqs_lab_ok
       - name: PRJ-027
         run: python3 projects/PRJ-027-dynamodb-lab/run_lab.py | grep dynamodb_lab_ok
+      - name: PRJ-015-QT-002
+        run: |
+          node quick-tools/PRJ-015-QT-002-voice-intent-polyglot/node/intent.test.js
+          (cd quick-tools/PRJ-015-QT-002-voice-intent-polyglot/go && go run .)
