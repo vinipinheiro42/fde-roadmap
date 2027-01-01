@@ -155,3 +155,4 @@ Checks novos, fora da conta dos 94. `coberto` aqui significa que o laboratorio e
 | L2-37 | Totais do mart dbt | coberto | aberta 2 casos e 25; em_analise 1 caso e 20 |
 | L2-38 | Evento redigido no Kafka | coberto | `dispute-redacted` voltou com `[cartao]` e sem os digitos |
 | L2-39 | .NET e Java leem o evento redigido | coberto | os dois imprimiram a confirmacao sem os digitos do cartao |
+| L2-40 | Caso redigido na Lambda | coberto | a chave nova ficou no DynamoDB do LocalStack |

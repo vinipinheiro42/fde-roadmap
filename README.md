@@ -111,7 +111,8 @@ fde-roadmap/
     ├── PRJ-050-dbt-duckdb/
     ├── PRJ-051-rust-http/
     ├── PRJ-055-redact-kafka/
-    └── PRJ-056-consumers-redacted/
+    ├── PRJ-056-consumers-redacted/
+    └── PRJ-057-redact-lambda/
 ```
 
 ## Convenção de IDs
@@ -221,6 +222,7 @@ Abra os arquivos em [excalidraw.com](https://excalidraw.com).
 - [`PRJ-051`](projects/PRJ-051-rust-http/README.md): redator Rust exposto em HTTP local.
 - [`PRJ-055`](projects/PRJ-055-redact-kafka/README.md): evento com cartao redigido no Redpanda.
 - [`PRJ-056`](projects/PRJ-056-consumers-redacted/README.md): .NET e Java leem o evento redigido.
+- [`PRJ-057`](projects/PRJ-057-redact-lambda/README.md): caso redigido gravado pela Lambda do LocalStack.
 
 Cobertura dos 94 itens: [`maps/roadmap-coverage.md`](maps/roadmap-coverage.md).
 

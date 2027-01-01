@@ -1,0 +1,4 @@
+project:
+  id: PRJ-057
+  name: redact-lambda
+  scenario: synthetic
