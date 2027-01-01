@@ -36,3 +36,7 @@ projects/PRJ-020-vue-angular/node_modules/
 projects/PRJ-020-vue-angular/dist/
 projects/PRJ-020-vue-angular/package.json
 projects/PRJ-020-vue-angular/package-lock.json
+projects/PRJ-044-go-react-rls/terraform/applied.txt
+projects/PRJ-044-go-react-rls/terraform/.terraform/
+projects/PRJ-044-go-react-rls/terraform/.terraform.lock.hcl
+projects/PRJ-044-go-react-rls/web/node_modules/

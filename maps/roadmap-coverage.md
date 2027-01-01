@@ -133,3 +133,6 @@ Checks novos, fora da conta dos 94. `coberto` aqui significa que o laboratorio e
 | L2-15 | Evals de trajetoria | coberto | tres trajetorias esperadas passaram |
 | L2-16 | RAG hibrido | coberto | BM25 e vetor bag-of-words com rerank |
 | L2-17 | Groundedness e FastMCP | coberto | tool `search_policy` devolve trecho coberto pelas fontes |
+| L2-18 | Go com RLS e SSE | coberto | `banco-lab` recebeu so `DSP-B1` no evento SSE |
+| L2-19 | React TS | coberto | o componente renderizou o caso do tenant |
+| L2-20 | Helm, kind e Terraform local | coberto | release `prj044` deployed; Terraform gravou `applied.txt` |

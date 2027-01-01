@@ -1,0 +1,4 @@
+project:
+  id: PRJ-044
+  name: go-react-rls
+  scenario: synthetic

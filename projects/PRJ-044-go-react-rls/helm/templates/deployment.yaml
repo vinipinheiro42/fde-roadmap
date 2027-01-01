@@ -1,0 +1,20 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: prj044-api
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: prj044-api
+  template:
+    metadata:
+      labels:
+        app: prj044-api
+    spec:
+      containers:
+        - name: api
+          image: {{ .Values.image }}
+          imagePullPolicy: Never
+          ports:
+            - containerPort: 8094

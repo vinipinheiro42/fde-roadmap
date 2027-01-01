@@ -102,7 +102,8 @@ fde-roadmap/
     ├── PRJ-040-intake-multitenant/
     ├── PRJ-041-gate-evals/
     ├── PRJ-042-a2a-supervisor/
-    └── PRJ-043-rag-hibrido/
+    ├── PRJ-043-rag-hibrido/
+    └── PRJ-044-go-react-rls/
 ```
 
 ## Convenção de IDs
@@ -203,6 +204,7 @@ Abra os arquivos em [excalidraw.com](https://excalidraw.com).
 - [`PRJ-041`](projects/PRJ-041-gate-evals/README.md): gate que bloqueia o deploy se um eval falhar.
 - [`PRJ-042`](projects/PRJ-042-a2a-supervisor/README.md): supervisor A2A com subagentes, aprovacao humana e evals de trajetoria.
 - [`PRJ-043`](projects/PRJ-043-rag-hibrido/README.md): RAG hibrido com FastMCP e eval de groundedness.
+- [`PRJ-044`](projects/PRJ-044-go-react-rls/README.md): Go com RLS e SSE, React, Helm no kind e Terraform local.
 
 Cobertura dos 94 itens: [`maps/roadmap-coverage.md`](maps/roadmap-coverage.md).
 
