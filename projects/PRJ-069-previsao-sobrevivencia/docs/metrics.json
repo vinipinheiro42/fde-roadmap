@@ -1,0 +1,13 @@
+{
+  "model_mae": 0.993,
+  "naive_mae": 1.259,
+  "raw_p90_coverage": 0.769,
+  "calibrated_p90_coverage": 0.904,
+  "scale": 1.5,
+  "quantile_p50": 46.848,
+  "quantile_p90": 49.089,
+  "capacity": 48.0,
+  "decision": "aumentar capacidade",
+  "km_month_6": 0.797,
+  "npv": 80.64
+}

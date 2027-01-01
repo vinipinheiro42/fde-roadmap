@@ -33,9 +33,9 @@ Baseline:
 
 Cobertura no `fde-roadmap`:
 
-- coberto: 62
-- parcial: 21
-- aberto: 13
+- coberto: 67
+- parcial: 17
+- aberto: 12
 
 A contagem acima inclui o PRJ-065. O levantamento inicial era 33, 25 e 38.
 
@@ -175,8 +175,8 @@ A base de ciência de dados é forte; o que falta é o formato embarcado com cli
 - **67. Calibração de probabilidades**: baseline: **Domina** (CalibratedClassifierCV no 3DS.): cobertura: **coberto** (PRJ-045: tabela previsto versus observado no grupo de controle.)
 - **68. Threshold por custo e política de decisão**: baseline: **Domina** (Otimizador de metas P(Hit) x P(Redeem) no programa de recompensas.): cobertura: **coberto** (PRJ-068: threshold 0.05 com custo de falso negativo 8)
 - **69. Explicabilidade com SHAP e reason codes**: baseline: **Domina** (SHAP TreeExplainer no programa de recompensas.): cobertura: **coberto** (PRJ-068: SHAP medio absoluto; atrasos 0.0753)
-- **70. Sobrevivência, churn e NPV**: baseline: **Domina** (Simulações de sobrevivência e churn com NPV P10/P50/P90 na campanha de IOF.): cobertura: **parcial** (PRJ-045 modela retenção binária, sem tempo até o evento nem NPV.)
-- **71. Regressão quantílica**: baseline: **Domina** (QuantileRegressor P50/P75 no programa de recompensas.): cobertura: **parcial** (PRJ-063 usa quantis dos resíduos, não regressão quantílica.)
+- **70. Sobrevivência, churn e NPV**: baseline: **Domina** (Simulações de sobrevivência e churn com NPV P10/P50/P90 na campanha de IOF.): cobertura: **coberto** (PRJ-069: Kaplan-Meier no mes 6 igual a 0.797 e NPV 80.64)
+- **71. Regressão quantílica**: baseline: **Domina** (QuantileRegressor P50/P75 no programa de recompensas.): cobertura: **coberto** (PRJ-069: QuantileRegressor P50 46.848 e P90 49.089)
 - **72. Modelo ajustado por cliente**: baseline: **Revisar** (Modelos por cliente aparecem em Empirical Security e 6sense.): cobertura: **aberto**
 
 ## 7. Previsão e séries temporais
@@ -185,9 +185,9 @@ A base de ciência de dados é forte; o que falta é o formato embarcado com cli
 
 - **73. Backtest temporal**: baseline: **Revisar** (Validação temporal usada em classificação; previsão como entrega própria a praticar.): cobertura: **coberto** (PRJ-063: MAE médio 1.066 em 4 folds, branch `cursor/prj-063-serie-temporal-bfd8`.)
 - **74. Intervalos de previsão P50 e P90**: baseline: **Domina** (Quantis P50/P75 e simulações P10/P50/P90.): cobertura: **coberto** (PRJ-063: último ponto P50 46.753 e P90 48.433.)
-- **75. Cobertura e calibração do intervalo**: baseline: **Revisar** | cobertura: **parcial** (PRJ-063 registra cobertura P90 de 0.765, abaixo de 0.90, sem corrigir.)
-- **76. Sazonalidade, tendência e baseline ingênuo**: baseline: **Revisar** | cobertura: **parcial** (A série sintética do PRJ-063 tem sazonalidade semanal; não há comparação com baseline ingênuo.)
-- **77. Previsão ligada a uma decisão de negócio**: baseline: **Revisar** | cobertura: **aberto**
+- **75. Cobertura e calibração do intervalo**: baseline: **Revisar** | cobertura: **coberto** (PRJ-069: cobertura P90 passou de 0.769 para 0.904 depois da escala 1.5)
+- **76. Sazonalidade, tendência e baseline ingênuo**: baseline: **Revisar** | cobertura: **coberto** (PRJ-069: MAE Ridge 0.993 contra baseline ingenuo 1.259)
+- **77. Previsão ligada a uma decisão de negócio**: baseline: **Revisar** | cobertura: **coberto** (PRJ-069: P90 49.089 acima da capacidade 48; decisao aumentar capacidade)
 
 ## 8. Modelos e IA em produção no cliente
 
