@@ -236,4 +236,6 @@ Cobertura dos 94 itens: [`maps/roadmap-coverage.md`](maps/roadmap-coverage.md).
 
 Trilha de estudo e ordem de revisao: [`maps/README.md`](maps/README.md).
 
+Roadmap FDDS: [`maps/roadmap-fdds.md`](maps/roadmap-fdds.md). Cobertura: [`maps/roadmap-fdds-coverage.md`](maps/roadmap-fdds-coverage.md).
+
 Veja o índice completo em [`CATALOG.md`](CATALOG.md).
