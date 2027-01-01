@@ -1,0 +1,48 @@
+{
+  "n_per_arm_planned": 670,
+  "n": 1340,
+  "strata_diff": {
+    "0": 0.043859649122807015,
+    "1": 0.021341463414634165
+  },
+  "primary": {
+    "control": 0.18358208955223881,
+    "treatment": 0.21641791044776118,
+    "diff": 0.032835820895522366,
+    "z": 1.5024855029474198,
+    "p_value": 0.13297176916319772
+  },
+  "guardrail_fraud": {
+    "control": 0.023880597014925373,
+    "treatment": 0.041791044776119404,
+    "diff": 0.01791044776119403,
+    "z": 1.8395212376698413,
+    "p_value": 0.06583855711752999
+  },
+  "guardrail_ok": true,
+  "bootstrap_95": {
+    "low": -0.007462686567164201,
+    "high": 0.07462686567164178,
+    "draws": 2000
+  },
+  "sequential": {
+    "looks": [
+      {
+        "share": 0.5,
+        "p_value": 0.22502047373912443,
+        "uncorrected_stop": false
+      },
+      {
+        "share": 1.0,
+        "p_value": 0.13297176916319772,
+        "uncorrected_stop": false
+      }
+    ],
+    "bonferroni_alpha": 0.025,
+    "decision_look": "final"
+  },
+  "bayes": {
+    "p_lift_positive": 0.93425,
+    "lift_mean": 0.032624597220547
+  }
+}

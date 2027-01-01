@@ -22,9 +22,9 @@ Os status `coberto` do levantamento foram conferidos contra os arquivos do repos
 | 14 | Código que outras pessoas conseguem rodar | coberto | O CI do repositório executa os testes dos projetos. |
 | 15 | Git e versionamento de análise | coberto | Histórico do repositório. |
 | 16 | Estatística aplicada e distribuições | parcial | PRJ-038 estima o lift, mas não há material de fundamentos estatísticos. |
-| 17 | Testes de hipótese | aberto | Nenhum teste de hipótese formal nos projetos FDDS. |
-| 18 | Intervalos de confiança e bootstrap | aberto | PRJ-038 traz IC 90% bayesiano, não bootstrap frequentista. |
-| 19 | Tamanho de amostra, poder e efeito mínimo detectável | aberto |  |
+| 17 | Testes de hipótese | coberto |  PRJ-065: teste Z de duas proporcoes, p-valor 0.133 |
+| 18 | Intervalos de confiança e bootstrap | coberto |  PRJ-065: bootstrap IC 95% de -0.0075 a 0.0746 |
+| 19 | Tamanho de amostra, poder e efeito mínimo detectável | coberto |  PRJ-065: 670 por braco para detectar 0.16 contra 0.22 |
 | 20 | Métodos bayesianos | coberto | PRJ-038 estima a posterior do lift com NumPyro NUTS; PRJ-005-QT-003 usa escore Beta-Binomial; PRJ-007-QT-006 compara leitura Beta simples. |
 | 21 | Visualização de resultados | aberto | Não há gráficos nos projetos FDDS; as saídas são tabelas Markdown e JSON. |
 | 22 | Diagnóstico de qualidade de dados | parcial | Testes dbt de unicidade, não nulo e valores aceitos no PRJ-050 e `no_card_digits` no PRJ-059; sem relatório de completude, acurácia e pontualidade. |
@@ -41,13 +41,13 @@ Os status `coberto` do levantamento foram conferidos contra os arquivos do repos
 | 33 | Privacidade e tratamento seguro dos dados do cliente | coberto | Redação de PII no PRJ-049, PRJ-055 e PRJ-059; RLS no PRJ-004 e PRJ-044. |
 | 34 | AWS para dados e ML | parcial | LocalStack no PRJ-048 e PRJ-057; não é conta real. |
 | 35 | Desenho de teste A/B | coberto | PRJ-038 gera 800 usuários sintéticos com tratamento sorteado, branch `cursor/prj-038-experimento-ab-bfd8`. |
-| 36 | Amostragem e estratificação | aberto |  |
+| 36 | Amostragem e estratificação | coberto |  PRJ-065: tratamento sorteado dentro de dois estratos |
 | 37 | Unidade de randomização e interferência | aberto |  |
-| 38 | Métrica principal, métricas secundárias e métricas de guarda | parcial | PRJ-038 usa uma métrica contínua única. |
-| 39 | Duração do teste, peeking e parada | aberto |  |
-| 40 | Análise frequentista do experimento | parcial | PRJ-007-QT-006 calcula diferença de proporções sem teste ou intervalo; PRJ-038 reporta diferença bruta. |
+| 38 | Métrica principal, métricas secundárias e métricas de guarda | coberto |  PRJ-065: conversao como metrica principal e fraude como guarda |
+| 39 | Duração do teste, peeking e parada | coberto |  PRJ-065: duas leituras; decisao so na final com Bonferroni 0.025 |
+| 40 | Análise frequentista do experimento | coberto |  PRJ-065: diferenca 0.0328 com teste Z |
 | 41 | CUPED e redução de variância | coberto | PRJ-038: variância caiu de 143.064 para 71.562. |
-| 42 | Bootstrap no experimento | aberto |  |
+| 42 | Bootstrap no experimento | coberto |  PRJ-065: bootstrap com 2000 reamostragens |
 | 43 | Análise bayesiana do experimento | coberto | PRJ-038: P(lift > 0 |
 | 44 | Testes multivariados | aberto |  |
 | 45 | Maturação de safra e censura à direita | aberto |  |

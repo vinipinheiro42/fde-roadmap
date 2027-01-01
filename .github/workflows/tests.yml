@@ -340,6 +340,11 @@ jobs:
           cd projects/PRJ-063-serie-temporal
           python3 -m pytest -q
           PYTHONPATH=src python3 src/forecast.py | grep mae_mean
+      - name: PRJ-065
+        run: |
+          cd projects/PRJ-065-experimento-completo
+          python3 -m pytest -q
+          PYTHONPATH=src python3 src/experiment.py | grep n_per_arm_planned
       - name: PRJ-027
         run: python3 projects/PRJ-027-dynamodb-lab/run_lab.py | grep dynamodb_lab_ok
       - name: PRJ-015-QT-002
