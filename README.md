@@ -88,7 +88,8 @@ fde-roadmap/
     ├── PRJ-016-conectores/
     ├── PRJ-017-streaming/
     ├── PRJ-018-edge-offline/
-    └── PRJ-019-plataforma-empresarial/
+    ├── PRJ-019-plataforma-empresarial/
+    └── PRJ-020-vue-angular/
 ```
 
 ## Convenção de IDs
@@ -174,6 +175,7 @@ Abra os arquivos em [excalidraw.com](https://excalidraw.com).
 - [`PRJ-017`](projects/PRJ-017-streaming/README.md): streaming N4 com Redpanda e DuckDB no lugar de Snowflake.
 - [`PRJ-018`](projects/PRJ-018-edge-offline/README.md): fila local para posto offline.
 - [`PRJ-019`](projects/PRJ-019-plataforma-empresarial/README.md): plataforma N6 com tenant, cota e trilha.
+- [`PRJ-020`](projects/PRJ-020-vue-angular/README.md): Vue e Angular renderizando a mesma lista.
 
 Cobertura dos 94 itens: [`maps/roadmap-coverage.md`](maps/roadmap-coverage.md).
 
