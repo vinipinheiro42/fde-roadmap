@@ -88,6 +88,7 @@
 | `PRJ-013` | Projeto | [Portal full stack N1](projects/PRJ-013-portal-fullstack/README.md) | TypeScript + React + Vue + Node | Frontend | PRJ-013 | — |
 | `PRJ-014` | Projeto | [Labs locais](projects/PRJ-014-local-labs/README.md) | OpenCode + emuladores | Cloud · coding tools | PRJ-014 | LocalStack, fake GCS, Azurite |
 | `PRJ-015` | Projeto | [Agente de voz N2](projects/PRJ-015-agente-voz/README.md) | Python + espeak + Whisper tiny | Voz · atendimento | PRJ-015 | — |
+| `PRJ-016` | Projeto | [Conectores N3](projects/PRJ-016-conectores/README.md) | Java 21 + .NET 8 + Postgres | Conectores · idempotencia | PRJ-016 | — |
 
 ## Mapas
 

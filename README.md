@@ -84,7 +84,8 @@ fde-roadmap/
     ├── PRJ-012-lab-runtime/
     ├── PRJ-013-portal-fullstack/
     ├── PRJ-014-local-labs/
-    └── PRJ-015-agente-voz/
+    ├── PRJ-015-agente-voz/
+    └── PRJ-016-conectores/
 ```
 
 ## Convenção de IDs
@@ -166,6 +167,7 @@ Abra os arquivos em [excalidraw.com](https://excalidraw.com).
 - [`PRJ-013`](projects/PRJ-013-portal-fullstack/README.md): portal N1 com Node, React e Vue.
 - [`PRJ-014`](projects/PRJ-014-local-labs/README.md): OpenCode e emuladores de AWS, GCP e Azure.
 - [`PRJ-015`](projects/PRJ-015-agente-voz/README.md): agente de voz N2 com STT local e transcricao imperfeita.
+- [`PRJ-016`](projects/PRJ-016-conectores/README.md): conectores Java e .NET no Postgres local.
 
 Cobertura dos 94 itens: [`maps/roadmap-coverage.md`](maps/roadmap-coverage.md).
 

@@ -31,3 +31,4 @@ obj/
 *.tfstate.*
 .terraform/
 projects/PRJ-012-lab-runtime/terraform/applied.txt
+projects/PRJ-016-conectores/java/postgresql.jar
