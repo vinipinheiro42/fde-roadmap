@@ -33,9 +33,11 @@ Baseline:
 
 Cobertura no `fde-roadmap`:
 
-- coberto: 33
-- parcial: 25
-- aberto: 38
+- coberto: 41
+- parcial: 23
+- aberto: 32
+
+A contagem acima inclui o PRJ-065. O levantamento inicial era 33, 25 e 38.
 
 ## O que as vagas de FDDS pedem
 
@@ -88,9 +90,9 @@ A base de ciência de dados é forte; o que falta é o formato embarcado com cli
 ### Estatística: baseline: **Domina**
 
 - **16. Estatística aplicada e distribuições**: baseline: **Domina** (Testes de hipótese na campanha de IOF; MBA USP/ESALQ.): cobertura: **parcial** (PRJ-038 estima o lift, mas não há material de fundamentos estatísticos.)
-- **17. Testes de hipótese**: baseline: **Domina** (Teste t, Mann-Whitney e teste Z na campanha de IOF.): cobertura: **aberto** (Nenhum teste de hipótese formal nos projetos FDDS.)
-- **18. Intervalos de confiança e bootstrap**: baseline: **Domina** (Bootstrap com IC 95% no teste A/B do 3DS.): cobertura: **aberto** (PRJ-038 traz IC 90% bayesiano, não bootstrap frequentista.)
-- **19. Tamanho de amostra, poder e efeito mínimo detectável**: baseline: **Revisar** (Desenho do 3DS feito; cálculo de poder a revisar como tema próprio.): cobertura: **aberto**
+- **17. Testes de hipótese**: baseline: **Domina** (Teste t, Mann-Whitney e teste Z na campanha de IOF.): cobertura: **coberto** (PRJ-065: teste Z de duas proporcoes, p-valor 0.133)
+- **18. Intervalos de confiança e bootstrap**: baseline: **Domina** (Bootstrap com IC 95% no teste A/B do 3DS.): cobertura: **coberto** (PRJ-065: bootstrap IC 95% de -0.0075 a 0.0746)
+- **19. Tamanho de amostra, poder e efeito mínimo detectável**: baseline: **Revisar** (Desenho do 3DS feito; cálculo de poder a revisar como tema próprio.): cobertura: **coberto** (PRJ-065: 670 por braco para detectar 0.16 contra 0.22)
 - **20. Métodos bayesianos**: baseline: **Aprender do zero** (Lacuna declarada: sem uso em produção.): cobertura: **coberto** (PRJ-038 estima a posterior do lift com NumPyro NUTS; PRJ-005-QT-003 usa escore Beta-Binomial; PRJ-007-QT-006 compara leitura Beta simples.)
 - **21. Visualização de resultados**: baseline: **Revisar** (Dashboards entregues; visualização estatística para decisão a praticar.): cobertura: **aberto** (Não há gráficos nos projetos FDDS; as saídas são tabelas Markdown e JSON.)
 
@@ -120,16 +122,16 @@ A base de ciência de dados é forte; o que falta é o formato embarcado com cli
 ### Desenho: baseline: **Domina**
 
 - **35. Desenho de teste A/B**: baseline: **Domina** (Teste A/B do 3DS: cerca de 8% menos uso de 3DS, sem aumento de fraude.): cobertura: **coberto** (PRJ-038 gera 800 usuários sintéticos com tratamento sorteado, branch `cursor/prj-038-experimento-ab-bfd8`.)
-- **36. Amostragem e estratificação**: baseline: **Domina** (Amostragem estratificada no 3DS.): cobertura: **aberto**
+- **36. Amostragem e estratificação**: baseline: **Domina** (Amostragem estratificada no 3DS.): cobertura: **coberto** (PRJ-065: tratamento sorteado dentro de dois estratos)
 - **37. Unidade de randomização e interferência**: baseline: **Revisar** | cobertura: **aberto**
-- **38. Métrica principal, métricas secundárias e métricas de guarda**: baseline: **Domina** (Fraude como métrica de segurança no 3DS.): cobertura: **parcial** (PRJ-038 usa uma métrica contínua única.)
-- **39. Duração do teste, peeking e parada**: baseline: **Revisar** | cobertura: **aberto**
+- **38. Métrica principal, métricas secundárias e métricas de guarda**: baseline: **Domina** (Fraude como métrica de segurança no 3DS.): cobertura: **coberto** (PRJ-065: conversao como metrica principal e fraude como guarda)
+- **39. Duração do teste, peeking e parada**: baseline: **Revisar** | cobertura: **coberto** (PRJ-065: duas leituras; decisao so na final com Bonferroni 0.025)
 
 ### Análise: baseline: **Domina**
 
-- **40. Análise frequentista do experimento**: baseline: **Domina** | cobertura: **parcial** (PRJ-007-QT-006 calcula diferença de proporções sem teste ou intervalo; PRJ-038 reporta diferença bruta.)
+- **40. Análise frequentista do experimento**: baseline: **Domina** | cobertura: **coberto** (PRJ-065: diferenca 0.0328 com teste Z)
 - **41. CUPED e redução de variância**: baseline: **Domina** (CUPED no 3DS.): cobertura: **coberto** (PRJ-038: variância caiu de 143.064 para 71.562.)
-- **42. Bootstrap no experimento**: baseline: **Domina** (Bootstrap com IC 95% no 3DS.): cobertura: **aberto**
+- **42. Bootstrap no experimento**: baseline: **Domina** (Bootstrap com IC 95% no 3DS.): cobertura: **coberto** (PRJ-065: bootstrap com 2000 reamostragens)
 - **43. Análise bayesiana do experimento**: baseline: **Aprender do zero** (Lacuna declarada; o plano de estudo prevê um A/B bayesiano.): cobertura: **coberto** (PRJ-038: P(lift > 0) = 1.0, IC 90% de 3.331 a 5.345.)
 - **44. Testes multivariados**: baseline: **Revisar** (Hightouch cita A/B e multivariados como diferencial.): cobertura: **aberto**
 - **45. Maturação de safra e censura à direita**: baseline: **Domina** (Maturação D+30/60/90 sem censura à direita no 3DS.): cobertura: **aberto**
