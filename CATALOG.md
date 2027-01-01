@@ -124,6 +124,7 @@
 | `PRJ-063` | Projeto | [Serie temporal](projects/PRJ-063-serie-temporal/README.md) | Python + scikit-learn | FDDS · backtest · P50/P90 | PRJ-063 | — |
 | `PRJ-065` | Projeto | [Experimento completo](projects/PRJ-065-experimento-completo/README.md) | Python | FDDS · poder · bootstrap | PRJ-065 | — |
 | `PRJ-066` | Projeto | [Uplift comparavel](projects/PRJ-066-uplift-comparavel/README.md) | Python + scikit-learn | FDDS · Qini · politica | PRJ-066 | — |
+| `PRJ-067` | Projeto | [Causal observacional](projects/PRJ-067-causal-observacional/README.md) | Python + scikit-learn | FDDS · PSM · DiD | PRJ-067 | — |
 | `PRJ-044` | Projeto | [Go React RLS](projects/PRJ-044-go-react-rls/README.md) | Go + React + Postgres | SSE · RLS · Helm · kind | PRJ-044 | — |
 | `PRJ-045` | Projeto | [Churn e uplift](projects/PRJ-045-churn-uplift/README.md) | Python + scikit-learn | FDDS · T-Learner · drift | PRJ-045 | — |
 

@@ -1,0 +1,29 @@
+{
+  "naive": 3.042,
+  "psm": {
+    "att": 1.968,
+    "pairs": 282
+  },
+  "did": {
+    "effect": 1.923
+  },
+  "synthetic_control": {
+    "effect": 1.55,
+    "pre_gap": 0.0
+  },
+  "holdout": {
+    "before_after": 2.577,
+    "holdout_diff": 2.234
+  },
+  "small_sample": {
+    "n": 24,
+    "naive": 2.837,
+    "reliable": false,
+    "reason": "menos de 30 linhas"
+  },
+  "cohorts": {
+    "high_x": 2.257,
+    "low_x": 2.426
+  },
+  "true_effect_observational": 2.0
+}
