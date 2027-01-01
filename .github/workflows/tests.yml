@@ -75,3 +75,10 @@ jobs:
           (cd quick-tools/PRJ-004-QT-004-idempotency-key && python3 -m pytest -q)
           (cd quick-tools/PRJ-004-QT-005-layered-integration && python3 -m pytest -q)
           (cd projects/PRJ-004-sharing-visibility-crm && python3 -m pytest -q tests)
+      - name: PRJ-005
+        run: |
+          (cd quick-tools/PRJ-005-QT-001-idempotent-event-log && python3 -m pytest -q)
+          (cd quick-tools/PRJ-005-QT-002-async-worker && python3 -m pytest -q)
+          (cd quick-tools/PRJ-005-QT-003-bayes-priority && python3 -m pytest -q)
+          (cd quick-tools/PRJ-005-QT-004-local-case-store && python3 -m pytest -q)
+          (cd projects/PRJ-005-fraude-eventos-assincronos && python3 -m pytest -q tests)

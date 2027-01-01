@@ -1,0 +1,5 @@
+project:
+  id: PRJ-005
+  name: fraude-eventos-assincronos
+  client: Aurora Pay
+  scenario: synthetic

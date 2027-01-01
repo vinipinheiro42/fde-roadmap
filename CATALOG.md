@@ -37,6 +37,12 @@
 | `PRJ-004-QT-004` | Quick-tool | [Chave de idempotencia](quick-tools/PRJ-004-QT-004-idempotency-key/README.md) | Python + Postgres | API Security | PRJ-004 | — |
 | `PRJ-004-QT-005` | Quick-tool | [Integracao em camadas](quick-tools/PRJ-004-QT-005-layered-integration/README.md) | FastAPI | APIs Design · Integration | PRJ-004 | [Salesforce](providers/salesforce/PRJ-004-QT-005-PRV-SF/README.md) |
 | `PRJ-004-QT-005-PRV-SF` | Provider | [Named Credential + External Service + Action](providers/salesforce/PRJ-004-QT-005-PRV-SF/README.md) | OpenAPI + YAML | Enterprise Software FDE | PRJ-004 | Salesforce |
+| `PRJ-005` | Projeto | [Fraude e eventos assincronos](projects/PRJ-005-fraude-eventos-assincronos/README.md) | Python | NoSQL · Pipelines · Day 2 | PRJ-005 | AWS (spec) |
+| `PRJ-005-QT-001` | Quick-tool | [Log de eventos idempotente](quick-tools/PRJ-005-QT-001-idempotent-event-log/README.md) | Python 3 | Data Pipelines | PRJ-005 | — |
+| `PRJ-005-QT-002` | Quick-tool | [Worker assincrono](quick-tools/PRJ-005-QT-002-async-worker/README.md) | Python 3 | APIs · retry · DLQ | PRJ-005 | — |
+| `PRJ-005-QT-003` | Quick-tool | [Escore bayesiano](quick-tools/PRJ-005-QT-003-bayes-priority/README.md) | Python 3 | MLOps parcial | PRJ-005 | — |
+| `PRJ-005-QT-004` | Quick-tool | [Armazenamento local de casos](quick-tools/PRJ-005-QT-004-local-case-store/README.md) | Python 3 | NoSQL | PRJ-005 | — |
+| `PRJ-005-QT-005-PRV-AWS` | Provider | [SQS, DLQ e DynamoDB](providers/aws/PRJ-005-QT-005-PRV-AWS/README.md) | Terraform | AWS | PRJ-005 | AWS |
 
 ## Mapas
 

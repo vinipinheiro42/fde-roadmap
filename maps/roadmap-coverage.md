@@ -2,7 +2,7 @@
 
 Lista dos 94 itens rastreaveis (topicos + subtopicos). `coberto` significa que o repositorio tem artefato e teste ou documento executavel. `parcial` significa recorte incompleto. `aberto` ainda nao foi trabalhado neste ciclo.
 
-Atualizado com PRJ-001 a PRJ-004.
+Atualizado com PRJ-001 a PRJ-005.
 
 | # | Item | Status | Evidencia |
 | --- | --- | --- | --- |
@@ -35,12 +35,12 @@ Atualizado com PRJ-001 a PRJ-004.
 | 27 | SQL | coberto | RLS, schema, `hackathon/sql_dates.sql` |
 | 28 | Node.js | aberto | P6 opcional |
 | 29 | PostgreSQL | coberto | PRJ-004 Postgres local com `CREATE POLICY` |
-| 30 | NoSQL DBs | aberto | P4/P7 |
+| 30 | NoSQL DBs | coberto | PRJ-005 armazenamento local de casos com esquema flexivel |
 | 31 | APIs Design | coberto | OpenAPI do FastAPI e contrato Salesforce |
 | 32 | GraphQL | aberto | P5 |
 | 33 | Data Engineering Skills | aberto | P5 |
 | 34 | Data Modeling | parcial | tabelas de contestacao; sem modelo unificado |
-| 35 | Data Pipelines | aberto | P4/P5 |
+| 35 | Data Pipelines | coberto | PRJ-005 log de eventos, consumidor idempotente e DLQ |
 | 36 | Data Warehouses | aberto | P5 |
 | 37 | Spark | aberto | P5 |
 | 38 | Airflow | aberto | P5 |
@@ -86,7 +86,7 @@ Atualizado com PRJ-001 a PRJ-004.
 | 78 | Authentication | coberto | JWT HS256 e verificacao de cliente |
 | 79 | AI Governance | parcial | aprovacao humana e trilha; sem criterio de liberacao |
 | 80 | Data Privacy & Compliance | coberto | redacao em log; RLS de acesso |
-| 81 | MLOps | aberto | P4/P6 |
+| 81 | MLOps | parcial | parametros versionados do escore; sem serving de modelo |
 | 82 | Discovery & Scoping | coberto | PRJ-002 `discovery/` |
 | 83 | Requirements Gathering | coberto | `discovery/requirements.md` |
 | 84 | Scoping & Sequencing | coberto | manifesto e recorte do P1 |
@@ -103,9 +103,9 @@ Atualizado com PRJ-001 a PRJ-004.
 
 ## Contagem
 
-- Cobertos: 42
-- Parciais: 19
-- Abertos: 33
+- Cobertos: 44
+- Parciais: 20
+- Abertos: 30
 - Total: 94
 
-Itens `parcial` nao entram na conta de cobertura completa. O ciclo seguinte e o P4 (`fraude-eventos-assincronos`).
+Itens `parcial` nao entram na conta de cobertura completa. O ciclo seguinte e o P5 (`data360-perfil-unificado`).
