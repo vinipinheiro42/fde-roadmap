@@ -241,6 +241,10 @@ jobs:
         run: |
           cd projects/PRJ-041-gate-evals
           PYTHONPATH=. python3 -m pytest -q
+      - name: PRJ-042
+        run: |
+          cd projects/PRJ-042-a2a-supervisor
+          PYTHONPATH=src python3 -m pytest -q
       - name: PRJ-027
         run: python3 projects/PRJ-027-dynamodb-lab/run_lab.py | grep dynamodb_lab_ok
       - name: PRJ-015-QT-002

@@ -128,3 +128,6 @@ Checks novos, fora da conta dos 94. `coberto` aqui significa que o laboratorio e
 | L2-10 | OpenTelemetry | coberto | spans `legacy.soap` e `case.lookup` em memoria |
 | L2-11 | Fila isolada por tenant | coberto | PRJ-040 aceita o mesmo id em tenants diferentes e recusa a duplicata no mesmo tenant |
 | L2-12 | Gate de evals antes do deploy | coberto | PRJ-041 bloqueia o deploy quando um eval falha |
+| L2-13 | Supervisor A2A com subagentes | coberto | PRJ-042 roteia status e cobranca |
+| L2-14 | Human-in-the-loop | coberto | cobranca so executa depois da aprovacao |
+| L2-15 | Evals de trajetoria | coberto | tres trajetorias esperadas passaram |
