@@ -153,3 +153,4 @@ Checks novos, fora da conta dos 94. `coberto` aqui significa que o laboratorio e
 | L2-35 | Status aceitos no dbt | coberto | `aberta` e `em_analise` passaram no teste accepted_values |
 | L2-36 | Contrato sem amount | coberto | `c3` sem amount ficou de fora nos dois consumidores |
 | L2-37 | Totais do mart dbt | coberto | aberta 2 casos e 25; em_analise 1 caso e 20 |
+| L2-38 | Evento redigido no Kafka | coberto | `dispute-redacted` voltou com `[cartao]` e sem os digitos |
