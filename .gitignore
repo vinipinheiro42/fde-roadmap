@@ -40,3 +40,7 @@ projects/PRJ-044-go-react-rls/terraform/applied.txt
 projects/PRJ-044-go-react-rls/terraform/.terraform/
 projects/PRJ-044-go-react-rls/terraform/.terraform.lock.hcl
 projects/PRJ-044-go-react-rls/web/node_modules/
+projects/PRJ-048-serverless-localstack/terraform/.terraform/
+projects/PRJ-048-serverless-localstack/terraform/intake.zip
+projects/PRJ-048-serverless-localstack/terraform/terraform.tfstate
+projects/PRJ-048-serverless-localstack/terraform/terraform.tfstate.backup
