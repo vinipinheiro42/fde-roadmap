@@ -1,0 +1,4 @@
+project:
+  id: PRJ-017
+  name: streaming
+  scenario: synthetic
