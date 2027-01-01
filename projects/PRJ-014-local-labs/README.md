@@ -2,7 +2,7 @@
 
 OpenCode respondeu a um pedido curto. LocalStack, fake GCS e Azurite criaram armazenamento de laboratorio.
 
-Claude Code, Codex, Gemini e OpenClaw ficaram instalados, sem sessao concluida. O README nao trata isso como uso.
+Claude Code, Codex e Gemini ficaram instalados, sem sessao concluida. OpenClaw concluiu um turno depois, no PRJ-021.
 
 ## Como rodar
 

@@ -2,7 +2,7 @@
 
 Lista dos 94 itens rastreaveis (topicos + subtopicos). `coberto` significa que o repositorio tem artefato e teste ou documento executavel. `parcial` significa recorte incompleto. `aberto` ainda nao foi trabalhado neste ciclo.
 
-Atualizado com PRJ-001 a PRJ-014.
+Atualizado com PRJ-001 a PRJ-021.
 
 | # | Item | Status | Evidencia |
 | --- | --- | --- | --- |
@@ -63,7 +63,7 @@ Atualizado com PRJ-001 a PRJ-014.
 | 55 | Codex | parcial | CLI 0.180.0 instalada; sem sessao autenticada |
 | 56 | Gemini | parcial | CLI 0.74.1 instalada; sem chave |
 | 57 | Grok Build | coberto | este ciclo editou o repositorio e rodou testes nesta sessao |
-| 58 | OpenClaw | parcial | CLI instalada; nenhum modelo configurado |
+| 58 | OpenClaw | coberto | turno local com Ollama e Qwen 0.5B; a resposta nao repetiu so `ok` |
 | 59 | OpenCode | coberto | `opencode run` respondeu `ok` com modelo gratuito |
 | 60 | Integration Engineering | coberto | SOAP, SQL, documentos |
 | 61 | Working with Legacy Systems | coberto | simulador SOAP + adapter |
@@ -103,8 +103,8 @@ Atualizado com PRJ-001 a PRJ-014.
 
 ## Contagem
 
-- Cobertos: 90
-- Parciais: 4
+- Cobertos: 91
+- Parciais: 3
 - Abertos: 0
 - Total: 94
 
