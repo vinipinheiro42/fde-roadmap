@@ -249,6 +249,7 @@ jobs:
         run: |
           cd projects/PRJ-043-rag-hibrido
           python3 -m pytest -q
+          PYTHONPATH=src python3 src/recall.py | grep neural_recall_at_1
       - name: PRJ-044
         run: |
           python3 - <<'PY'
