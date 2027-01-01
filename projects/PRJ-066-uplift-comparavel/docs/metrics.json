@@ -1,0 +1,90 @@
+{
+  "n": 800,
+  "models": {
+    "s_learner": {
+      "uplift_mean": 0.091,
+      "auuc": 28.056,
+      "qini": -1.785,
+      "top_decile_lift": 0.123,
+      "policy": {
+        "share_treated": 0.0,
+        "cost": 1.2,
+        "value": 10.0
+      }
+    },
+    "x_learner": {
+      "uplift_mean": 0.099,
+      "auuc": 169.16,
+      "qini": 139.318,
+      "top_decile_lift": 1.0,
+      "policy": {
+        "share_treated": 0.432,
+        "cost": 1.2,
+        "value": 10.0
+      }
+    },
+    "causal_forest": {
+      "uplift_mean": 0.098,
+      "auuc": 99.407,
+      "qini": 69.566,
+      "top_decile_lift": 0.623,
+      "policy": {
+        "share_treated": 0.495,
+        "cost": 1.2,
+        "value": 10.0
+      }
+    }
+  },
+  "deciles_s_learner": [
+    {
+      "decile": 1,
+      "lift": 0.123,
+      "n": 80
+    },
+    {
+      "decile": 2,
+      "lift": -0.076,
+      "n": 80
+    },
+    {
+      "decile": 3,
+      "lift": 0.126,
+      "n": 80
+    },
+    {
+      "decile": 4,
+      "lift": 0.1,
+      "n": 80
+    },
+    {
+      "decile": 5,
+      "lift": -0.087,
+      "n": 80
+    },
+    {
+      "decile": 6,
+      "lift": 0.293,
+      "n": 80
+    },
+    {
+      "decile": 7,
+      "lift": 0.141,
+      "n": 80
+    },
+    {
+      "decile": 8,
+      "lift": 0.028,
+      "n": 80
+    },
+    {
+      "decile": 9,
+      "lift": 0.178,
+      "n": 80
+    },
+    {
+      "decile": 10,
+      "lift": -0.025,
+      "n": 80
+    }
+  ]
+}
