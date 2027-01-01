@@ -75,14 +75,14 @@ Os status `coberto` do levantamento foram conferidos contra os arquivos do repos
 | 67 | Calibração de probabilidades | coberto | PRJ-045: tabela previsto versus observado no grupo de controle. |
 | 68 | Threshold por custo e política de decisão | coberto |  PRJ-068: threshold 0.05 com custo de falso negativo 8 |
 | 69 | Explicabilidade com SHAP e reason codes | coberto |  PRJ-068: SHAP medio absoluto; atrasos 0.0753 |
-| 70 | Sobrevivência, churn e NPV | parcial | PRJ-045 modela retenção binária, sem tempo até o evento nem NPV. |
-| 71 | Regressão quantílica | parcial | PRJ-063 usa quantis dos resíduos, não regressão quantílica. |
+| 70 | Sobrevivência, churn e NPV | coberto |  PRJ-069: Kaplan-Meier no mes 6 igual a 0.797 e NPV 80.64 |
+| 71 | Regressão quantílica | coberto |  PRJ-069: QuantileRegressor P50 46.848 e P90 49.089 |
 | 72 | Modelo ajustado por cliente | aberto |  |
 | 73 | Backtest temporal | coberto | PRJ-063: MAE médio 1.066 em 4 folds, branch `cursor/prj-063-serie-temporal-bfd8`. |
 | 74 | Intervalos de previsão P50 e P90 | coberto | PRJ-063: último ponto P50 46.753 e P90 48.433. |
-| 75 | Cobertura e calibração do intervalo | parcial | PRJ-063 registra cobertura P90 de 0.765, abaixo de 0.90, sem corrigir. |
-| 76 | Sazonalidade, tendência e baseline ingênuo | parcial | A série sintética do PRJ-063 tem sazonalidade semanal; não há comparação com baseline ingênuo. |
-| 77 | Previsão ligada a uma decisão de negócio | aberto |  |
+| 75 | Cobertura e calibração do intervalo | coberto |  PRJ-069: cobertura P90 passou de 0.769 para 0.904 depois da escala 1.5 |
+| 76 | Sazonalidade, tendência e baseline ingênuo | coberto |  PRJ-069: MAE Ridge 0.993 contra baseline ingenuo 1.259 |
+| 77 | Previsão ligada a uma decisão de negócio | coberto |  PRJ-069: P90 49.089 acima da capacidade 48; decisao aumentar capacidade |
 | 78 | Registro e versionamento de modelos | aberto | MLflow não aparece nos projetos. |
 | 79 | Champion e challenger, promoção e rollback | parcial | PRJ-007-QT-001 regressão de evals e gate de expansão; sem promoção de modelo. |
 | 80 | Monitoramento de drift | parcial | PRJ-045 alerta quando a média da feature muda mais de 0.3; sem PSI nem drift de conceito. |
