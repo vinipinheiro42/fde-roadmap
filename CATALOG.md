@@ -51,6 +51,14 @@
 | `PRJ-006-QT-005` | Quick-tool | [Orquestracao local](quick-tools/PRJ-006-QT-005-pipeline-orchestrator/README.md) | Python 3 | Data Pipelines | PRJ-006 | — |
 | `PRJ-006-QT-006` | Quick-tool | [Adaptador DuckDB](quick-tools/PRJ-006-QT-006-warehouse-adapter/README.md) | DuckDB | Data Warehouses | PRJ-006 | — |
 | `PRJ-006-QT-007` | Quick-tool | [Consulta de campos](quick-tools/PRJ-006-QT-007-graphql-profile/README.md) | Python 3 | GraphQL parcial | PRJ-006 | — |
+| `PRJ-007` | Projeto | [Rollout LLMOps de suporte](projects/PRJ-007-llmops-rollout/README.md) | Python + HTML + Node | LLMOps · frontend · stakeholder | PRJ-007 | — |
+| `PRJ-007-QT-001` | Quick-tool | [Evals com regressao](quick-tools/PRJ-007-QT-001-eval-regression/README.md) | Python 3 | Building Eval Pipelines | PRJ-007 | — |
+| `PRJ-007-QT-002` | Quick-tool | [Avaliador multi-turno](quick-tools/PRJ-007-QT-002-multiturn-eval/README.md) | Python 3 | Evals | PRJ-007 | — |
+| `PRJ-007-QT-003` | Quick-tool | [Modo sombra](quick-tools/PRJ-007-QT-003-shadow-mode/README.md) | Python 3 | LLMOps | PRJ-007 | — |
+| `PRJ-007-QT-004` | Quick-tool | [Painel do agente](quick-tools/PRJ-007-QT-004-agent-dashboard/README.md) | HTML/CSS/JS + Node | Frontend | PRJ-007 | — |
+| `PRJ-007-QT-005` | Quick-tool | [Chart Helm](quick-tools/PRJ-007-QT-005-helm-chart/README.md) | Helm | Kubernetes parcial | PRJ-007 | — |
+| `PRJ-007-QT-006` | Quick-tool | [Analise de experimento](quick-tools/PRJ-007-QT-006-experiment-analysis/README.md) | Python 3 | ROI | PRJ-007 | — |
+| `PRJ-007-QT-007` | Quick-tool | [Roleplay e relatorio](quick-tools/PRJ-007-QT-007-roleplay-exec-kit/README.md) | Markdown | Executive Reporting | PRJ-007 | — |
 
 ## Mapas
 

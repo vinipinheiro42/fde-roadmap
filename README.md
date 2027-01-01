@@ -46,7 +46,14 @@ fde-roadmap/
 │   ├── PRJ-006-QT-004-access-filtered-retriever/
 │   ├── PRJ-006-QT-005-pipeline-orchestrator/
 │   ├── PRJ-006-QT-006-warehouse-adapter/
-│   └── PRJ-006-QT-007-graphql-profile/
+│   ├── PRJ-006-QT-007-graphql-profile/
+│   ├── PRJ-007-QT-001-eval-regression/
+│   ├── PRJ-007-QT-002-multiturn-eval/
+│   ├── PRJ-007-QT-003-shadow-mode/
+│   ├── PRJ-007-QT-004-agent-dashboard/
+│   ├── PRJ-007-QT-005-helm-chart/
+│   ├── PRJ-007-QT-006-experiment-analysis/
+│   └── PRJ-007-QT-007-roleplay-exec-kit/
 ├── providers/                  # Receitas de infra/deploy/rede por provedor
 │   ├── aws/PRJ-001-QT-001-PRV-AWS/
 │   ├── gcp/PRJ-001-QT-001-PRV-GCP/
@@ -59,7 +66,8 @@ fde-roadmap/
     ├── PRJ-003-agente-atendimento-subagents/
     ├── PRJ-004-sharing-visibility-crm/
     ├── PRJ-005-fraude-eventos-assincronos/
-    └── PRJ-006-perfil-unificado/
+    ├── PRJ-006-perfil-unificado/
+    └── PRJ-007-llmops-rollout/
 ```
 
 ## Convenção de IDs
@@ -132,6 +140,7 @@ Abra os arquivos em [excalidraw.com](https://excalidraw.com).
 - [`PRJ-004`](projects/PRJ-004-sharing-visibility-crm/README.md): sharing, JWT e APIs em camadas. Salesforce so como receita.
 - [`PRJ-005`](projects/PRJ-005-fraude-eventos-assincronos/README.md): eventos duplicados, escore bayesiano e dossie com aprovacao.
 - [`PRJ-006`](projects/PRJ-006-perfil-unificado/README.md): perfil unificado simulado, DuckDB e filtro de acesso.
+- [`PRJ-007`](projects/PRJ-007-llmops-rollout/README.md): piloto em modo sombra, painel e gate de expansao.
 
 Cobertura dos 94 itens: [`maps/roadmap-coverage.md`](maps/roadmap-coverage.md).
 

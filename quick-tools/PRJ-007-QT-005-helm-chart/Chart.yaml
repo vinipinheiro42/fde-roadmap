@@ -1,0 +1,4 @@
+apiVersion: v2
+name: attend-agent
+version: 0.1.0
+description: Chart de laboratorio. Cluster kind nao foi executado neste ciclo.
