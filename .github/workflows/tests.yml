@@ -7,6 +7,20 @@ on:
 jobs:
   test:
     runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: fde
+          POSTGRES_PASSWORD: fde
+          POSTGRES_DB: sharing
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U fde -d sharing"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-go@v5
@@ -17,7 +31,7 @@ jobs:
           python-version: "3.12"
       - uses: dtolnay/rust-toolchain@stable
       - name: Install pytest
-        run: python3 -m pip install pytest fastmcp
+        run: python3 -m pip install pytest fastmcp fastapi pyjwt 'psycopg[binary]' httpx
       - name: PRJ-001
         run: |
           (cd quick-tools/PRJ-001-QT-001-go-soap-rest-adapter && go test ./...)
@@ -51,3 +65,13 @@ jobs:
           (cd quick-tools/PRJ-003-QT-007-human-approval-audit && python3 -m pytest -q)
           (cd projects/PRJ-003-agente-atendimento-subagents && python3 -m pytest -q)
           python3 projects/PRJ-003-agente-atendimento-subagents/src/run_cases.py
+      - name: PRJ-004
+        env:
+          DATABASE_URL: postgresql://fde:fde@127.0.0.1:5432/sharing
+        run: |
+          (cd quick-tools/PRJ-004-QT-001-sharing-visibility && python3 -m pytest -q)
+          (cd quick-tools/PRJ-004-QT-002-access-test-matrix && python3 -m pytest -q)
+          (cd quick-tools/PRJ-004-QT-003-customer-identity && python3 -m pytest -q)
+          (cd quick-tools/PRJ-004-QT-004-idempotency-key && python3 -m pytest -q)
+          (cd quick-tools/PRJ-004-QT-005-layered-integration && python3 -m pytest -q)
+          (cd projects/PRJ-004-sharing-visibility-crm && python3 -m pytest -q tests)

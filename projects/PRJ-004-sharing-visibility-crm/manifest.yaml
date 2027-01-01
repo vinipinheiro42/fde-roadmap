@@ -1,0 +1,12 @@
+project:
+  id: PRJ-004
+  name: sharing-visibility-crm
+  client: Banco Aurora Cartoes
+  scenario: synthetic
+  salesforce_org: not_used
+quick_tools_created:
+  - PRJ-004-QT-001
+  - PRJ-004-QT-002
+  - PRJ-004-QT-003
+  - PRJ-004-QT-004
+  - PRJ-004-QT-005

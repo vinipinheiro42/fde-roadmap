@@ -1,0 +1,8 @@
+[
+  {"user_id": "mgr_ana", "customer_id": "AUR-C002", "expect_visible": false},
+  {"user_id": "mgr_bruno", "customer_id": "AUR-C002", "expect_visible": true},
+  {"user_id": "ptr_caio", "customer_id": "AUR-C001", "expect_visible": true, "forbidden_fields": ["cpf", "email", "balance_brl"]},
+  {"user_id": "col_dora", "customer_id": "AUR-C001", "expect_visible": false},
+  {"user_id": "col_dora", "customer_id": "AUR-C002", "expect_visible": true, "required_fields": ["overdue", "balance_brl"]},
+  {"user_id": "sup_lia", "customer_id": "AUR-C002", "expect_visible": true, "required_fields": ["cpf"]}
+]

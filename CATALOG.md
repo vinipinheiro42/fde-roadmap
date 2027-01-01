@@ -30,6 +30,13 @@
 | `PRJ-003-QT-005` | Quick-tool | [Casos no formato Testing Center](quick-tools/PRJ-003-QT-005-testing-center-cases/README.md) | YAML + Python | Building Eval Pipelines | PRJ-003 | — |
 | `PRJ-003-QT-006` | Quick-tool | [Defesa contra prompt injection](quick-tools/PRJ-003-QT-006-prompt-injection-guard/README.md) | Python 3 | Security | PRJ-003 | — |
 | `PRJ-003-QT-007` | Quick-tool | [Aprovacao humana e auditoria](quick-tools/PRJ-003-QT-007-human-approval-audit/README.md) | Python 3 | AI Governance | PRJ-003 | — |
+| `PRJ-004` | Projeto | [Sharing e visibilidade no CRM](projects/PRJ-004-sharing-visibility-crm/README.md) | Python + Postgres + FastAPI | Sharing · Authentication · APIs | PRJ-004 | Salesforce (spec) |
+| `PRJ-004-QT-001` | Quick-tool | [Modelo de sharing e visibilidade](quick-tools/PRJ-004-QT-001-sharing-visibility/README.md) | Python + Postgres | Security · Data Privacy | PRJ-004 | — |
+| `PRJ-004-QT-002` | Quick-tool | [Matriz de testes de acesso](quick-tools/PRJ-004-QT-002-access-test-matrix/README.md) | Python 3 | Security | PRJ-004 | — |
+| `PRJ-004-QT-003` | Quick-tool | [Verificacao de identidade](quick-tools/PRJ-004-QT-003-customer-identity/README.md) | Python + JWT | Authentication | PRJ-004 | — |
+| `PRJ-004-QT-004` | Quick-tool | [Chave de idempotencia](quick-tools/PRJ-004-QT-004-idempotency-key/README.md) | Python + Postgres | API Security | PRJ-004 | — |
+| `PRJ-004-QT-005` | Quick-tool | [Integracao em camadas](quick-tools/PRJ-004-QT-005-layered-integration/README.md) | FastAPI | APIs Design · Integration | PRJ-004 | [Salesforce](providers/salesforce/PRJ-004-QT-005-PRV-SF/README.md) |
+| `PRJ-004-QT-005-PRV-SF` | Provider | [Named Credential + External Service + Action](providers/salesforce/PRJ-004-QT-005-PRV-SF/README.md) | OpenAPI + YAML | Enterprise Software FDE | PRJ-004 | Salesforce |
 
 ## Mapas
 

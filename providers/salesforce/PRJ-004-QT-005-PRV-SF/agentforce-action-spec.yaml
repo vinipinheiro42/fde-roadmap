@@ -1,0 +1,8 @@
+action:
+  name: getCustomerSummary
+  description: Consulta o cliente respeitando o sharing do usuario que executa
+  inputs:
+    - customer_id
+  notes:
+    - Nao implantado em org
+    - O agente nao amplia o acesso do usuario

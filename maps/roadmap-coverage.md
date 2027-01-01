@@ -2,7 +2,7 @@
 
 Lista dos 94 itens rastreaveis (topicos + subtopicos). `coberto` significa que o repositorio tem artefato e teste ou documento executavel. `parcial` significa recorte incompleto. `aberto` ainda nao foi trabalhado neste ciclo.
 
-Atualizado com PRJ-001, PRJ-002 e PRJ-003.
+Atualizado com PRJ-001 a PRJ-004.
 
 | # | Item | Status | Evidencia |
 | --- | --- | --- | --- |
@@ -11,7 +11,7 @@ Atualizado com PRJ-001, PRJ-002 e PRJ-003.
 | 3 | Last-Mile Integration | coberto | PRJ-001, PRJ-002 adapter + SQL + politica |
 | 4 | Day 2 Operations | coberto | PRJ-002-QT-004, runbook, postmortem |
 | 5 | Productized Consulting | coberto | catalogo, PRJ-002-QT-005, segundo cliente |
-| 6 | Embedded Engineering | aberto | previsto no P3/P8 |
+| 6 | Embedded Engineering | coberto | PRJ-004 `docs/embedded-journal.md` |
 | 7 | Introduction | coberto | PRJ-002 `docs/fde-role.md` |
 | 8 | From X to FDE | coberto | PRJ-002 `docs/fde-role.md` |
 | 9 | Roles & Responsibilities | parcial | auditoria e evals feitas; deploy de nuvem nao |
@@ -31,12 +31,12 @@ Atualizado com PRJ-001, PRJ-002 e PRJ-003.
 | 23 | HTML | aberto | P6/P8 |
 | 24 | JavaScript | aberto | P6/P8 |
 | 25 | React | aberto | P6/P8 |
-| 26 | Backend Skills | parcial | API HTTP stdlib; sem FastAPI |
+| 26 | Backend Skills | coberto | PRJ-004 FastAPI em camadas |
 | 27 | SQL | coberto | RLS, schema, `hackathon/sql_dates.sql` |
 | 28 | Node.js | aberto | P6 opcional |
-| 29 | PostgreSQL | parcial | `schema/postgres.sql`; testes em SQLite |
+| 29 | PostgreSQL | coberto | PRJ-004 Postgres local com `CREATE POLICY` |
 | 30 | NoSQL DBs | aberto | P4/P7 |
-| 31 | APIs Design | parcial | `/v1/disputes` e `/v1/attend`; sem OpenAPI novo |
+| 31 | APIs Design | coberto | OpenAPI do FastAPI e contrato Salesforce |
 | 32 | GraphQL | aberto | P5 |
 | 33 | Data Engineering Skills | aberto | P5 |
 | 34 | Data Modeling | parcial | tabelas de contestacao; sem modelo unificado |
@@ -80,10 +80,10 @@ Atualizado com PRJ-001, PRJ-002 e PRJ-003.
 | 72 | Building Eval Pipelines | coberto | PRJ-001-QT-006, PRJ-002 evals |
 | 73 | Debugging Agent Logic | parcial | trace por turno; sem replay |
 | 74 | Inference Optimization | aberto | P6/P7 |
-| 75 | Security | parcial | RLS, PII e injection; sem hardening de API |
+| 75 | Security | coberto | sharing, RLS, PII e injection |
 | 76 | DevSecOps | aberto | P4/P7 |
-| 77 | API Security | parcial | identidade e injection; sem auth de producao |
-| 78 | Authentication | parcial | verificacao de cliente no laboratorio |
+| 77 | API Security | coberto | JWT, 401/404 e chave de idempotencia |
+| 78 | Authentication | coberto | JWT HS256 e verificacao de cliente |
 | 79 | AI Governance | parcial | aprovacao humana e trilha; sem criterio de liberacao |
 | 80 | Data Privacy & Compliance | coberto | redacao em log; RLS de acesso |
 | 81 | MLOps | aberto | P4/P6 |
@@ -92,7 +92,7 @@ Atualizado com PRJ-001, PRJ-002 e PRJ-003.
 | 84 | Scoping & Sequencing | coberto | manifesto e recorte do P1 |
 | 85 | Scope, Speed, Quality | coberto | `docs/scope-tradeoffs.md` |
 | 86 | Business Acumen | parcial | baseline de atendimento declarado como premissa |
-| 87 | Enterprise Workflow | aberto | P3/P5 |
+| 87 | Enterprise Workflow | coberto | papeis, carteiras e alcada de sharing no PRJ-004 |
 | 88 | ROI & AI Impact | aberto | P6/P8 |
 | 89 | Stakeholder Management | parcial | areas do UAT; sem roleplay |
 | 90 | Product Feedback Loop | aberto | P6 |
@@ -103,9 +103,9 @@ Atualizado com PRJ-001, PRJ-002 e PRJ-003.
 
 ## Contagem
 
-- Cobertos: 34
-- Parciais: 25
-- Abertos: 35
+- Cobertos: 42
+- Parciais: 19
+- Abertos: 33
 - Total: 94
 
-Itens `parcial` nao entram na conta de cobertura completa. O ciclo seguinte e o P3 (`sharing-visibility-crm`).
+Itens `parcial` nao entram na conta de cobertura completa. O ciclo seguinte e o P4 (`fraude-eventos-assincronos`).
