@@ -1,0 +1,8 @@
+version: 2
+models:
+  - name: stg_redacted
+    columns:
+      - name: idempotency_key
+        tests: [unique, not_null]
+      - name: note
+        tests: [not_null]
