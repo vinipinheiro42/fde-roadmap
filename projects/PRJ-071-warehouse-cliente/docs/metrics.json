@@ -1,0 +1,30 @@
+{
+  "rows": 6,
+  "missing_amount": 1,
+  "completeness": 0.833,
+  "distinct_contracts": 6,
+  "cohorts": [
+    {
+      "cohort": "2026-01",
+      "contracts": 2,
+      "censored": 0.0,
+      "matured_defaults": 1.0
+    },
+    {
+      "cohort": "2026-06",
+      "contracts": 3,
+      "censored": 3.0,
+      "matured_defaults": 0.0
+    },
+    {
+      "cohort": "2026-11",
+      "contracts": 1,
+      "censored": 1.0,
+      "matured_defaults": 0.0
+    }
+  ],
+  "streamed_rows": 1,
+  "stream_error": "",
+  "engine": "DuckDB",
+  "snowflake": "nao usado"
+}

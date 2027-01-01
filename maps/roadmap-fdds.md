@@ -33,9 +33,9 @@ Baseline:
 
 Cobertura no `fde-roadmap`:
 
-- coberto: 72
-- parcial: 14
-- aberto: 10
+- coberto: 75
+- parcial: 13
+- aberto: 8
 
 A contagem acima inclui o PRJ-065. O levantamento inicial era 33, 25 e 38.
 
@@ -100,20 +100,20 @@ A base de ciência de dados é forte; o que falta é o formato embarcado com cli
 
 ### Qualidade e modelagem: baseline: **Domina**
 
-- **22. Diagnóstico de qualidade de dados**: baseline: **Domina** (Conciliação período a período na migração do ETL financeiro.): cobertura: **parcial** (Testes dbt de unicidade, não nulo e valores aceitos no PRJ-050 e `no_card_digits` no PRJ-059; sem relatório de completude, acurácia e pontualidade.)
+- **22. Diagnóstico de qualidade de dados**: baseline: **Domina** (Conciliação período a período na migração do ETL financeiro.): cobertura: **coberto** (PRJ-071: completude de amount 0.833 em 6 contratos)
 - **23. Limpeza, normalização e harmonização**: baseline: **Domina** | cobertura: **coberto** (PRJ-006 ingestão e harmonização.)
 - **24. Reconciliação e matching de registros entre sistemas**: baseline: **Domina** | cobertura: **coberto** (PRJ-006 resolução de identidade pelo telefone.)
 - **25. Modelagem analítica, staging e marts**: baseline: **Domina** (Customer 360 no programa de recompensas.): cobertura: **coberto** (PRJ-050 `stg_disputes` e `mart_disputes`.)
 - **26. dbt e testes de dados**: baseline: **Revisar** (dbt a revisar, segundo o mapa de stacks.): cobertura: **coberto** (PRJ-050, PRJ-052, PRJ-054, PRJ-059 e PRJ-060, dbt com DuckDB.)
-- **27. Dicionário de dados e documentação técnica para o cliente**: baseline: **Revisar** (Empirical Security pede dicionários, guias de integração e checklists de validação.): cobertura: **parcial** (READMEs e runbook do PRJ-002; sem dicionário de dados.)
+- **27. Dicionário de dados e documentação técnica para o cliente**: baseline: **Revisar** (Empirical Security pede dicionários, guias de integração e checklists de validação.): cobertura: **coberto** (PRJ-071: docs/dictionary.md)
 
 ### Plataformas: baseline: **Revisar**
 
 - **28. Databricks, Unity Catalog e Feature Store**: baseline: **Domina** (Asset ETL, Feature Store, Unity Catalog, DABs.): cobertura: **aberto** (Nenhum projeto executa Databricks; tudo é local.)
 - **29. Spark e PySpark**: baseline: **Domina** (PySpark com Photon.): cobertura: **coberto** (PRJ-010-QT-001 PySpark local.)
 - **30. Data warehouse**: baseline: **Domina** (BigQuery no Grupo Permaneo; Databricks.): cobertura: **parcial** (DuckDB local no PRJ-006-QT-006 e no PRJ-017; não é warehouse de nuvem.)
-- **31. Snowflake**: baseline: **Aprender do zero** (Lacuna declarada.): cobertura: **aberto** (Os READMEs do PRJ-017 e do PRJ-050 dizem que Snowflake não foi usado.)
-- **32. Streaming para análise**: baseline: **Aprender do zero** (Kafka é lacuna; Pub/Sub no GCP é o mais próximo.): cobertura: **parcial** (PRJ-017 consome Redpanda com API Kafka e carrega DuckDB, com deduplicação e dead letter; Kafka gerenciado não usado.)
+- **31. Snowflake**: baseline: **Aprender do zero** (Lacuna declarada.): cobertura: **parcial** (PRJ-071: SQL compativel executado no DuckDB; Snowflake nao usado)
+- **32. Streaming para análise**: baseline: **Aprender do zero** (Kafka é lacuna; Pub/Sub no GCP é o mais próximo.): cobertura: **parcial** (PRJ-071 carregou 1 evento do Redpanda no DuckDB; Kafka gerenciado nao usado)
 - **33. Privacidade e tratamento seguro dos dados do cliente**: baseline: **Domina** (PII mascarado com OpenTelemetry no BigQuery; RLS no PostgreSQL.): cobertura: **coberto** (Redação de PII no PRJ-049, PRJ-055 e PRJ-059; RLS no PRJ-004 e PRJ-044.)
 - **34. AWS para dados e ML**: baseline: **Aprender do zero** (Sem AWS em produção.): cobertura: **parcial** (LocalStack no PRJ-048 e PRJ-057; não é conta real.)
 
@@ -134,7 +134,7 @@ A base de ciência de dados é forte; o que falta é o formato embarcado com cli
 - **42. Bootstrap no experimento**: baseline: **Domina** (Bootstrap com IC 95% no 3DS.): cobertura: **coberto** (PRJ-065: bootstrap com 2000 reamostragens)
 - **43. Análise bayesiana do experimento**: baseline: **Aprender do zero** (Lacuna declarada; o plano de estudo prevê um A/B bayesiano.): cobertura: **coberto** (PRJ-038: P(lift > 0) = 1.0, IC 90% de 3.331 a 5.345.)
 - **44. Testes multivariados**: baseline: **Revisar** (Hightouch cita A/B e multivariados como diferencial.): cobertura: **aberto**
-- **45. Maturação de safra e censura à direita**: baseline: **Domina** (Maturação D+30/60/90 sem censura à direita no 3DS.): cobertura: **aberto**
+- **45. Maturação de safra e censura à direita**: baseline: **Domina** (Maturação D+30/60/90 sem censura à direita no 3DS.): cobertura: **coberto** (PRJ-071: safra 2026-06 com 3 contratos censurados antes de 6 meses)
 - **46. Relatório de decisão do experimento**: baseline: **Domina** | cobertura: **coberto** (PRJ-038 `docs/decision.md`, com regra de decisão e decisão "seguir".)
 
 ## 5. Inferência causal e uplift

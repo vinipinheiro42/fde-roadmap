@@ -128,6 +128,7 @@
 | `PRJ-068` | Projeto | [Decisao de credito](projects/PRJ-068-credito-decisao/README.md) | Python + SHAP | FDDS · credito · threshold | PRJ-068 | — |
 | `PRJ-069` | Projeto | [Previsao e sobrevivencia](projects/PRJ-069-previsao-sobrevivencia/README.md) | Python + scikit-learn | FDDS · quantil · Kaplan-Meier | PRJ-069 | — |
 | `PRJ-070` | Projeto | [MLflow local](projects/PRJ-070-mlflow-local/README.md) | Python + MLflow | FDDS · PSI · champion | PRJ-070 | — |
+| `PRJ-071` | Projeto | [Warehouse do cliente](projects/PRJ-071-warehouse-cliente/README.md) | DuckDB + Redpanda | FDDS · qualidade · safras | PRJ-071 | — |
 | `PRJ-044` | Projeto | [Go React RLS](projects/PRJ-044-go-react-rls/README.md) | Go + React + Postgres | SSE · RLS · Helm · kind | PRJ-044 | — |
 | `PRJ-045` | Projeto | [Churn e uplift](projects/PRJ-045-churn-uplift/README.md) | Python + scikit-learn | FDDS · T-Learner · drift | PRJ-045 | — |
 

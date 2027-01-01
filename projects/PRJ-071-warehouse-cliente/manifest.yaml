@@ -1,0 +1,4 @@
+project:
+  id: PRJ-071
+  name: warehouse-cliente
+  scenario: synthetic

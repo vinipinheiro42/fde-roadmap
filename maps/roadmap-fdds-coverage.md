@@ -27,17 +27,17 @@ Os status `coberto` do levantamento foram conferidos contra os arquivos do repos
 | 19 | Tamanho de amostra, poder e efeito mínimo detectável | coberto |  PRJ-065: 670 por braco para detectar 0.16 contra 0.22 |
 | 20 | Métodos bayesianos | coberto | PRJ-038 estima a posterior do lift com NumPyro NUTS; PRJ-005-QT-003 usa escore Beta-Binomial; PRJ-007-QT-006 compara leitura Beta simples. |
 | 21 | Visualização de resultados | aberto | Não há gráficos nos projetos FDDS; as saídas são tabelas Markdown e JSON. |
-| 22 | Diagnóstico de qualidade de dados | parcial | Testes dbt de unicidade, não nulo e valores aceitos no PRJ-050 e `no_card_digits` no PRJ-059; sem relatório de completude, acurácia e pontualidade. |
+| 22 | Diagnóstico de qualidade de dados | coberto |  PRJ-071: completude de amount 0.833 em 6 contratos |
 | 23 | Limpeza, normalização e harmonização | coberto | PRJ-006 ingestão e harmonização. |
 | 24 | Reconciliação e matching de registros entre sistemas | coberto | PRJ-006 resolução de identidade pelo telefone. |
 | 25 | Modelagem analítica, staging e marts | coberto | PRJ-050 `stg_disputes` e `mart_disputes`. |
 | 26 | dbt e testes de dados | coberto | PRJ-050, PRJ-052, PRJ-054, PRJ-059 e PRJ-060, dbt com DuckDB. |
-| 27 | Dicionário de dados e documentação técnica para o cliente | parcial | READMEs e runbook do PRJ-002; sem dicionário de dados. |
+| 27 | Dicionário de dados e documentação técnica para o cliente | coberto |  PRJ-071: docs/dictionary.md |
 | 28 | Databricks, Unity Catalog e Feature Store | aberto | Nenhum projeto executa Databricks; tudo é local. |
 | 29 | Spark e PySpark | coberto | PRJ-010-QT-001 PySpark local. |
 | 30 | Data warehouse | parcial | DuckDB local no PRJ-006-QT-006 e no PRJ-017; não é warehouse de nuvem. |
-| 31 | Snowflake | aberto | Os READMEs do PRJ-017 e do PRJ-050 dizem que Snowflake não foi usado. |
-| 32 | Streaming para análise | parcial | PRJ-017 consome Redpanda com API Kafka e carrega DuckDB, com deduplicação e dead letter; Kafka gerenciado não usado. |
+| 31 | Snowflake | parcial |  PRJ-071: SQL compativel executado no DuckDB; Snowflake nao usado |
+| 32 | Streaming para análise | parcial |  PRJ-071 carregou 1 evento do Redpanda no DuckDB; Kafka gerenciado nao usado |
 | 33 | Privacidade e tratamento seguro dos dados do cliente | coberto | Redação de PII no PRJ-049, PRJ-055 e PRJ-059; RLS no PRJ-004 e PRJ-044. |
 | 34 | AWS para dados e ML | parcial | LocalStack no PRJ-048 e PRJ-057; não é conta real. |
 | 35 | Desenho de teste A/B | coberto | PRJ-038 gera 800 usuários sintéticos com tratamento sorteado, branch `cursor/prj-038-experimento-ab-bfd8`. |
@@ -50,7 +50,7 @@ Os status `coberto` do levantamento foram conferidos contra os arquivos do repos
 | 42 | Bootstrap no experimento | coberto |  PRJ-065: bootstrap com 2000 reamostragens |
 | 43 | Análise bayesiana do experimento | coberto | PRJ-038: P(lift > 0 |
 | 44 | Testes multivariados | aberto |  |
-| 45 | Maturação de safra e censura à direita | aberto |  |
+| 45 | Maturação de safra e censura à direita | coberto |  PRJ-071: safra 2026-06 com 3 contratos censurados antes de 6 meses |
 | 46 | Relatório de decisão do experimento | coberto | PRJ-038 `docs/decision.md`, com regra de decisão e decisão "seguir". |
 | 47 | Inferência causal observacional e confundimento | coberto |  PRJ-067: diferenca ingenua 3.042 contra efeito verdadeiro 2.0 |
 | 48 | Propensity score matching | coberto |  PRJ-067: pareamento por propensao, ATT 1.968 |
