@@ -33,9 +33,9 @@ Baseline:
 
 Cobertura no `fde-roadmap`:
 
-- coberto: 41
-- parcial: 23
-- aberto: 32
+- coberto: 46
+- parcial: 22
+- aberto: 28
 
 A contagem acima inclui o PRJ-065. O levantamento inicial era 33, 25 e 38.
 
@@ -151,12 +151,12 @@ A base de ciência de dados é forte; o que falta é o formato embarcado com cli
 ### Uplift e heterogeneidade: baseline: **Domina**
 
 - **53. Uplift com T-Learner**: baseline: **Domina** (T/S-Learner no 3DS.): cobertura: **coberto** (PRJ-045: uplift médio 0.213 em 600 linhas sintéticas, branch `cursor/prj-045-churn-uplift-bfd8`.)
-- **54. Uplift com S-Learner**: baseline: **Domina** (T/S-Learner no 3DS.): cobertura: **aberto**
-- **55. Uplift com X-Learner**: baseline: **Domina** (T/X-Learner na campanha de IOF.): cobertura: **aberto**
-- **56. Causal forest**: baseline: **Domina** (Causal forest na campanha de IOF.): cobertura: **aberto**
-- **57. Avaliação de uplift: curva Qini, AUUC e ganho por decis**: baseline: **Revisar** | cobertura: **aberto** (PRJ-045 reporta só uplift médio e fatia positiva.)
+- **54. Uplift com S-Learner**: baseline: **Domina** (T/S-Learner no 3DS.): cobertura: **coberto** (PRJ-066: S-Learner, uplift medio 0.091)
+- **55. Uplift com X-Learner**: baseline: **Domina** (T/X-Learner na campanha de IOF.): cobertura: **coberto** (PRJ-066: X-Learner, AUUC 169.160)
+- **56. Causal forest**: baseline: **Domina** (Causal forest na campanha de IOF.): cobertura: **coberto** (PRJ-066: floresta com um modelo por braco, AUUC 99.407)
+- **57. Avaliação de uplift: curva Qini, AUUC e ganho por decis**: baseline: **Revisar** | cobertura: **coberto** (PRJ-066: Qini, AUUC e lift por decil)
 - **58. Incrementalidade, contrafactuais e análise de coortes**: baseline: **Revisar** (Hightouch pede explicar lift com contrafactuais e coortes.): cobertura: **aberto**
-- **59. Política de decisão por uplift**: baseline: **Domina** (Efeito da autenticação por cliente no 3DS.): cobertura: **parcial** (PRJ-045 estima uplift por linha, sem regra de quem tratar.)
+- **59. Política de decisão por uplift**: baseline: **Domina** (Efeito da autenticação por cliente no 3DS.): cobertura: **coberto** (PRJ-066: trata quando uplift * 10 > 1.2)
 
 ## 6. Modelagem preditiva e decisão
 

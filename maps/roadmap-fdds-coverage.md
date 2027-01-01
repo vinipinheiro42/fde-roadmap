@@ -59,12 +59,12 @@ Os status `coberto` do levantamento foram conferidos contra os arquivos do repos
 | 51 | Antes e depois com holdout | aberto |  |
 | 52 | Amostra pequena ou comparação ruim | aberto |  |
 | 53 | Uplift com T-Learner | coberto | PRJ-045: uplift médio 0.213 em 600 linhas sintéticas, branch `cursor/prj-045-churn-uplift-bfd8`. |
-| 54 | Uplift com S-Learner | aberto |  |
-| 55 | Uplift com X-Learner | aberto |  |
-| 56 | Causal forest | aberto |  |
-| 57 | Avaliação de uplift: curva Qini, AUUC e ganho por decis | aberto | PRJ-045 reporta só uplift médio e fatia positiva. |
+| 54 | Uplift com S-Learner | coberto |  PRJ-066: S-Learner, uplift medio 0.091 |
+| 55 | Uplift com X-Learner | coberto |  PRJ-066: X-Learner, AUUC 169.160 |
+| 56 | Causal forest | coberto |  PRJ-066: floresta com um modelo por braco, AUUC 99.407 |
+| 57 | Avaliação de uplift: curva Qini, AUUC e ganho por decis | coberto |  PRJ-066: Qini, AUUC e lift por decil |
 | 58 | Incrementalidade, contrafactuais e análise de coortes | aberto |  |
-| 59 | Política de decisão por uplift | parcial | PRJ-045 estima uplift por linha, sem regra de quem tratar. |
+| 59 | Política de decisão por uplift | coberto |  PRJ-066: trata quando uplift * 10 > 1.2 |
 | 60 | Análise exploratória | aberto | Não há notebook ou relatório de EDA no repositório. |
 | 61 | Engenharia de features | aberto | PRJ-045 usa uma feature sintética; PRJ-063 usa defasagens. |
 | 62 | Baseline e comparação de modelos | aberto |  |

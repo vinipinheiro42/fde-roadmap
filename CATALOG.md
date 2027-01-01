@@ -123,6 +123,7 @@
 | `PRJ-062` | Projeto | [Next.js e Keycloak](projects/PRJ-062-next-keycloak/README.md) | Next.js + Go | OIDC · RLS | PRJ-062 | Keycloak local |
 | `PRJ-063` | Projeto | [Serie temporal](projects/PRJ-063-serie-temporal/README.md) | Python + scikit-learn | FDDS · backtest · P50/P90 | PRJ-063 | — |
 | `PRJ-065` | Projeto | [Experimento completo](projects/PRJ-065-experimento-completo/README.md) | Python | FDDS · poder · bootstrap | PRJ-065 | — |
+| `PRJ-066` | Projeto | [Uplift comparavel](projects/PRJ-066-uplift-comparavel/README.md) | Python + scikit-learn | FDDS · Qini · politica | PRJ-066 | — |
 | `PRJ-044` | Projeto | [Go React RLS](projects/PRJ-044-go-react-rls/README.md) | Go + React + Postgres | SSE · RLS · Helm · kind | PRJ-044 | — |
 | `PRJ-045` | Projeto | [Churn e uplift](projects/PRJ-045-churn-uplift/README.md) | Python + scikit-learn | FDDS · T-Learner · drift | PRJ-045 | — |
 
