@@ -93,6 +93,7 @@
 | `PRJ-018` | Projeto | [Edge offline N5](projects/PRJ-018-edge-offline/README.md) | Python | Edge · offline | PRJ-018 | — |
 | `PRJ-019` | Projeto | [Plataforma empresarial N6](projects/PRJ-019-plataforma-empresarial/README.md) | Python | Multi-tenant · on-prem · VPC | PRJ-019 | — |
 | `PRJ-020` | Projeto | [Vue e Angular N7](projects/PRJ-020-vue-angular/README.md) | Vue 3 + Angular 18 | Frontend | PRJ-020 | — |
+| `PRJ-021` | Projeto | [OpenClaw local](projects/PRJ-021-openclaw-lab/README.md) | OpenClaw + Ollama | Coding tools | PRJ-021 | — |
 
 ## Mapas
 
