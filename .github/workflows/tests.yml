@@ -355,6 +355,12 @@ jobs:
           cd projects/PRJ-067-causal-observacional
           python3 -m pytest -q
           PYTHONPATH=src python3 src/causal.py | grep '"naive": 3.042'
+      - name: PRJ-068
+        run: |
+          python3 -m pip install shap
+          cd projects/PRJ-068-credito-decisao
+          python3 -m pytest -q
+          PYTHONPATH=src python3 src/credit.py | grep boost_pr_auc
       - name: PRJ-027
         run: python3 projects/PRJ-027-dynamodb-lab/run_lab.py | grep dynamodb_lab_ok
       - name: PRJ-015-QT-002

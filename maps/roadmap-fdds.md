@@ -33,9 +33,9 @@ Baseline:
 
 Cobertura no `fde-roadmap`:
 
-- coberto: 53
-- parcial: 22
-- aberto: 21
+- coberto: 62
+- parcial: 21
+- aberto: 13
 
 A contagem acima inclui o PRJ-065. O levantamento inicial era 33, 25 e 38.
 
@@ -162,19 +162,19 @@ A base de ciência de dados é forte; o que falta é o formato embarcado com cli
 
 ### Construção: baseline: **Domina**
 
-- **60. Análise exploratória**: baseline: **Domina** (EDA de transações na campanha de IOF.): cobertura: **aberto** (Não há notebook ou relatório de EDA no repositório.)
-- **61. Engenharia de features**: baseline: **Domina** (Features de velocidade de 1h, 24h e 7d; médias móveis de 3, 6 e 12 meses.): cobertura: **aberto** (PRJ-045 usa uma feature sintética; PRJ-063 usa defasagens.)
-- **62. Baseline e comparação de modelos**: baseline: **Domina** (XGBoost contra Ridge, Lasso, ElasticNet e regressão quantílica.): cobertura: **aberto**
-- **63. Gradient boosting**: baseline: **Domina** (XGBoost; HistGradientBoosting no 3DS.): cobertura: **aberto**
-- **64. Classes desbalanceadas e métricas adequadas**: baseline: **Domina** (PR-AUC, pesos de classe e recalibração, no preparo de fraude.): cobertura: **aberto**
-- **65. Validação temporal, fora do tempo e vazamento**: baseline: **Domina** (TimeSeriesSplit com Hyperopt no 3DS.): cobertura: **parcial** (PRJ-063 usa TimeSeriesSplit; sem checagem de vazamento.)
-- **66. Segmentação e clustering**: baseline: **Domina** (BisectingKMeans, GMM e PCA no programa de recompensas.): cobertura: **aberto**
+- **60. Análise exploratória**: baseline: **Domina** (EDA de transações na campanha de IOF.): cobertura: **coberto** (PRJ-068: EDA com taxa de default 0.111)
+- **61. Engenharia de features**: baseline: **Domina** (Features de velocidade de 1h, 24h e 7d; médias móveis de 3, 6 e 12 meses.): cobertura: **coberto** (PRJ-068: renda, utilizacao, atrasos e mes)
+- **62. Baseline e comparação de modelos**: baseline: **Domina** (XGBoost contra Ridge, Lasso, ElasticNet e regressão quantílica.): cobertura: **coberto** (PRJ-068: PR-AUC logistica 0.228 e boosting 0.198)
+- **63. Gradient boosting**: baseline: **Domina** (XGBoost; HistGradientBoosting no 3DS.): cobertura: **coberto** (PRJ-068: HistGradientBoosting)
+- **64. Classes desbalanceadas e métricas adequadas**: baseline: **Domina** (PR-AUC, pesos de classe e recalibração, no preparo de fraude.): cobertura: **coberto** (PRJ-068: default 0.111 e PR-AUC)
+- **65. Validação temporal, fora do tempo e vazamento**: baseline: **Domina** (TimeSeriesSplit com Hyperopt no 3DS.): cobertura: **coberto** (PRJ-068: validacao fora do tempo e vazamento com acuracia 1.0)
+- **66. Segmentação e clustering**: baseline: **Domina** (BisectingKMeans, GMM e PCA no programa de recompensas.): cobertura: **coberto** (PRJ-068: KMeans com grupos 344, 302 e 554)
 
 ### Decisão: baseline: **Domina**
 
 - **67. Calibração de probabilidades**: baseline: **Domina** (CalibratedClassifierCV no 3DS.): cobertura: **coberto** (PRJ-045: tabela previsto versus observado no grupo de controle.)
-- **68. Threshold por custo e política de decisão**: baseline: **Domina** (Otimizador de metas P(Hit) x P(Redeem) no programa de recompensas.): cobertura: **aberto**
-- **69. Explicabilidade com SHAP e reason codes**: baseline: **Domina** (SHAP TreeExplainer no programa de recompensas.): cobertura: **aberto**
+- **68. Threshold por custo e política de decisão**: baseline: **Domina** (Otimizador de metas P(Hit) x P(Redeem) no programa de recompensas.): cobertura: **coberto** (PRJ-068: threshold 0.05 com custo de falso negativo 8)
+- **69. Explicabilidade com SHAP e reason codes**: baseline: **Domina** (SHAP TreeExplainer no programa de recompensas.): cobertura: **coberto** (PRJ-068: SHAP medio absoluto; atrasos 0.0753)
 - **70. Sobrevivência, churn e NPV**: baseline: **Domina** (Simulações de sobrevivência e churn com NPV P10/P50/P90 na campanha de IOF.): cobertura: **parcial** (PRJ-045 modela retenção binária, sem tempo até o evento nem NPV.)
 - **71. Regressão quantílica**: baseline: **Domina** (QuantileRegressor P50/P75 no programa de recompensas.): cobertura: **parcial** (PRJ-063 usa quantis dos resíduos, não regressão quantílica.)
 - **72. Modelo ajustado por cliente**: baseline: **Revisar** (Modelos por cliente aparecem em Empirical Security e 6sense.): cobertura: **aberto**

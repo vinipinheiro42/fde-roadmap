@@ -65,16 +65,16 @@ Os status `coberto` do levantamento foram conferidos contra os arquivos do repos
 | 57 | Avaliação de uplift: curva Qini, AUUC e ganho por decis | coberto |  PRJ-066: Qini, AUUC e lift por decil |
 | 58 | Incrementalidade, contrafactuais e análise de coortes | coberto |  PRJ-067: coortes high_x 2.257 e low_x 2.426 |
 | 59 | Política de decisão por uplift | coberto |  PRJ-066: trata quando uplift * 10 > 1.2 |
-| 60 | Análise exploratória | aberto | Não há notebook ou relatório de EDA no repositório. |
-| 61 | Engenharia de features | aberto | PRJ-045 usa uma feature sintética; PRJ-063 usa defasagens. |
-| 62 | Baseline e comparação de modelos | aberto |  |
-| 63 | Gradient boosting | aberto |  |
-| 64 | Classes desbalanceadas e métricas adequadas | aberto |  |
-| 65 | Validação temporal, fora do tempo e vazamento | parcial | PRJ-063 usa TimeSeriesSplit; sem checagem de vazamento. |
-| 66 | Segmentação e clustering | aberto |  |
+| 60 | Análise exploratória | coberto |  PRJ-068: EDA com taxa de default 0.111 |
+| 61 | Engenharia de features | coberto |  PRJ-068: renda, utilizacao, atrasos e mes |
+| 62 | Baseline e comparação de modelos | coberto |  PRJ-068: PR-AUC logistica 0.228 e boosting 0.198 |
+| 63 | Gradient boosting | coberto |  PRJ-068: HistGradientBoosting |
+| 64 | Classes desbalanceadas e métricas adequadas | coberto |  PRJ-068: default 0.111 e PR-AUC |
+| 65 | Validação temporal, fora do tempo e vazamento | coberto |  PRJ-068: validacao fora do tempo e vazamento com acuracia 1.0 |
+| 66 | Segmentação e clustering | coberto |  PRJ-068: KMeans com grupos 344, 302 e 554 |
 | 67 | Calibração de probabilidades | coberto | PRJ-045: tabela previsto versus observado no grupo de controle. |
-| 68 | Threshold por custo e política de decisão | aberto |  |
-| 69 | Explicabilidade com SHAP e reason codes | aberto |  |
+| 68 | Threshold por custo e política de decisão | coberto |  PRJ-068: threshold 0.05 com custo de falso negativo 8 |
+| 69 | Explicabilidade com SHAP e reason codes | coberto |  PRJ-068: SHAP medio absoluto; atrasos 0.0753 |
 | 70 | Sobrevivência, churn e NPV | parcial | PRJ-045 modela retenção binária, sem tempo até o evento nem NPV. |
 | 71 | Regressão quantílica | parcial | PRJ-063 usa quantis dos resíduos, não regressão quantílica. |
 | 72 | Modelo ajustado por cliente | aberto |  |
