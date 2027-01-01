@@ -6,6 +6,8 @@ Pipeline local que simula um warehouse. Snowflake nao foi usado.
 - staging e mart por status
 - testes dbt de unicidade, nao nulo e status aceito
 
+O mart desta execucao esta em `docs/mart.md`.
+
 ## Como rodar
 
 ```bash
