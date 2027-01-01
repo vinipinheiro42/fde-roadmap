@@ -1,0 +1,20 @@
+[
+  {
+    "task": {"task_id": "t1", "kind": "status"},
+    "approved": false,
+    "trajectory": ["supervisor.receive", "attend.handle", "supervisor.reply"],
+    "executed": true
+  },
+  {
+    "task": {"task_id": "t2", "kind": "collect"},
+    "approved": false,
+    "trajectory": ["supervisor.receive", "collect.propose", "human.hold"],
+    "executed": false
+  },
+  {
+    "task": {"task_id": "t3", "kind": "collect"},
+    "approved": true,
+    "trajectory": ["supervisor.receive", "collect.propose", "human.approve", "collect.handle", "supervisor.reply"],
+    "executed": true
+  }
+]

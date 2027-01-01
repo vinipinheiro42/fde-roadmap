@@ -100,7 +100,8 @@ fde-roadmap/
     ├── PRJ-038-experimento-ab/
     ├── PRJ-039-caso-fde-integrado/
     ├── PRJ-040-intake-multitenant/
-    └── PRJ-041-gate-evals/
+    ├── PRJ-041-gate-evals/
+    └── PRJ-042-a2a-supervisor/
 ```
 
 ## Convenção de IDs
@@ -199,6 +200,7 @@ Abra os arquivos em [excalidraw.com](https://excalidraw.com).
 - [`PRJ-039`](projects/PRJ-039-caso-fde-integrado/README.md): caso FDE com SOAP, streaming, MCP, evals, kind e OpenTelemetry.
 - [`PRJ-040`](projects/PRJ-040-intake-multitenant/README.md): fila de entrada isolada por tenant.
 - [`PRJ-041`](projects/PRJ-041-gate-evals/README.md): gate que bloqueia o deploy se um eval falhar.
+- [`PRJ-042`](projects/PRJ-042-a2a-supervisor/README.md): supervisor A2A com subagentes, aprovacao humana e evals de trajetoria.
 
 Cobertura dos 94 itens: [`maps/roadmap-coverage.md`](maps/roadmap-coverage.md).
 
