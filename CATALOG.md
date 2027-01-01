@@ -102,6 +102,7 @@
 | `PRJ-027` | Projeto | [DynamoDB no LocalStack](projects/PRJ-027-dynamodb-lab/README.md) | Python + LocalStack | AWS emulado | PRJ-027 | emulador AWS |
 | `PRJ-015-QT-002` | Quick-tool | [Intencao de voz poliglota](quick-tools/PRJ-015-QT-002-voice-intent-polyglot/README.md) | Node + Go + Java + .NET | Voz | PRJ-015 | — |
 | `PRJ-036` | Projeto | [A2A HTTP local](projects/PRJ-036-a2a-http/README.md) | Python HTTP | Multiagente A2A | PRJ-036 | — |
+| `PRJ-037` | Projeto | [Bind local](projects/PRJ-037-bind-local/README.md) | Python HTTP | On-prem · VPC local | PRJ-037 | — |
 
 ## Mapas
 

@@ -95,7 +95,8 @@ fde-roadmap/
     ├── PRJ-024-serverless-local/
     ├── PRJ-026-sqs-lab/
     ├── PRJ-027-dynamodb-lab/
-    └── PRJ-036-a2a-http/
+    ├── PRJ-036-a2a-http/
+    └── PRJ-037-bind-local/
 ```
 
 ## Convenção de IDs
@@ -189,6 +190,7 @@ Abra os arquivos em [excalidraw.com](https://excalidraw.com).
 - [`PRJ-026`](projects/PRJ-026-sqs-lab/README.md): consumidor SQS no LocalStack.
 - [`PRJ-027`](projects/PRJ-027-dynamodb-lab/README.md): tabela DynamoDB no LocalStack, com gravacao idempotente.
 - [`PRJ-036`](projects/PRJ-036-a2a-http/README.md): dois agentes A2A por HTTP local.
+- [`PRJ-037`](projects/PRJ-037-bind-local/README.md): processo de laboratorio escutando so em localhost.
 
 Cobertura dos 94 itens: [`maps/roadmap-coverage.md`](maps/roadmap-coverage.md).
 
