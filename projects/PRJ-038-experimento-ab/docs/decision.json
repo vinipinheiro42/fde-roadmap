@@ -1,0 +1,17 @@
+{
+  "n": 800,
+  "raw_diff": 4.477,
+  "cuped_diff": 4.311,
+  "raw_var": 143.064,
+  "cuped_var": 71.562,
+  "posterior": {
+    "lift_mean": 4.357,
+    "p_lift_positive": 1.0,
+    "ci90": [
+      3.331,
+      5.345
+    ]
+  },
+  "decision": "seguir",
+  "rule": "seguir se P(lift>0) >= 0.95 e o limite inferior do IC 90% for maior que zero"
+}

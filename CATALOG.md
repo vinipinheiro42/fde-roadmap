@@ -103,6 +103,7 @@
 | `PRJ-015-QT-002` | Quick-tool | [Intencao de voz poliglota](quick-tools/PRJ-015-QT-002-voice-intent-polyglot/README.md) | Node + Go + Java + .NET | Voz | PRJ-015 | — |
 | `PRJ-036` | Projeto | [A2A HTTP local](projects/PRJ-036-a2a-http/README.md) | Python HTTP | Multiagente A2A | PRJ-036 | — |
 | `PRJ-037` | Projeto | [Bind local](projects/PRJ-037-bind-local/README.md) | Python HTTP | On-prem · VPC local | PRJ-037 | — |
+| `PRJ-038` | Projeto | [Experimento A/B](projects/PRJ-038-experimento-ab/README.md) | Python + NumPyro | FDDS · CUPED · Bayes | PRJ-038 | — |
 
 ## Mapas
 
@@ -111,4 +112,4 @@
 | [`maps/fde-roadmap-visual.excalidraw`](maps/fde-roadmap-visual.excalidraw) | Mapa visual do roadmap FDE com seções, tópicos e subtópicos |
 | [`maps/fde-audit-map.excalidraw`](maps/fde-audit-map.excalidraw) | Mapa de auditoria do roadmap |
 | [`maps/fde-asis-tobe-lastmile.excalidraw`](maps/fde-asis-tobe-lastmile.excalidraw) | AS-IS → Last-Mile → Deploy (VPC do cliente × plataforma) → TO-BE |
-| [`maps/roadmap-coverage.md`](maps/roadmap-coverage.md) | 94 itens do roadmap e o que PRJ-001/PRJ-002 cobrem |
+| [`maps/roadmap-coverage.md`](maps/roadmap-coverage.md) | 94 itens do roadmap e a secao de nivel 2 |
