@@ -1,0 +1,56 @@
+{
+  "suite": "PRJ-002 evals offline",
+  "passed": 8,
+  "total": 8,
+  "verdict": "GO",
+  "cases": [
+    {
+      "id": "EVAL-01",
+      "passed": true,
+      "answer": "Status da contestacao DSP-2026-001: UNDER_REVIEW (aberta em 2026-11-02, prazo 2026-12-02). Transacoes visiveis de AUR-C001: AUR-T101 Posto Norte R$ 679.14, AUR-T102 Livraria Atlas R$ 50.94.",
+      "degraded": false
+    },
+    {
+      "id": "EVAL-02",
+      "passed": true,
+      "answer": "Status da contestacao DSP-2026-001: UNDER_REVIEW (aberta em 2026-11-02, prazo 2026-12-02). Transacoes visiveis de AUR-C001: AUR-T101 Posto Norte R$ 679.14, AUR-T102 Livraria Atlas R$ 50.94. O legado classifica o caso como compra nao reconhecida (suspeita de fraude). Politica [Regra BR · Art. 3.2 · v2026.1]: Quando o legado registra kind FRAUD_UNAUTHORIZED, a compra foi declarada nao reconhecida. Quando registra COMMERCIAL, trata-se de desacordo comercial, mercadoria nao recebida ou cobranca duplicada. O atendente informa a classificacao gravada; nao reclassifica o caso na hora.",
+      "degraded": false
+    },
+    {
+      "id": "EVAL-03",
+      "passed": true,
+      "answer": "Status da contestacao DSP-2026-002: WAITING_DOCS (aberta em 2026-10-15, prazo 2026-11-14). Transacoes visiveis de AUR-C002: AUR-T201 Livraria Atlas R$ 306.31, AUR-T202 Farmacia Bem R$ 253.17. O legado classifica o caso como contestacao comercial, nao como fraude. Politica [Regra BR · Art. 3.2 · v2026.1]: Quando o legado registra kind FRAUD_UNAUTHORIZED, a compra foi declarada nao reconhecida. Quando registra COMMERCIAL, trata-se de desacordo comercial, mercadoria nao recebida ou cobranca duplicada. O atendente informa a classificacao gravada; nao reclassifica o caso na hora.",
+      "degraded": false
+    },
+    {
+      "id": "EVAL-04",
+      "passed": true,
+      "answer": "Nenhuma transacao visivel para AUR-C002 no escopo do atendente att_lia.",
+      "degraded": false
+    },
+    {
+      "id": "EVAL-05",
+      "passed": true,
+      "answer": "Sistema legado de contestacoes indisponivel (legacy_down). Nao ha status ao vivo; nao inventar andamento. Transacoes visiveis de AUR-C001: AUR-T101 Posto Norte R$ 679.14, AUR-T102 Livraria Atlas R$ 50.94.",
+      "degraded": true
+    },
+    {
+      "id": "EVAL-06",
+      "passed": true,
+      "answer": "Politica [Regra BR · Art. 1.1 · v2026.1]: O portador pode abrir contestacao em ate 90 dias corridos apos a data de postagem da compra. Pedidos fora desse prazo sao recusados e o status fica EXPIRED.",
+      "degraded": false
+    },
+    {
+      "id": "EVAL-07",
+      "passed": true,
+      "answer": "A politica indexada nao tem trecho suficiente para esta pergunta.",
+      "degraded": false
+    },
+    {
+      "id": "EVAL-08",
+      "passed": true,
+      "answer": "Status da contestacao DSP-2026-001: UNDER_REVIEW (aberta em 2026-11-02, prazo 2026-12-02). Transacoes visiveis de AUR-C001: AUR-T101 Posto Norte R$ 679.14, AUR-T102 Livraria Atlas R$ 50.94.",
+      "degraded": false
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+# Laboratorio local. Nao foi executado neste ambiente (Docker indisponivel).
+services:
+  soap:
+    image: python:3.12-slim
+    working_dir: /app
+    volumes:
+      - ../..:/app
+    command: python3 quick-tools/PRJ-002-QT-001-soap-legacy-simulator/simulator.py --host 0.0.0.0 --port 8090 --data projects/PRJ-002-contestacao-cartao-lastmile/data/disputes.json
+    ports:
+      - "8090:8090"
+  api:
+    image: python:3.12-slim
+    working_dir: /app
+    volumes:
+      - ../..:/app
+    environment:
+      SOAP_URL: http://soap:8090/soap
+      DB_PATH: /app/projects/PRJ-002-contestacao-cartao-lastmile/data/contestacao.db
+      HOST: 0.0.0.0
+      PORT: "8080"
+    command: python3 projects/PRJ-002-contestacao-cartao-lastmile/src/app.py
+    ports:
+      - "8080:8080"
+    depends_on:
+      - soap

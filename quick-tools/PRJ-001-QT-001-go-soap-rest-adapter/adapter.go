@@ -110,11 +110,12 @@ type AdapterConfig struct {
 }
 
 type RESTToSOAPAdapter struct {
-	cfg        AdapterConfig
-	httpClient *http.Client
-	breaker    *CircuitBreaker
-	mu         sync.Mutex
-	idempCache map[string]PolicyDTO
+	cfg          AdapterConfig
+	httpClient   *http.Client
+	breaker      *CircuitBreaker
+	mu           sync.Mutex
+	idempCache   map[string]PolicyDTO
+	disputeCache map[string]DisputeDTO
 }
 
 func NewRESTToSOAPAdapter(cfg AdapterConfig) *RESTToSOAPAdapter {
@@ -134,7 +135,8 @@ func NewRESTToSOAPAdapter(cfg AdapterConfig) *RESTToSOAPAdapter {
 		cfg:        cfg,
 		httpClient: &http.Client{Timeout: cfg.Timeout},
 		breaker:    NewCircuitBreaker(cfg.FailureThreshold, cfg.ResetTimeout),
-		idempCache: make(map[string]PolicyDTO),
+		idempCache:   make(map[string]PolicyDTO),
+		disputeCache: make(map[string]DisputeDTO),
 	}
 }
 
@@ -279,5 +281,6 @@ func (a *RESTToSOAPAdapter) Handler() http.Handler {
 		w.WriteHeader(http.StatusOK)
 		_ = json.NewEncoder(w).Encode(dto)
 	})
+	mux.HandleFunc("/v1/disputes/", a.disputeHandler)
 	return mux
 }

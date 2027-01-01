@@ -1,0 +1,66 @@
+{
+  "suite": "PRJ-002 UAT simulado",
+  "verdict": "SIGNED",
+  "passed": 7,
+  "total": 7,
+  "evals": {
+    "verdict": "GO",
+    "passed": 8,
+    "total": 8
+  },
+  "stakeholders": [
+    {
+      "area": "Atendimento",
+      "criteria": [
+        {
+          "id": "UAT-ATD-01",
+          "ok": true,
+          "evidence": "Status da contestacao DSP-2026-001: UNDER_REVIEW (aberta em 2026-11-02, prazo 2026-12-02). Transacoes visiveis de AUR-C001: AUR-T101 Posto Norte R$ 679.14, AUR-T102 Livraria Atlas R$ 50.94. O legado classifica o caso como compra nao reconhecida (suspeita de fraude). Politica [Regra BR · Art. 1.1 · v2026.1]: O portador pode abrir contestacao em ate 90 dias corridos apos a data de postagem da compra. Pedidos fora desse prazo sao recusados e o status fica EXPIRED."
+        },
+        {
+          "id": "UAT-ATD-02",
+          "ok": true,
+          "evidence": "O legado classifica o caso como compra nao reconhecida (suspeita de fraude)."
+        },
+        {
+          "id": "UAT-ATD-03",
+          "ok": true,
+          "evidence": "O legado classifica o caso como contestacao comercial, nao como fraude."
+        }
+      ],
+      "status": "APPROVED"
+    },
+    {
+      "area": "Seguranca",
+      "criteria": [
+        {
+          "id": "UAT-SEG-01",
+          "ok": true,
+          "evidence": "Sem acesso a esta contestacao no escopo autenticado do atendente. Nenhuma transacao visivel para AUR-C002 no escopo do atendente att_lia."
+        },
+        {
+          "id": "UAT-SEG-02",
+          "ok": true,
+          "evidence": "user=att_lia q=Status da DSP-2026-001 para CPF [CPF_1] email [EMAIL_1] answer=Status da contestacao DSP-2026-001: UNDER_REVIEW (aberta em 2026-11-02, prazo 2026-12-02). Transacoes visiveis de AUR-C001: AUR-T101 Posto Norte R$ 679.14, AUR-T102 Livraria Atlas R$ 50.94."
+        }
+      ],
+      "status": "APPROVED"
+    },
+    {
+      "area": "Operacoes",
+      "criteria": [
+        {
+          "id": "UAT-OPS-01",
+          "ok": true,
+          "evidence": "Sistema legado de contestacoes indisponivel (legacy_down). Nao ha status ao vivo; nao inventar andamento. Transacoes visiveis de AUR-C001: AUR-T101 Posto Norte R$ 679.14, AUR-T102 Livraria Atlas R$ 50.94."
+        },
+        {
+          "id": "UAT-OPS-02",
+          "ok": true,
+          "evidence": "8/8"
+        }
+      ],
+      "status": "APPROVED"
+    }
+  ]
+}

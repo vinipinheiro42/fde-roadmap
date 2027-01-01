@@ -14,14 +14,19 @@ O agente moderno fala **REST + JSON**, mas o ERP legado da seguradora só entend
 - **Timeout:** se o ERP demorar além do limite, devolve fallback gracioso em vez de travar o atendimento.
 - **Idempotência:** a chave `X-Idempotency-Key` é repassada ao ERP e respostas bem-sucedidas ficam em cache por chave, evitando chamadas duplicadas.
 - **Go:** binário único e leve para rodar dentro da VPC do cliente, com concorrência de rede eficiente.
+- **Reuso no PRJ-002:** o mesmo adapter expoe `GET /v1/disputes/{dispute_id}` para o legado SOAP de contestacoes, com o mesmo retry, timeout, circuit breaker e fallback. Sem o legado, a resposta nao inventa status.
 
 ## Arquivos
 
 | Arquivo | Conteúdo |
 | --- | --- |
 | `adapter.go` | Adapter REST→SOAP, circuit breaker, retry/backoff, cache de idempotência e handler HTTP |
+| `dispute.go` | Contrato de contestacao reaproveitado no PRJ-002 |
 | `soap_mock.go` | ERP SOAP simulado (`httptest`) com falhas, atraso e captura da chave de idempotência |
+| `dispute_mock.go` | Legado SOAP de contestacoes simulado para os testes do contrato novo |
 | `adapter_test.go` | 4 testes: sucesso + idempotência, retry, timeout com fallback, circuit breaker |
+| `dispute_test.go` | Status, retry, fallback e regressao do endpoint de apolice |
+| `cmd/adapter/main.go` | Processo HTTP do adapter (`SOAP_ENDPOINT`, `LISTEN_ADDR`) |
 | `go.mod` | Módulo `soapadapter` (somente biblioteca padrão) |
 
 ## Testes

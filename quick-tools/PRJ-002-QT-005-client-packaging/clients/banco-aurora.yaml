@@ -1,0 +1,9 @@
+client_id: banco-aurora
+display_name: Banco Aurora Cartoes
+id_prefix: AUR
+soap_path: /soap
+legacy_name: legado-contestacoes-aurora
+policy_state_filter: BR
+portfolios:
+  - PORT-A
+  - PORT-B
