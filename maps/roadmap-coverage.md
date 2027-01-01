@@ -131,3 +131,5 @@ Checks novos, fora da conta dos 94. `coberto` aqui significa que o laboratorio e
 | L2-13 | Supervisor A2A com subagentes | coberto | PRJ-042 roteia status e cobranca |
 | L2-14 | Human-in-the-loop | coberto | cobranca so executa depois da aprovacao |
 | L2-15 | Evals de trajetoria | coberto | tres trajetorias esperadas passaram |
+| L2-16 | RAG hibrido | coberto | BM25 e vetor bag-of-words com rerank |
+| L2-17 | Groundedness e FastMCP | coberto | tool `search_policy` devolve trecho coberto pelas fontes |
