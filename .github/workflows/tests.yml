@@ -198,3 +198,7 @@ jobs:
         run: |
           cd projects/PRJ-023-microsservicos
           python3 -m pytest -q
+      - name: PRJ-024
+        run: |
+          cd projects/PRJ-024-serverless-local
+          python3 -m pytest -q

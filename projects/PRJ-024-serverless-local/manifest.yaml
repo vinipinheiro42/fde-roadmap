@@ -1,0 +1,4 @@
+project:
+  id: PRJ-024
+  name: serverless-local
+  scenario: synthetic

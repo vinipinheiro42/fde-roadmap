@@ -95,6 +95,7 @@
 | `PRJ-020` | Projeto | [Vue e Angular N7](projects/PRJ-020-vue-angular/README.md) | Vue 3 + Angular 18 | Frontend | PRJ-020 | — |
 | `PRJ-021` | Projeto | [OpenClaw local](projects/PRJ-021-openclaw-lab/README.md) | OpenClaw + Ollama | Coding tools | PRJ-021 | — |
 | `PRJ-023` | Projeto | [Microsservicos locais](projects/PRJ-023-microsservicos/README.md) | Python HTTP | Microsservicos | PRJ-023 | — |
+| `PRJ-024` | Projeto | [Funcao local](projects/PRJ-024-serverless-local/README.md) | Python | Serverless local | PRJ-024 | — |
 
 ## Mapas
 
