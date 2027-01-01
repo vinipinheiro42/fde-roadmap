@@ -79,6 +79,9 @@
 | `PRJ-010-QT-006` | Quick-tool | [Replay de trace](quick-tools/PRJ-010-QT-006-trace-replay/README.md) | Python 3 | Debugging Agent Logic | PRJ-010 | — |
 | `PRJ-010-QT-007` | Quick-tool | [Cache de inferencia](quick-tools/PRJ-010-QT-007-inference-cache/README.md) | Python 3 | Inference Optimization | PRJ-010 | — |
 | `PRJ-010-QT-008` | Quick-tool | [Baseline de negocio](quick-tools/PRJ-010-QT-008-business-baseline/README.md) | Python 3 | Business Acumen | PRJ-010 | — |
+| `PRJ-011` | Projeto | [Poliglota e portal React](projects/PRJ-011-polyglot-portal/README.md) | Python, TS, Go, Java, Rust, .NET, React | TypeScript · React | PRJ-011 | — |
+| `PRJ-011-QT-001` | Quick-tool | [Idempotencia poliglota](quick-tools/PRJ-011-QT-001-polyglot-idempotency/README.md) | 7 linguagens | TypeScript | PRJ-011 | — |
+| `PRJ-011-QT-002` | Quick-tool | [Portal React](quick-tools/PRJ-011-QT-002-react-portal/README.md) | React | React | PRJ-011 | — |
 
 ## Mapas
 

@@ -34,6 +34,9 @@ jobs:
         with:
           distribution: temurin
           java-version: "21"
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "8.0"
       - name: Install pytest
         run: python3 -m pip install pytest fastmcp fastapi pyjwt 'psycopg[binary]' httpx duckdb pyspark apache-airflow strawberry-graphql
       - name: PRJ-001
@@ -136,3 +139,13 @@ jobs:
           (cd quick-tools/PRJ-010-QT-008-business-baseline && python3 -m pytest -q)
           docker build -t prj010-lab projects/PRJ-010-runtime-gaps/docker
           docker run --rm prj010-lab | grep docker_ok
+      - name: PRJ-011
+        run: |
+          (cd quick-tools/PRJ-011-QT-001-polyglot-idempotency/python && python3 -m pytest -q)
+          node quick-tools/PRJ-011-QT-001-polyglot-idempotency/node/idempotency.test.js
+          (cd quick-tools/PRJ-011-QT-001-polyglot-idempotency/typescript && npm install typescript@5.6.3 --no-fund --no-audit && npx tsc --module commonjs --target es2020 idempotency.ts && node idempotency.js)
+          (cd quick-tools/PRJ-011-QT-001-polyglot-idempotency/go && go run .)
+          (cd quick-tools/PRJ-011-QT-001-polyglot-idempotency/java && javac Idempotency.java && java Idempotency)
+          rustc quick-tools/PRJ-011-QT-001-polyglot-idempotency/rust/main.rs -o /tmp/idem-rs && /tmp/idem-rs
+          dotnet run --project quick-tools/PRJ-011-QT-001-polyglot-idempotency/dotnet/idempotency.csproj
+          (cd quick-tools/PRJ-011-QT-002-react-portal && npm install react@18.3.1 react-dom@18.3.1 --no-fund --no-audit && node portal.test.js)

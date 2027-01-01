@@ -15,3 +15,11 @@ projects/PRJ-003-agente-atendimento-subagents/data/
 .terraform.lock.hcl
 
 *.class
+node_modules/
+quick-tools/PRJ-011-QT-001-polyglot-idempotency/typescript/idempotency.js
+quick-tools/PRJ-011-QT-001-polyglot-idempotency/typescript/package.json
+quick-tools/PRJ-011-QT-001-polyglot-idempotency/typescript/package-lock.json
+quick-tools/PRJ-011-QT-002-react-portal/package.json
+quick-tools/PRJ-011-QT-002-react-portal/package-lock.json
+bin/
+obj/
