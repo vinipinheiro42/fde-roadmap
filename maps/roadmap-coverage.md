@@ -145,3 +145,5 @@ Checks novos, fora da conta dos 94. `coberto` aqui significa que o laboratorio e
 | L2-27 | Serverless no LocalStack | coberto | Terraform criou Lambda, SQS, DLQ e DynamoDB |
 | L2-28 | Idempotencia e DLQ | coberto | segunda chave repetiu; pedido sem chave foi para a DLQ |
 | L2-29 | API Gateway local | coberto | POST /events devolveu 200 |
+| L2-30 | Redator de cartao em Rust | coberto | teste unitario e 20 mil linhas redigidas |
+| L2-31 | Benchmark do redator | coberto | Rust 3.787 ms; Python 20.702 ms nesta maquina |

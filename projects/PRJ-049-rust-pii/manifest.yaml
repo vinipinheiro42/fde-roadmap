@@ -1,0 +1,4 @@
+project:
+  id: PRJ-049
+  name: rust-pii
+  scenario: synthetic
