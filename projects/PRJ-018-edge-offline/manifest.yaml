@@ -1,0 +1,4 @@
+project:
+  id: PRJ-018
+  name: edge-offline
+  scenario: synthetic

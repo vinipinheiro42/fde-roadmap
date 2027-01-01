@@ -176,3 +176,7 @@ jobs:
         run: |
           cd projects/PRJ-017-streaming
           PYTHONPATH=. python3 -m pytest -q
+      - name: PRJ-018
+        run: |
+          cd projects/PRJ-018-edge-offline
+          PYTHONPATH=. python3 -m pytest -q
