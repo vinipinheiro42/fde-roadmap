@@ -4,12 +4,16 @@ Lista dos 96 itens. `coberto` significa que o repositorio tem artefato e teste o
 
 Os status `coberto` do levantamento foram conferidos contra os arquivos do repositorio em 2027-01-01. Nenhum precisou ser rebaixado.
 
+Contagem atual: 84 cobertos, 8 parciais, 4 abertos.
+
+O item 4 passou a coberto porque `projects/PRJ-072-engajamento-fdds/docs/roles.md` reformula a pergunta recebida. A contagem anterior desta pilha era 83, 9 e 4.
+
 | # | Item | Status | Evidencia |
 | --- | --- | --- | --- |
 | 1 | Definição do papel FDDS | parcial | PRJ-002 `docs/fde-role.md` descreve o papel FDE, não o FDDS. |
 | 2 | Diferença entre FDDS, FDE e DS de produto | coberto |  PRJ-072: docs/roles.md |
 | 3 | Trabalho embarcado no cliente | coberto | PRJ-004 `docs/embedded-journal.md`. |
-| 4 | Reformular o problema | parcial | PRJ-002 `discovery/delta.md` identifica a lacuna entre o produto e a necessidade do cliente. |
+| 4 | Reformular o problema | coberto | PRJ-072 `docs/roles.md` troca "qual modelo usar" pela pergunta do default 0.180 |
 | 5 | Discovery de fluxos, dados e dores do cliente | coberto | PRJ-002 `discovery/` e quick-tool PRJ-002-QT-003 discovery-delta-kit. |
 | 6 | Levantamento e priorização das fontes de dados do cliente | parcial | PRJ-006 harmoniza quatro fontes de um varejo fictício; não há priorização por viabilidade, valor e esforço. |
 | 7 | Critérios de sucesso e métrica combinados antes de começar | coberto | PRJ-002 `discovery/success-criteria.md`, com critério e forma de medir. |
