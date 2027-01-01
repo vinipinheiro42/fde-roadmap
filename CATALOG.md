@@ -121,6 +121,7 @@
 | `PRJ-059` | Projeto | [Notas redigidas no dbt](projects/PRJ-059-dbt-redacted/README.md) | dbt + DynamoDB | Warehouse · PII | PRJ-059 | emulador AWS |
 | `PRJ-061` | Projeto | [Whisper e WER](projects/PRJ-061-whisper-wer/README.md) | faster-whisper | STT · WER | PRJ-061 | — |
 | `PRJ-062` | Projeto | [Next.js e Keycloak](projects/PRJ-062-next-keycloak/README.md) | Next.js + Go | OIDC · RLS | PRJ-062 | Keycloak local |
+| `PRJ-063` | Projeto | [Serie temporal](projects/PRJ-063-serie-temporal/README.md) | Python + scikit-learn | FDDS · backtest · P50/P90 | PRJ-063 | — |
 | `PRJ-044` | Projeto | [Go React RLS](projects/PRJ-044-go-react-rls/README.md) | Go + React + Postgres | SSE · RLS · Helm · kind | PRJ-044 | — |
 | `PRJ-045` | Projeto | [Churn e uplift](projects/PRJ-045-churn-uplift/README.md) | Python + scikit-learn | FDDS · T-Learner · drift | PRJ-045 | — |
 

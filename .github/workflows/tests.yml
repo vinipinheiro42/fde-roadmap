@@ -335,6 +335,11 @@ jobs:
           (cd projects/PRJ-062-next-keycloak/web && npm install --no-fund --no-audit && CASES_URL=http://127.0.0.1:8095/cases npm run dev) &
           for i in $(seq 1 40); do curl -sf http://127.0.0.1:3000 >/dev/null && curl -sf 'http://127.0.0.1:8095/cases?tenant=banco-lab' >/dev/null && break; sleep 2; done
           bash projects/PRJ-062-next-keycloak/scripts/run_lab.sh | grep next_keycloak_ok
+      - name: PRJ-063
+        run: |
+          cd projects/PRJ-063-serie-temporal
+          python3 -m pytest -q
+          PYTHONPATH=src python3 src/forecast.py | grep mae_mean
       - name: PRJ-027
         run: python3 projects/PRJ-027-dynamodb-lab/run_lab.py | grep dynamodb_lab_ok
       - name: PRJ-015-QT-002
