@@ -1,0 +1,4 @@
+project:
+  id: PRJ-055
+  name: redact-kafka
+  scenario: synthetic
