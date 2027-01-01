@@ -7,7 +7,9 @@ Laboratorio de atendimento por voz com dados sinteticos.
 3. O agente classifica a intencao, redige numero de cartao e responde em texto.
 4. A resposta pode ser sintetizada de novo com `espeak-ng`.
 
-Nao ha microfone, WebRTC nem TTS neural. O teste automatizado usa texto, porque o CI nao baixa o modelo Whisper. Se o cliente fala por cima, o turno vira `barge_in`. Silencio nao gera resposta.
+O fluxo de laboratorio e: texto da sessao, resposta do agente e wav da resposta gerado com `espeak-ng`. `scripts/e2e.py` sintetiza o pedido e a resposta. A transcricao Whisper continua em `docs/stt-run.md` e nao e fiel ao audio.
+
+Nao ha microfone, WebRTC nem TTS neural. O CI nao baixa o modelo Whisper. Se o cliente fala por cima, o turno vira `barge_in`. Silencio nao gera resposta. A sessao guarda o historico dos turnos.
 
 ## Como rodar
 

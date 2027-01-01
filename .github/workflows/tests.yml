@@ -166,8 +166,10 @@ jobs:
           grep -q 'LocalStack' projects/PRJ-014-local-labs/docs/labs.md
       - name: PRJ-015
         run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq espeak-ng
           cd projects/PRJ-015-agente-voz
           PYTHONPATH=. python3 -m pytest -q
+          PYTHONPATH=. python3 scripts/e2e.py | grep 'intent contestacao'
       - name: PRJ-016
         env:
           PGPASSWORD: fde
