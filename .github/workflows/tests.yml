@@ -168,3 +168,7 @@ jobs:
         run: |
           cd projects/PRJ-015-agente-voz
           PYTHONPATH=. python3 -m pytest -q
+      - name: PRJ-016
+        env:
+          PGPASSWORD: fde
+        run: bash projects/PRJ-016-conectores/scripts/run.sh
